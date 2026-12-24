@@ -28,6 +28,7 @@ const SUB_LINKS = [
   {to: '#lands', label: 'Where it lands'},
   {to: '#nutanix', label: 'Exit Nutanix'},
   {to: '#numbers', label: 'Numbers'},
+  {to: '#enterprise', label: 'Enterprise'},
   {to: '#product', label: 'Product'},
   {to: '#licensing', label: 'Licensing'},
 ];
@@ -248,6 +249,72 @@ function Product() {
   );
 }
 
+function Enterprise() {
+  const rows: [string, string, string][] = [
+    ['Before conversion', '—', 'Readiness gate that can stop the run'],
+    ['After conversion', 'Disk check', 'Adds a boot test of a throwaway copy (Linux with systemd)'],
+    ['Source and data disks', 'Fixes on the disk you give it', 'Fixes on an overlay, input never written; data-disk mode'],
+    ['Guest setup', 'cloud-init from config files', 'Adds static IP, DNS, user and SSH key from the command line'],
+    ['Web console sign-in', 'Linux accounts, optional API key', 'Adds OIDC single sign-on'],
+    ['AI agents', '—', 'MCP server for the web console'],
+    ['Where it lands', 'Kairon, libvirt, KubeVirt, OpenStack', 'libvirt, KubeVirt, OpenStack'],
+    ['Support', 'GitHub Issues', 'Subscription with response targets, up to 24x7 critical intake'],
+  ];
+  return (
+    <>
+      <Band tone="black" glow center id="enterprise">
+        <Headline
+          eyebrow="h2kvm Enterprise"
+          title={
+            <>
+              Convert it.
+              <br />
+              <Grad>Prove it boots.</Grad>
+            </>
+          }
+          lede="The enterprise version adds proof around the conversion: a readiness gate before it, a boot test after it, single sign-on and supported releases."
+        />
+      </Band>
+      <Band tone="light" center>
+        <Headline
+          eyebrow="Compare"
+          title={
+            <>
+              What is <Grad>different.</Grad>
+            </>
+          }
+        />
+        <div className="zv-compare">
+          <table>
+            <thead>
+              <tr>
+                <th aria-label="Feature" />
+                <th scope="col">This repository</th>
+                <th scope="col">Enterprise</th>
+              </tr>
+            </thead>
+            <tbody>
+              {rows.map(([name, open, ent]) => (
+                <tr key={name}>
+                  <th scope="row">{name}</th>
+                  <td>{open}</td>
+                  <td>{ent}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <Actions>
+          <Btn to="https://zyvor.dev/contact?intent=demo&utm_source=github&utm_medium=h2kvm&utm_campaign=docs_site">Book a demo</Btn>
+          <Btn to="https://zyvor.dev/pricing" variant="ghost">
+            See pricing
+          </Btn>
+        </Actions>
+      </Band>
+    </>
+  );
+}
+
 function Licensing() {
   return (
     <Band tone="light" id="licensing" center>
@@ -285,6 +352,7 @@ export default function Home(): ReactNode {
         <Nutanix />
         <Numbers />
         <Product />
+        <Enterprise />
         <Licensing />
         <CtaBand title="Convert your first VM." lede="Install from PyPI for a lab. Book a demo when the wave needs a named owner.">
           <Btn to="/docs/getting-started/quickstart">Quickstart</Btn>
