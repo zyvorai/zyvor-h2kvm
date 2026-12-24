@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.5.0] - 2026-12-24
+
+### Changed
+
+- README and project site set out what the enterprise version adds.
+- Licence: Zyvor Production Licence v2.0.
+
 ### Added
 
 - `--deploy-kairon` lands the converted disk on Kairon as a `Machine` through Veyron's

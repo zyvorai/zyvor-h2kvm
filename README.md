@@ -28,6 +28,7 @@
 **[How it works](docs/how-it-works.md)** ·
 **[Why not KubeVirt?](#why-not-kubevirt)** ·
 **[Why not OpenStack?](#why-not-openstack)** ·
+**[Enterprise](#enterprise)** ·
 **[Install](docs/install-and-quick-start.md#install)** ·
 **[GuestKit](docs/guestkit-integration.md)** ·
 **[Demos](docs/demos.md)** ·
@@ -366,6 +367,27 @@ GuestKit and h2kvm fix the disk and land the VM. Where it lands decides the Zyvo
 ## Licence key (30-day trial)
 
 h2kvm verifies a signed licence key (`ZYV1.`) offline against a public key built in; nothing is sent to Zyvor. A 30-day trial key from [sales@zyvor.dev](mailto:sales@zyvor.dev) applies to the paid production licence and support. Enforcement is soft: nothing is disabled when a trial or licence ends or when there is no key. Set `H2KVM_LICENCE_KEY` or put the key in `~/.config/h2kvm/licence.key` (or the file named by `H2KVM_LICENCE_FILE`). The status (`licensed`, `trial`, `licence_expired`, `unlicensed`, `invalid`) is logged at the start of each run and returned as `licence` by the daemon `status` control command.
+
+<a id="enterprise"></a>
+
+## h2kvm Enterprise: what is different
+
+This repository converts and lands the VM. **[The enterprise version](https://zyvor.dev/h2kvm?utm_source=github&utm_medium=h2kvm&utm_campaign=readme_edition)** adds proof around it: a readiness gate before conversion, a boot check after it, single sign-on and supported releases.
+
+| | **This repository** | **h2kvm Enterprise** |
+|---|---|---|
+| **Before conversion** | — | **Readiness gate**: a GuestKit check that can stop the run below a score you set |
+| **After conversion** | `qemu-img check` on the disk | Adds a **boot test** of a throwaway copy (Linux with systemd); an unhealthy guest fails the run |
+| **Source disk and data disks** | Guest fixes on the disk you give it | **Fixes on an overlay** by default, so the input is never written; a **data-disk** mode |
+| **Guest setup** | cloud-init from config files | Adds **static IP, DNS, user and SSH key** from the command line |
+| **Web console sign-in** | Linux accounts, optional API key | Adds **OIDC single sign-on** |
+| **AI agents** | — | **MCP server** for the web console |
+| **Where it lands** | **Kairon**, libvirt (Machina), KubeVirt, OpenStack | libvirt, KubeVirt, OpenStack. Kairon deploy is in this repository |
+| **Support** | GitHub Issues | **Enterprise subscription** with response targets, up to 24x7 critical intake |
+
+Production use of either needs a paid licence. Plans: [docs/SUBSCRIPTION-MODEL.md](docs/SUBSCRIPTION-MODEL.md) · [30-day PoC](https://zyvor.dev/poc?utm_source=github&utm_medium=h2kvm&utm_campaign=readme_edition) · [Book a demo](https://zyvor.dev/schedule?utm_source=github&utm_medium=h2kvm&utm_campaign=readme_edition)
+
+---
 
 ## License
 
