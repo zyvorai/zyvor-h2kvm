@@ -55,7 +55,7 @@ You represent that:
 ## 4. License purpose
 
 You acknowledge that Zyvor offers h2kvm under the Zyvor Production Licence
-v1.0, and that production use requires a separate commercial license. The
+v1.0, and that production use beyond 3 nodes (see the [Free Use Addendum](FREE-USE-ADDENDUM.md)) requires a separate commercial license. The
 grants in §2 exist so Zyvor can accept Contributions under that model without
 requiring a separate negotiation for each Contribution.
 

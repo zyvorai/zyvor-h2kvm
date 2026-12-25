@@ -1,6 +1,6 @@
 # Product license matrix (draft)
 
-**h2kvm, this repository, is licensed under the Zyvor Production Licence v2.0.** Production requires a paid commercial license. Other products below stay on their own terms.
+**h2kvm, this repository, is licensed under the Zyvor Production Licence v2.0.** Production requires a paid commercial license beyond the free grants of the [Free Use Addendum](https://github.com/zyvorai/zyvor-h2kvm/blob/main/FREE-USE-ADDENDUM.md). Other products below stay on their own terms.
 
 | Product | License | Hosted SaaS | Trademark |
 |---------|---------|-------------|-----------|

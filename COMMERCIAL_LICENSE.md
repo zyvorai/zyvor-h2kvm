@@ -2,13 +2,15 @@
 <!-- SPDX-License-Identifier: LicenseRef-Zyvor-Production-2.0 -->
 # h2kvm Commercial License
 
+> **Free, with no order** ([Free Use Addendum](FREE-USE-ADDENDUM.md)): evaluate on any number of nodes for 60 days (no production use), or run up to 3 nodes for your own internal operations, production included. Where this page says a paid order or licence is needed, it means use beyond these grants.
+
 h2kvm is licensed under the [Zyvor Production Licence v2.0](LICENSE). Production, SaaS, managed services, OEM, and redistribution require a separate paid commercial license from Zyvor.
 
 This document summarizes commercial options. Binding commercial terms are provided by Zyvor sales when you purchase.
 
 ## Why a commercial license
 
-A commercial license is required before production use. It provides:
+A commercial license is required beyond the free grants of the [Free Use Addendum](FREE-USE-ADDENDUM.md) before production use. It provides:
 
 - **Production rights** — Deploy h2kvm for live business operations, customer workloads, and revenue-generating services
 - **Proprietary integrations** — Build closed-source extensions and integrations
@@ -24,9 +26,9 @@ A commercial license is required before production use. It provides:
 
 The Enterprise subscription is a fixed price, not metered by VM count. The per-VM price is the alternative when you only need to convert N virtual machines. If you buy a Transiva migration project, h2kvm is included and you do not pay the per-VM price twice.
 
-## When you need a commercial license
+## When you need a commercial license beyond the free grants of the [Free Use Addendum](FREE-USE-ADDENDUM.md)
 
-You need a commercial license if you:
+You need a commercial license beyond the free grants of the [Free Use Addendum](FREE-USE-ADDENDUM.md) if you:
 
 - Use h2kvm in production, or for customer workloads
 - Want to convert N VMs under a simple per-VM price

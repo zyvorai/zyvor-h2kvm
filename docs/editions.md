@@ -19,4 +19,4 @@ This repository converts and lands the VM. **[The enterprise version](https://zy
 | **Where it lands** | **Kairon**, libvirt (Machina), KubeVirt, OpenStack | libvirt, KubeVirt, OpenStack. Kairon deploy is in this repository |
 | **Support** | GitHub Issues | **Enterprise subscription** with response targets, up to 24x7 critical intake |
 
-Production use of either needs a paid licence. Plans: [docs/SUBSCRIPTION-MODEL.md](SUBSCRIPTION-MODEL.md)
+Production use of either needs a paid licence beyond the free grants of the [Free Use Addendum](https://github.com/zyvorai/zyvor-h2kvm/blob/main/FREE-USE-ADDENDUM.md). Plans: [docs/SUBSCRIPTION-MODEL.md](SUBSCRIPTION-MODEL.md)

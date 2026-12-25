@@ -9,7 +9,7 @@ title: Licensing
 
 h2kvm is licensed under the **[Zyvor Production Licence v2.0](https://github.com/zyvorai/zyvor-h2kvm/blob/main/LICENSE)**.
 
-- A 30-day trial is available on request from sales@zyvor.dev (a paid evaluation Order at no charge); production and any other use needs a paid Order under the Zyvor Production Licence v2.0.
+- Under the [Free Use Addendum](https://github.com/zyvorai/zyvor-h2kvm/blob/main/FREE-USE-ADDENDUM.md), evaluation is free for 60 days on any number of nodes (no production use), and use on up to 3 nodes for your own internal operations, production included, is free; beyond that a paid Order is needed.
 
 | Track | License | Cost |
 | --- | --- | --- |
@@ -20,7 +20,7 @@ h2kvm is licensed under the **[Zyvor Production Licence v2.0](https://github.com
 
 ## Prices
 
-Production use requires a paid commercial license. Pay for the number of VMs you convert, or buy Enterprise at a fixed price (not metered by VM count). For anything else, contact [sales@zyvor.dev](mailto:sales@zyvor.dev) for custom pricing.
+Production use beyond 3 nodes (see the [Free Use Addendum](https://github.com/zyvorai/zyvor-h2kvm/blob/main/FREE-USE-ADDENDUM.md)) requires a paid commercial license. Pay for the number of VMs you convert, or buy Enterprise at a fixed price (not metered by VM count). For anything else, contact [sales@zyvor.dev](mailto:sales@zyvor.dev) for custom pricing.
 
 | License type | Price | Support and updates | Best for |
 | --- | --- | --- | --- |

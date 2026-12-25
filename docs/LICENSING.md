@@ -2,12 +2,14 @@
 <!-- SPDX-License-Identifier: LicenseRef-Zyvor-Production-2.0 -->
 # Licensing
 
+> **Free, with no order** ([Free Use Addendum](https://github.com/zyvorai/zyvor-h2kvm/blob/main/FREE-USE-ADDENDUM.md)): evaluate on any number of nodes for 60 days (no production use), or run up to 3 nodes for your own internal operations, production included. Where this page says a paid order or licence is needed, it means use beyond these grants.
+
 > **Note:** Zyvor is moving to an enterprise subscription model for new quotes: an annual subscription that includes updates and the stated support level. See `docs/SUBSCRIPTION-MODEL.md` in this repository. Rates below apply to existing agreements; contact [sales@zyvor.dev](mailto:sales@zyvor.dev) for current rates.
 
 
 h2kvm is licensed under the **[Zyvor Production Licence v2.0](../LICENSE)**.
 
-- A 30-day trial is available on request from sales@zyvor.dev (a paid evaluation Order at no charge); production and any other use needs a paid Order under the Zyvor Production Licence v2.0.
+- Under the [Free Use Addendum](https://github.com/zyvorai/zyvor-h2kvm/blob/main/FREE-USE-ADDENDUM.md), evaluation is free for 60 days on any number of nodes (no production use), and use on up to 3 nodes for your own internal operations, production included, is free; beyond that a paid Order is needed.
 
 SPDX identifier used in source headers and package metadata:
 `LicenseRef-Zyvor-Production-2.0` (see [`LICENSES/`](../LICENSES/),
@@ -21,7 +23,7 @@ Full text: [`LICENSE`](../LICENSE).
 
 ## Commercial license
 
-Production use requires a paid commercial license. For a known estate, pay per VM. For support at a quoted price, buy Enterprise.
+Production use beyond 3 nodes (see the [Free Use Addendum](https://github.com/zyvorai/zyvor-h2kvm/blob/main/FREE-USE-ADDENDUM.md)) requires a paid commercial license. For a known estate, pay per VM. For support at a quoted price, buy Enterprise.
 
 | License type | Price | Support and updates | Best for |
 | --- | --- | --- | --- |

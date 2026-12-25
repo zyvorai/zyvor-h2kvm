@@ -17,7 +17,7 @@
   <img src="docs/social/h2kvm-flow.svg" alt="h2kvm picks up disks from vSphere, ESXi, Azure and local files, repairs them offline with GuestKit, converts to qcow2, then deploys to Kairon through the Veyron API or a Machina libvirt host, with KubeVirt and OpenStack as legacy targets." width="100%">
 </picture>
 
-h2kvm picks up a disk from wherever the VM lives today, repairs the guest **offline** so it boots on KVM, converts it to qcow2, and can deploy it. Nothing is powered on until the disk is fixed. **Production use needs a paid licence** ([License](#license)).
+h2kvm picks up a disk from wherever the VM lives today, repairs the guest **offline** so it boots on KVM, converts it to qcow2, and can deploy it. Nothing is powered on until the disk is fixed. **Production use beyond 3 nodes (see the [Free Use Addendum](FREE-USE-ADDENDUM.md)) needs a paid licence** ([License](#license)).
 
 <a id="install"></a><a id="quick-start"></a><a id="60-second-quick-start"></a>
 
@@ -108,7 +108,7 @@ Kept for teams that cannot move yet. New deployments should land on Kairon or Ma
 
 ## Production licence
 
-Production use needs a commercial licence. Pricing and terms are in [COMMERCIAL_LICENSE.md](COMMERCIAL_LICENSE.md), [docs/LICENSING.md](docs/LICENSING.md) and [docs/SUBSCRIPTION-MODEL.md](docs/SUBSCRIPTION-MODEL.md); a 30-day trial key is available from [sales@zyvor.dev](mailto:sales@zyvor.dev).
+Production use beyond 3 nodes (see the [Free Use Addendum](FREE-USE-ADDENDUM.md)) needs a commercial licence. Pricing and terms are in [COMMERCIAL_LICENSE.md](COMMERCIAL_LICENSE.md), [docs/LICENSING.md](docs/LICENSING.md) and [docs/SUBSCRIPTION-MODEL.md](docs/SUBSCRIPTION-MODEL.md); a 30-day trial key is available from [sales@zyvor.dev](mailto:sales@zyvor.dev).
 
 ## Licence key (30-day trial)
 
@@ -120,7 +120,7 @@ h2kvm verifies a signed licence key (`ZYV1.`) offline against a public key built
 
 h2kvm is source-available under the **[Zyvor Production Licence v2.0](LICENSE)** (SPDX `LicenseRef-Zyvor-Production-2.0`).
 
-- **Trial:** a 30-day trial is available on request from [sales@zyvor.dev](mailto:sales@zyvor.dev) (a paid evaluation Order at no charge).
+- **Evaluation:** Under the [Free Use Addendum](FREE-USE-ADDENDUM.md), evaluation is free for 60 days on any number of nodes (no production use), and use on up to 3 nodes for your own internal operations, production included, is free; beyond that a paid Order is needed.
 - **Production and any other use** (customer workloads, SaaS, managed services, OEM, redistribution, and other revenue-generating use) needs a paid Order under the Zyvor Production Licence v2.0, as an annual enterprise subscription. Plans, support levels and terms: [docs/SUBSCRIPTION-MODEL.md](docs/SUBSCRIPTION-MODEL.md) · [licensing](docs/LICENSING.md) · [licensing model](docs/legal/LICENSING-MODEL.md) · [Pricing](https://zyvor.dev/pricing?utm_source=github&utm_medium=h2kvm&utm_campaign=readme_license) · [sales@zyvor.dev](mailto:sales@zyvor.dev).
 
 Commercial terms are issued separately: [https://zyvor.dev](https://zyvor.dev?utm_source=github&utm_medium=h2kvm&utm_campaign=readme_footer). New quotes follow an annual enterprise subscription model (see `docs/SUBSCRIPTION-MODEL.md`); the published price is **INR 8,499 per migrated VM, one-time, including 18% GST in India, or USD 86 per migrated VM excluding tax elsewhere** (included at no charge in a Transiva project), or an Enterprise subscription quoted by Zyvor. A 30-day trial key is available for production evaluation. Buy / get a quote: [zyvor.dev/buy](https://zyvor.dev/buy#h2kvm) or [sales@zyvor.dev](mailto:sales@zyvor.dev) for custom pricing. Prices: INR incl. 18% GST in India; US dollars excl. tax elsewhere (VAT, GST or sales tax added where applicable). Pay online by UPI, card or netbanking where a buy page exists; international cards work (charged in rupees). Orders of USD 5,000 or more and quotes are invoiced in USD through Skydo. See [COMMERCIAL_LICENSE.md](COMMERCIAL_LICENSE.md) and [docs/LICENSING.md](docs/LICENSING.md).
