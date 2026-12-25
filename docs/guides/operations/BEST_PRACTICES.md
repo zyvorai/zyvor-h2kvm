@@ -819,7 +819,7 @@ Communication Schedule:
 
 **✅ Instead**:
 - Plan security from the start
-- Follow [Security Best Practices](guides/security-best-practices.md)
+- Follow [Security Best Practices](../security-best-practices.md)
 - Validate security posture after migration
 - Audit and log everything
 
@@ -912,8 +912,8 @@ Track these metrics to measure migration success:
 - [Migration Checklist](MIGRATION_CHECKLIST.md) - Comprehensive checklists
 - [Pre-Flight Validation](PRE_FLIGHT_VALIDATION.md) - Validation guide
 - [Migration Runbook Template](MIGRATION_RUNBOOK_TEMPLATE.md) - Runbook template
-- [Security Best Practices](guides/security-best-practices.md) - Security guide
-- [Troubleshooting Flowchart](TROUBLESHOOTING_FLOWCHART.md) - Problem solving
+- [Security Best Practices](../security-best-practices.md) - Security guide
+- [Troubleshooting Flowchart](../decision-support/TROUBLESHOOTING_FLOWCHART.md) - Problem solving
 
 ---
 

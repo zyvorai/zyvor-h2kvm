@@ -89,7 +89,7 @@ Examples:
             AWSShutdownConfig,
         )
     except ImportError:
-        logger.error("h2kvm not installed. Run: pip install h2kvm")
+        logger.error("h2kvm not installed. Install it from github.com/zyvorai/zyvor-h2kvm/releases")
         logger.error("Also need: pip install boto3")
         sys.exit(1)
 

@@ -8,7 +8,7 @@ This directory contains guides for deploying H2KVM in various environments, from
 - ✅ **7x Faster LVM Activation** - 0.71s (enterprise-grade performance)
 - ✅ **100% Host Protection** - Device-filtered activation prevents host VG corruption
 - ✅ **Production Validated** - RHEL 8.8 and openSUSE Leap 15.4 tested
-- 📖 **[Technical Details](../LVM_AND_ENTERPRISE_IMPROVEMENTS.md)** - Architecture and implementation
+- 📖 **[Technical Details](../features/LVM_AND_ENTERPRISE_IMPROVEMENTS.md)** - Architecture and implementation
 - 📊 **[Test Results](../test-results/LVM_ENTERPRISE_IMPROVEMENTS_TEST_RESULTS.md)** - Comprehensive validation
 
 ## Quick Links
@@ -57,20 +57,8 @@ This directory contains guides for deploying H2KVM in various environments, from
 ### 📦 Version History
 
 #### Release Notes
-- **[v2.1.0 Release Checklist](releases/RELEASE_CHECKLIST_v2.1.0.md)**
-- **[v2.1.0 Release Complete](releases/RELEASE_COMPLETE_v2.1.0.md)**
-- **[v1.3.0 Release Notes](releases/RELEASE_NOTES_v1.3.0.md)**
 
 #### Version Enhancements
-- **[v1.2.0 - Enhancements](v1.2.0-enhancements.md)** - Initial production features
-- **[v1.3.0 - CI/CD & Ops](v1.3.0-cicd-ops.md)** - CI/CD integration
-- **[v1.4.0 - Kubernetes Operator](v1.4.0-operator.md)** - Operator framework
-- **[v1.5.0 - Webhooks & Metrics](v1.5.0-webhooks-metrics.md)** - Admission webhooks, Prometheus metrics
-- **[v1.6.0 - Helm Chart](v1.6.0-helm-chart.md)** - Official Helm charts
-- **[v1.7.0 - Helm Repository](v1.7.0-helm-repository.md)** - Helm repository hosting
-- **[v1.8.0 - Operator HA](v1.8.0-operator-ha.md)** - High availability features
-- **[v1.9.0 - Advanced Job Scheduling](v1.9.0-advanced-job-scheduling.md)** - DAG dependencies, priorities
-- **[v2.0.0 - Comprehensive Features](v2.0.0-comprehensive-features.md)** - Complete feature set
 
 ## Deployment Methods
 
@@ -90,7 +78,7 @@ helm install h2kvm-operator ./helm/h2kvm-operator \
   --set openshift.enabled=false
 ```
 
-**Documentation**: [v1.6.0 Helm Chart](v1.6.0-helm-chart.md)
+**Documentation**: v1.6.0 Helm Chart
 
 ### Method 2: OLM Bundle (OperatorHub)
 
@@ -102,7 +90,7 @@ operator-sdk run bundle ghcr.io/zyvorai/h2kvm-operator-bundle:v2.1.0 \
 # Or install from OperatorHub UI
 ```
 
-**Documentation**: [v1.4.0 Operator](v1.4.0-operator.md)
+**Documentation**: v1.4.0 Operator
 
 ### Method 3: Container Deployment
 
@@ -123,7 +111,7 @@ podman run -d --name h2kvm-worker \
 
 ```bash
 # Install via pip
-pip install "h2kvm[full]"
+pip install "h2kvm[full] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl"
 
 # Run migration
 h2kvm --config migration.yaml
@@ -183,7 +171,7 @@ h2kvm --config migration.yaml
 
 ## Getting Help
 
-- **Issues**: [GitHub Issues](https://github.com/zyvorai/h2kvm/issues)
+- **Issues**: [GitHub Issues](https://github.com/zyvorai/zyvor-h2kvm/issues)
 - **Documentation**: [Main Index](../index.md)
 - **Troubleshooting**: [Troubleshooting Guide](../guides/troubleshooting.md)
 
@@ -199,10 +187,10 @@ h2kvm --config migration.yaml
 → Check [Container Deployment Guide](container-deployment-guide.md)
 
 ### 📦 I want Helm charts
-→ Read [v1.6.0 Helm Chart](v1.6.0-helm-chart.md)
+→ Read v1.6.0 Helm Chart
 
 ### 🚀 I want performance optimization
-→ Review [LVM Enterprise Improvements](../LVM_AND_ENTERPRISE_IMPROVEMENTS.md)
+→ Review [LVM Enterprise Improvements](../features/LVM_AND_ENTERPRISE_IMPROVEMENTS.md)
 
 ## Contributing
 

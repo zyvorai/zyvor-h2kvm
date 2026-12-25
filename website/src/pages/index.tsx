@@ -333,7 +333,7 @@ function Licensing() {
           Resources
         </Btn>
       </Actions>
-      <CopyCommand label="Copy install command">{'pip install "h2kvm[guestkit]"'}</CopyCommand>
+      <CopyCommand label="Copy install command">{'pip install "h2kvm[guestkit] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl"'}</CopyCommand>
     </Band>
   );
 }
@@ -354,7 +354,7 @@ export default function Home(): ReactNode {
         <Product />
         <Enterprise />
         <Licensing />
-        <CtaBand title="Convert your first VM." lede="Install from PyPI for a lab. Book a demo when the wave needs a named owner.">
+        <CtaBand title="Convert your first VM." lede="Install from the GitHub release for a lab. Book a demo when the wave needs a named owner.">
           <Btn to="/docs/getting-started/quickstart">Quickstart</Btn>
           <Btn to="https://zyvor.dev/contact?intent=demo&utm_source=github&utm_medium=h2kvm&utm_campaign=docs_site" variant="ghost">
             Book a demo

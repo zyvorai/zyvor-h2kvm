@@ -637,7 +637,7 @@ Logs:
 7. **Archive** with project documentation after completion
 
 **Template**: [Download blank template](MIGRATION_RUNBOOK_TEMPLATE.md)
-**Example**: [See example runbook](examples/runbook-example.md)
+**Example**: See example runbook
 
 ---
 

@@ -53,14 +53,14 @@ rpm --import https://download.h2kvm.io/GPG-KEY
 rpm -K h2kvm-*.rpm
 
 # For pip installations
-pip install h2kvm --require-hashes
+pip install https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl --require-hashes
 ```
 
 ### Use Official Sources Only
 
 ```bash
-# ✅ GOOD: Official PyPI
-pip install h2kvm
+# ✅ GOOD: Official GitHub release
+pip install https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl
 
 # ✅ GOOD: Official GitHub releases
 wget https://github.com/yourorg/h2kvm/releases/download/v1.0.0/h2kvm.rpm

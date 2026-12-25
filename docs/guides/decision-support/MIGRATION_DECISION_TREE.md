@@ -744,9 +744,9 @@ Multi-Disk VM Migration:
 After choosing your approach:
 
 1. **Review relevant documentation**
-   - [Quick Start](getting-started/02-Quick-Start.md) - For beginners
-   - [Tutorials](tutorials/) - For learning
-   - [Recipes](recipes/) - For quick solutions
+   - [Quick Start](../../getting-started/02-Quick-Start.md) - For beginners
+   - [Tutorials](../../tutorials/) - For learning
+   - [Recipes](../../recipes/) - For quick solutions
 
 2. **Inspect your VMs** (recommended)
    ```bash
@@ -759,9 +759,9 @@ After choosing your approach:
    - Then migrate production VMs
 
 4. **Get help if needed**
-   - [FAQ](FAQ.md)
+   - [FAQ](../../quick-reference/FAQ.md)
    - [Troubleshooting Flowchart](TROUBLESHOOTING_FLOWCHART.md)
-   - [GitHub Issues](https://github.com/zyvorai/h2kvm/issues)
+   - [GitHub Issues](https://github.com/zyvorai/zyvor-h2kvm/issues)
 
 ---
 

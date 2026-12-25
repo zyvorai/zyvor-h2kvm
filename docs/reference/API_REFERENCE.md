@@ -457,7 +457,5 @@ validator.validate(timeout=timeout)
 
 ## See Also
 
-- [Quick Start Guide](QUICKSTART.md)
-- [User Guide](USER_GUIDE.md)
-- [Examples](../examples/)
-- [Performance Guide](performance/BENCHMARKS.md)
+- [Examples](../../examples/)
+- [Performance Guide](../performance/BENCHMARKS.md)

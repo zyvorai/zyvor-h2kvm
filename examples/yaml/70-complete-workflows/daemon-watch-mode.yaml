@@ -9,7 +9,7 @@
 #
 # Prerequisites:
 #   pip install watchdog
-#   # Or: pip install h2kvm[daemon]
+#   # Or: pip install "h2kvm[daemon] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl"
 #
 # Usage:
 #   # Start daemon

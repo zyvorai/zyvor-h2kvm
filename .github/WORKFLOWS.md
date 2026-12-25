@@ -9,7 +9,7 @@ This directory contains GitHub-specific configuration and automation for the h2k
 ├── workflows/              # GitHub Actions CI/CD workflows
 │   ├── tests.yml          # Automated testing (unit, integration)
 │   ├── security.yml       # Security scanning (Bandit, dependency audit)
-│   ├── release.yml        # Release automation and PyPI publishing
+│   ├── release.yml        # Release automation
 │   ├── docs.yml           # Documentation building and deployment
 │   └── README.md          # Workflow documentation
 ├── ISSUE_TEMPLATE/        # Issue templates
@@ -41,7 +41,7 @@ git push origin v1.2.3
 # This automatically:
 # - Creates a GitHub release
 # - Builds Python packages
-# - Publishes to PyPI (if configured)
+# - Attaches the wheel and source archive to the release
 ```
 
 ## 🛠️ Configuration
@@ -52,7 +52,6 @@ Add these in **Settings → Secrets and variables → Actions**:
 
 | Secret | Purpose | Required |
 |--------|---------|----------|
-| `PYPI_API_TOKEN` | Publish releases to PyPI | For releases |
 | `CODECOV_TOKEN` | Upload coverage reports | Optional (public repos) |
 
 ### Branch Protection
@@ -89,7 +88,7 @@ Add to README.md:
 
 ### Release Workflow (release.yml)
 - **Trigger**: Tags matching `v*.*.*`
-- **Actions**: Build, Release, PyPI publish
+- **Actions**: Build, Release
 - **Runtime**: ~3-5 minutes
 
 ### Documentation Workflow (docs.yml)
@@ -156,4 +155,3 @@ gh pr merge <PR-number> --auto --squash
 - [GitHub Actions Documentation](https://docs.github.com/en/actions)
 - [Dependabot Documentation](https://docs.github.com/en/code-security/dependabot)
 - [GitHub Pages Documentation](https://docs.github.com/en/pages)
-- [PyPI Publishing Guide](https://packaging.python.org/guides/publishing-package-distribution-releases-using-github-actions-ci-cd-workflows/)

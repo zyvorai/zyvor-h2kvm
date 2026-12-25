@@ -463,13 +463,10 @@ h2kvm local \
 ## Related Features
 
 ### Windows-Specific Features
-- **[VirtIO Driver Injection](../../features/virtio-driver-injection.md)** - Automated driver injection
-- **[Windows Registry Editing](../../features/windows-registry.md)** - Offline registry modification
-- **[BCD Management](../../features/bcd-management.md)** - Boot configuration editing
 
 ### General Features
 - **[VMDK Inspector](../../features/vmdk-inspector.md)** - Analyze Windows VMDKs
-- **[GuestKit](../../features/architecture/GUESTKIT.md)** - Low-level Windows manipulation
+- **[GuestKit](../../architecture/GUESTKIT.md)** - Low-level Windows manipulation
 
 ---
 

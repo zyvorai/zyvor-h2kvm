@@ -477,7 +477,7 @@ keepalives automatically. For manual govc use, this is handled internally.
 ```bash
 pip install pyvmomi
 # Or
-pip install h2kvm[vsphere]
+pip install "h2kvm[vsphere] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl"
 ```
 
 ### libvirt: "cannot access storage file"
@@ -503,4 +503,3 @@ apt install ovmf
 
 - [YAML Examples](../../examples/yaml/70-complete-workflows/) — Distro-specific vSphere to libvirt configs
 - [vSphere YAML Examples](../../examples/yaml/60-vsphere/) — Individual vSphere operations
-- [Installation Guide](../02-Installation.md) — Full installation instructions

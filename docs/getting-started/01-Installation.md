@@ -20,17 +20,17 @@
 
 Install h2kvm and **all** dependencies on a fresh Fedora, RHEL, Ubuntu, Debian, or openSUSE machine.
 
-From PyPI:
+From the GitHub release:
 
 ```bash
-pip install "h2kvm==1.4.0"
+pip install "h2kvm[guestkit] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl"
 ```
 
 Or from source:
 
 ```bash
-git clone https://github.com/zyvorai/h2kvm.git
-cd h2kvm
+git clone https://github.com/zyvorai/zyvor-h2kvm.git
+cd zyvor-h2kvm
 sudo ./scripts/quickstart.sh
 ```
 
@@ -182,8 +182,8 @@ ls /dev/kvm     # Should exist if KVM is available
 ### Quick start (recommended: editable install)
 
 ```bash
-git clone https://github.com/zyvorai/h2kvm.git
-cd h2kvm
+git clone https://github.com/zyvorai/zyvor-h2kvm.git
+cd zyvor-h2kvm
 
 python3 -m venv .venv
 source .venv/bin/activate
@@ -235,12 +235,12 @@ brew install argcomplete              # macOS
 After installation, you can use tab completion:
 
 ```bash
-h2kvm --<TAB>              # Shows all available options
-h2kvm --vm<TAB>            # Completes to --vmdk, --vm-name, etc.
-h2kvm --vmdk /path/<TAB>   # Path completion
+h2kvmctl --<TAB>              # Shows all available options
+h2kvmctl --vm<TAB>            # Completes to --vmdk, --vm-name, etc.
+h2kvmctl --vmdk /path/<TAB>   # Path completion
 ```
 
-For detailed installation instructions and troubleshooting, see [completions/README.md](../completions/README.md).
+For detailed installation instructions and troubleshooting, see [completions/README.md](../../completions/README.md).
 
 ### Automated Installation (Recommended)
 
@@ -523,14 +523,14 @@ Run h2kvm in a Linux container:
 
 ```bash
 # Build container
-docker build -t h2kvm .
+docker build --target cli -t h2kvm .
 
 # Run with volume mounts
 docker run -it --rm \
   --privileged \
   -v $(pwd)/input:/input \
   -v $(pwd)/output:/output \
-  h2kvm local --vmdk /input/disk.vmdk --to-output /output/disk.qcow2
+  h2kvm --cmd local --vmdk /input/disk.vmdk --to-output /output/disk.qcow2
 ```bash
 
 ### Option 3: Use a Linux VM
@@ -576,8 +576,8 @@ sudo apt-get install -y \
   libvirt-clients libvirt-daemon-system
 
 # Clone and install h2kvm
-git clone https://github.com/zyvorai/h2kvm.git
-cd h2kvm
+git clone https://github.com/zyvorai/zyvor-h2kvm.git
+cd zyvor-h2kvm
 
 python3 -m venv .venv
 source .venv/bin/activate
@@ -598,7 +598,7 @@ pip install -e .
 docker run -it --rm --privileged `
   -v C:\VMs\input:/input `
   -v C:\VMs\output:/output `
-  h2kvm local --vmdk /input/disk.vmdk --to-output /output/disk.qcow2
+  h2kvm --cmd local --vmdk /input/disk.vmdk --to-output /output/disk.qcow2
 ```bash
 
 ---
@@ -636,7 +636,7 @@ docker build -t h2kvm .
 docker run -it --rm --privileged \
   -v /path/to/input:/input \
   -v /path/to/output:/output \
-  h2kvm local --vmdk /input/disk.vmdk --to-output /output/disk.qcow2
+  h2kvm --cmd local --vmdk /input/disk.vmdk --to-output /output/disk.qcow2
 ```bash
 
 ### Using Podman
@@ -644,11 +644,11 @@ docker run -it --rm --privileged \
 Podman works the same as Docker:
 
 ```bash
-podman build -t h2kvm .
+podman build --target cli -t h2kvm .
 podman run -it --rm --privileged \
   -v /path/to/input:/input:Z \
   -v /path/to/output:/output:Z \
-  h2kvm local --vmdk /input/disk.vmdk --to-output /output/disk.qcow2
+  h2kvm --cmd local --vmdk /input/disk.vmdk --to-output /output/disk.qcow2
 ```bash
 
 **Note:** The `:Z` suffix is required for SELinux systems (Fedora/RHEL).

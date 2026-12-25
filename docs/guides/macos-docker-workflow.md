@@ -36,8 +36,8 @@ docker run --rm --privileged \
 
 ```bash
 # Clone repo
-git clone https://github.com/zyvorai/h2kvm.git
-cd h2kvm
+git clone https://github.com/zyvorai/zyvor-h2kvm.git
+cd zyvor-h2kvm
 
 # Build container
 docker build -t h2kvm .

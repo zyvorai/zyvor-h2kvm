@@ -711,9 +711,7 @@ if __name__ == "__main__":
 
 ## See Also
 
-- **[Migration Validation Guide](../features/migration-validation.md)**: Feature documentation
 - **[Rollback API](rollback-api.md)**: Rollback failed migrations
-- **[GuestKit API](guestkit-api.md)**: Guest filesystem manipulation
 - **[Troubleshooting Guide](../guides/troubleshooting.md)**: Resolve validation failures
 
 ---

@@ -224,7 +224,7 @@ set-priority    - Change job priority
 ```ini
 [Unit]
 Description=H2KVM Conversion Daemon
-Documentation=https://github.com/zyvorai/h2kvm
+Documentation=https://github.com/zyvorai/zyvor-h2kvm
 After=network.target libvirtd.service
 Wants=libvirtd.service
 
@@ -272,7 +272,7 @@ WantedBy=multi-user.target
 ```ini
 [Unit]
 Description=H2KVM Export Daemon (Go)
-Documentation=https://github.com/zyvorai/h2kvm
+Documentation=https://github.com/zyvorai/zyvor-h2kvm
 After=network-online.target
 Wants=network-online.target h2kvm-daemon.service
 
@@ -887,7 +887,7 @@ restorecon -Rv /var/lib/h2kvm/
 **1. Install Prerequisites:**
 ```bash
 # Python daemon
-sudo pip3 install h2kvm
+sudo pip3 install https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl
 
 # Go daemon
 sudo wget https://github.com/ssahani/hypersdk/releases/latest/download/hypervisord

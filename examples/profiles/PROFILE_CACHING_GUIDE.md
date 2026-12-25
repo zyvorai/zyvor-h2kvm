@@ -408,9 +408,7 @@ get_global_cache().log_statistics()
 
 ## Related Documentation
 
-- [Migration Profiles Guide](../../h2kvm/profiles/README.md)
-- [Batch Migration Guide](../../docs/Batch-Migration-Features-Guide.md)
-- [ProfileCache API Reference](../../h2kvm/profiles/profile_cache.py)
+- [ProfileCache API Reference](../../h2kvm/orchestration/profiles/profile_cache.py)
 
 ## Conclusion
 

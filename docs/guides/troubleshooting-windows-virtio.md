@@ -173,6 +173,6 @@ The VM will boot with emulated hardware (slower but universally compatible). Vir
 
 ## See Also
 
-- [Windows Migration Tutorial](../../tutorials/06-windows-migration.md)
-- [VirtIO Config Reference](../../architecture/GUESTKIT.md)
-- [Test Config: Windows 10](../../../test-confs/win10-migration.yaml)
+- [Windows Migration Tutorial](../tutorials/06-windows-migration.md)
+- [VirtIO Config Reference](../architecture/GUESTKIT.md)
+- [Test Config: Windows 10](../../test-confs/win10-migration.yaml)

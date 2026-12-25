@@ -13,7 +13,6 @@ If something matters, put it in YAML.
 
 Before following this guide, you should have:
 
-- ✓ Completed the [Installation](02-Installation.md)
 - ✓ Familiarity with basic h2kvm concepts
 - ✓ Root/sudo access to your system
 - ✓ Source VM files ready for migration
@@ -507,12 +506,9 @@ For more issues, see [Failure Modes](troubleshooting.md).
 
 Continue your migration journey:
 
-- **[CLI Reference](04-CLI-Reference.md)** - Complete command options
-- **[YAML Examples](05-YAML-Examples.md)** - Configuration templates
-- **[Cookbook](06-Cookbook.md)** - Common scenarios
 - **[Troubleshooting](troubleshooting.md)** - When things go wrong
 
 ## Getting Help
 
-Found an issue? [Report it on GitHub](https://github.com/zyvorai/h2kvm/issues)
+Found an issue? [Report it on GitHub](https://github.com/zyvorai/zyvor-h2kvm/issues)
 

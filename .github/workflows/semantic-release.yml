@@ -66,12 +66,6 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          # Attach assets even if PyPI publish fails later.
+          # Attach the built packages to the release.
           gh release upload "${{ steps.release.outputs.tag }}" dist/* --clobber
 
-      - name: Publish to PyPI
-        if: steps.release.outputs.released == 'true'
-        continue-on-error: true
-        uses: pypa/gh-action-pypi-publish@release/v1
-        with:
-          password: ${{ secrets.PYPI_API_TOKEN }}

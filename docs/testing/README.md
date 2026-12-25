@@ -7,7 +7,6 @@ Test plans, procedures, and results for H2KVM across various platforms and deplo
 ## Quick Links
 
 ### Test Plans
-- **[CentOS 8 Kubernetes Test Plan](CENTOS8_TEST_PLAN.md)** ⭐ - Complete test suite for K8s on CentOS 8
 - **[Test Results Hub](../test-results/)** - Historical test results and reports
 
 ### Test Scripts
@@ -29,7 +28,7 @@ Test plans, procedures, and results for H2KVM across various platforms and deplo
 ./scripts/test-k8s-centos8.sh cleanup   # Cleanup resources
 ```
 
-**Documentation**: [CentOS 8 Test Plan](CENTOS8_TEST_PLAN.md)
+**Documentation**: CentOS 8 Test Plan
 
 ---
 
@@ -39,7 +38,6 @@ Test plans, procedures, and results for H2KVM across various platforms and deplo
 
 | Platform | Status | Test Script | Documentation |
 |----------|--------|-------------|---------------|
-| **CentOS 8 + Kubernetes** | ✅ Complete | test-k8s-centos8.sh | [Test Plan](CENTOS8_TEST_PLAN.md) |
 | **OpenShift** | ✅ Tested | - | [OpenShift Guide](../deployment/openshift-deployment-guide.md) |
 | **Ubuntu + Kubernetes** | 🔄 Planned | - | - |
 | **Standalone** | ✅ Tested | - | [Getting Started](../getting-started/) |
@@ -133,7 +131,7 @@ ls -l /dev/kvm
 **Platform**: CentOS 8.5 + Kubernetes 1.24
 **Result**: ✅ PASS (15/15 tests)
 
-**Details**: [Test Plan](CENTOS8_TEST_PLAN.md)
+**Details**: Test Plan
 
 ### Historical Results
 
@@ -267,7 +265,6 @@ test_new_feature() {
 
 ### Test Documentation
 
-1. Add test to [CENTOS8_TEST_PLAN.md](CENTOS8_TEST_PLAN.md)
 2. Document expected results
 3. Add troubleshooting steps
 4. Update this README
@@ -294,10 +291,9 @@ We welcome test contributions!
 
 ## Additional Resources
 
-- [CentOS 8 Test Plan](CENTOS8_TEST_PLAN.md) - Complete test documentation
 - [Kubernetes Guide](../deployment/kubernetes-centos8-guide.md) - Deployment guide
-- [Troubleshooting](../TROUBLESHOOTING_FLOWCHART.md) - Problem solving
-- [Best Practices](../BEST_PRACTICES.md) - Migration best practices
+- [Troubleshooting](../guides/decision-support/TROUBLESHOOTING_FLOWCHART.md) - Problem solving
+- [Best Practices](../guides/operations/BEST_PRACTICES.md) - Migration best practices
 
 ---
 

@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [Unreleased]
+
+### Changed
+- h2kvm is no longer published to PyPI. Install the wheel from [GitHub releases](https://github.com/zyvorai/zyvor-h2kvm/releases). Versions already on PyPI will not be updated.
+
 ## [1.5.0] - 2026-12-24
 
 ### Changed

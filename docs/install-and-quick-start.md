@@ -8,17 +8,17 @@ Install h2kvm, run the first conversion, and find the surfaces (CLI, web, operat
 
 ## Install
 
-**v1.4.0** — on PyPI. GuestKit, the offline repair engine, is the `guestkit` extra.
+**v1.5.0** — wheel on [GitHub releases](https://github.com/zyvorai/zyvor-h2kvm/releases). GuestKit, the offline repair engine, is the `guestkit` extra.
 
 ```bash
-pip install "h2kvm[guestkit]==1.4.0"
+pip install "h2kvm[guestkit] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl"
 ```
 
 From source (extras / development):
 
 ```bash
-git clone https://github.com/zyvorai/h2kvm.git
-cd h2kvm
+git clone https://github.com/zyvorai/zyvor-h2kvm.git
+cd zyvor-h2kvm
 pip install -e ".[full]"
 ```
 
@@ -28,9 +28,9 @@ Shell Completion is optional. Install argcomplete, then see [docs/getting-starte
 
 | Artifact | Where |
 |----------|--------|
-| **h2kvm 1.4.0** | [PyPI](https://pypi.org/project/h2kvm/1.4.0/) |
-| **hypersdk-guestkit ≥ 1.1.0** | [PyPI](https://pypi.org/project/hypersdk-guestkit/) |
-| **Operator image** | `ghcr.io/zyvorai/h2kvm/operator:v1.4.0` |
+| **h2kvm 1.5.0** | [GitHub releases](https://github.com/zyvorai/zyvor-h2kvm/releases) |
+| **hypersdk-guestkit ≥ 1.2.0** | [PyPI](https://pypi.org/project/hypersdk-guestkit/) |
+| **Operator image** | `ghcr.io/zyvorai/zyvor-h2kvm/operator:v1.5.0` |
 
 ## Quick start
 
@@ -47,17 +47,17 @@ h2kvmctl --cmd vsphere --vcenter vc.example.com --vc-user admin \
   --kairon-serve 0.0.0.0:8099 --kairon-advertise-url http://10.0.0.5:8099
 # Legacy KubeVirt target: replace the --kairon-* flags with --deploy-k8s --k8s-namespace vms
 
-# Web dashboard
-h2kweb
-# → https://localhost:5070
+# Web dashboard (Go; build it from a source checkout)
+make -C web && ./web/h2kweb
+# → https://localhost:5070 (self-signed certificate by default)
 
 # Kubernetes operator
-kubectl apply -f operator/deploy/
+make -C operator deploy   # first set the image in operator/config/manager/
 ```
 
 | Surface | What you get |
 |---------|----------------|
-| **CLI** | `h2kvmctl` / `h2k` |
+| **CLI** | `h2kvmctl` (`scripts/h2k` wraps the Kubernetes workflow) |
 | **Web** | h2kweb dashboard — `web/` |
 | **Operator** | K8s / OpenShift — `operator/`, `olm/` |
 | **Helm** | Production charts — `helm/` |

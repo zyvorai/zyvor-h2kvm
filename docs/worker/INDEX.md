@@ -53,14 +53,12 @@ Complete guide to the h2kvm Worker Job Protocol v1 for production Kubernetes dep
    - Alert rules
    - Production DaemonSet
 
-7. **[../deployment/v1.2.0-enhancements.md](../deployment/v1.2.0-enhancements.md)** - v1.2.0 Features
    - Metrics integration
    - Grafana dashboard (9 panels)
    - Helm charts
    - Template helpers
    - Conditional resources
 
-8. **[../deployment/v1.3.0-cicd-ops.md](../deployment/v1.3.0-cicd-ops.md)** - v1.3.0 Features
    - GitHub Actions CI/CD
    - GitLab CI pipeline
    - Backup/restore scripts
@@ -69,7 +67,6 @@ Complete guide to the h2kvm Worker Job Protocol v1 for production Kubernetes dep
 
 ### Operator Development (Future)
 
-9. **[../../k8s/operator/README.md](../../k8s/operator/README.md)** - Operator Roadmap
    - MigrationJob CRD
    - Controller architecture
    - Development roadmap
@@ -78,7 +75,6 @@ Complete guide to the h2kvm Worker Job Protocol v1 for production Kubernetes dep
 
 ### Release Information
 
-10. **[../../RELEASE_NOTES_v1.3.0.md](../../RELEASE_NOTES_v1.3.0.md)** - Latest Release
     - What's new in v1.3.0
     - Upgrade instructions
     - Breaking changes
@@ -98,17 +94,14 @@ Complete guide to the h2kvm Worker Job Protocol v1 for production Kubernetes dep
 **DevOps Engineers**
 1. [k8s/README.md](../../k8s/README.md) - kubectl deployment
 2. [helm/README.md](../../helm/h2kvm-worker/README.md) - Helm installation
-3. [v1.3.0-cicd-ops.md](../deployment/v1.3.0-cicd-ops.md) - CI/CD setup
 
 **SRE / Operations**
 1. [production-enhancements.md](../deployment/production-enhancements.md) - Monitoring
-2. [v1.3.0-cicd-ops.md](../deployment/v1.3.0-cicd-ops.md) - Backup/restore
 3. [WORKER_PROTOCOL_SUMMARY.md](../deployment/WORKER_PROTOCOL_SUMMARY.md) - Architecture
 
 **Architects**
 1. [WORKER_PROTOCOL_SUMMARY.md](../deployment/WORKER_PROTOCOL_SUMMARY.md) - Full overview
 2. [PROTOCOL_SPEC.md](PROTOCOL_SPEC.md) - Technical details
-3. [operator/README.md](../../k8s/operator/README.md) - Future direction
 
 ### By Task
 
@@ -123,17 +116,14 @@ Complete guide to the h2kvm Worker Job Protocol v1 for production Kubernetes dep
 - [PROTOCOL_SPEC.md](PROTOCOL_SPEC.md) - JSON schema
 
 **Monitor Jobs**
-- [v1.2.0-enhancements.md](../deployment/v1.2.0-enhancements.md) - Grafana dashboard
 - [production-enhancements.md](../deployment/production-enhancements.md) - Prometheus metrics
 - [PROTOCOL_SPEC.md](PROTOCOL_SPEC.md) - Event streaming
 
 **Operate Workers**
-- [v1.3.0-cicd-ops.md](../deployment/v1.3.0-cicd-ops.md) - Backup/restore
 - [helm/README.md](../../helm/h2kvm-worker/README.md) - Helm operations
 - [k8s/README.md](../../k8s/README.md) - Troubleshooting
 
 **Set Up CI/CD**
-- [v1.3.0-cicd-ops.md](../deployment/v1.3.0-cicd-ops.md) - GitHub Actions + GitLab CI
 - [.github/workflows/](../../.github/workflows/) - Workflow files
 - [.gitlab-ci.yml](../../.gitlab-ci.yml) - GitLab config
 
@@ -166,7 +156,6 @@ Complete guide to the h2kvm Worker Job Protocol v1 for production Kubernetes dep
 
 ### Path 4: Operator Development (Future)
 
-1. Read [operator/README.md](../../k8s/operator/README.md) (30 min)
 2. Install CRDs: `kubectl apply -f k8s/operator/crds/` (10 min)
 3. Study MigrationJob spec (30 min)
 4. Review operator frameworks (Kopf, Operator SDK) (1 hour)
@@ -338,9 +327,9 @@ RELEASE_NOTES_v1.3.0.md         Latest release notes
 
 Found a documentation issue?
 
-1. Check if it's already reported: [GitHub Issues](https://github.com/zyvorai/h2kvm/issues)
-2. Submit improvement: [GitHub Pull Request](https://github.com/zyvorai/h2kvm/pulls)
-3. Discuss ideas: [GitHub Discussions](https://github.com/zyvorai/h2kvm/discussions)
+1. Check if it's already reported: [GitHub Issues](https://github.com/zyvorai/zyvor-h2kvm/issues)
+2. Submit improvement: [GitHub Pull Request](https://github.com/zyvorai/zyvor-h2kvm/pulls)
+3. Discuss ideas: [GitHub Discussions](https://github.com/zyvorai/zyvor-h2kvm/discussions)
 
 **Documentation Standards:**
 - Use markdown (.md files)
@@ -362,8 +351,8 @@ Found a documentation issue?
 
 ### Support
 
-- **GitHub Issues:** [Report bugs](https://github.com/zyvorai/h2kvm/issues)
-- **Discussions:** [Ask questions](https://github.com/zyvorai/h2kvm/discussions)
+- **GitHub Issues:** [Report bugs](https://github.com/zyvorai/zyvor-h2kvm/issues)
+- **Discussions:** [Ask questions](https://github.com/zyvorai/zyvor-h2kvm/discussions)
 - **Examples:** [k8s/worker/examples/](../../k8s/worker/examples/)
 
 ### Enterprise Support
@@ -380,7 +369,7 @@ Based on your role:
 **I'm deploying to k3d** → [k8s/README.md](../../k8s/README.md)
 **I'm deploying to production** → [WORKER_PROTOCOL_SUMMARY.md](../deployment/WORKER_PROTOCOL_SUMMARY.md)
 **I want to use Helm** → [helm/README.md](../../helm/h2kvm-worker/README.md)
-**I need to set up CI/CD** → [v1.3.0-cicd-ops.md](../deployment/v1.3.0-cicd-ops.md)
+**I need to set up CI/CD** → v1.3.0-cicd-ops.md
 **I want to contribute** → [PROTOCOL_SPEC.md](PROTOCOL_SPEC.md)
 
 ---

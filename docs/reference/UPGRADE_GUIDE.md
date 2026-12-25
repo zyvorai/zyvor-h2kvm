@@ -256,7 +256,7 @@ kubectl rollout undo deployment/h2kvm-operator -n h2kvm-system
 
 # Or deploy specific version
 kubectl set image deployment/h2kvm-operator \
-  h2kvm-operator=ghcr.io/your-org/h2kvm-operator:v1.5.0 \
+  h2kvm-operator=ghcr.io/zyvorai/zyvor-h2kvm-operator:v1.5.0 \
   -n h2kvm-system
 ```
 
@@ -483,7 +483,7 @@ If you encounter issues:
 1. Check logs: `kubectl logs -n h2kvm-system deployment/h2kvm-operator`
 2. Review events: `kubectl get events --sort-by='.lastTimestamp' | grep -i migration`
 3. Check metrics: `curl http://localhost:8080/metrics`
-4. File issue: https://github.com/zyvorai/h2kvm/issues
+4. File issue: https://github.com/zyvorai/zyvor-h2kvm/issues
 
 ## Summary
 

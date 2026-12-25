@@ -494,17 +494,16 @@ kubectl delete namespace h2kvm-system
 ## Next Steps
 
 - **[Full Kubernetes Guide](kubernetes-centos8-guide.md)** - Complete documentation
-- **[Production Deployment](../deployment/kubernetes.md)** - Production-grade setup
-- **[Monitoring](../MONITORING_GUIDE.md)** - Set up monitoring
-- **[Best Practices](../BEST_PRACTICES.md)** - Migration best practices
+- **[Monitoring](../guides/operations/MONITORING_GUIDE.md)** - Set up monitoring
+- **[Best Practices](../guides/operations/BEST_PRACTICES.md)** - Migration best practices
 
 ---
 
 ## Support
 
-- **Documentation**: [https://github.com/zyvorai/h2kvm/docs](https://github.com/zyvorai/h2kvm/docs)
-- **Issues**: [https://github.com/zyvorai/h2kvm/issues](https://github.com/zyvorai/h2kvm/issues)
-- **Discussions**: [https://github.com/zyvorai/h2kvm/discussions](https://github.com/zyvorai/h2kvm/discussions)
+- **Documentation**: [https://github.com/zyvorai/zyvor-h2kvm/docs](https://github.com/zyvorai/zyvor-h2kvm/docs)
+- **Issues**: [https://github.com/zyvorai/zyvor-h2kvm/issues](https://github.com/zyvorai/zyvor-h2kvm/issues)
+- **Discussions**: [https://github.com/zyvorai/zyvor-h2kvm/discussions](https://github.com/zyvorai/zyvor-h2kvm/discussions)
 
 ---
 

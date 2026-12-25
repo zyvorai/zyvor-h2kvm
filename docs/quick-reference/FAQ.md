@@ -56,7 +56,7 @@ H2KVM is an enterprise-grade VM migration toolkit that converts virtual machines
 - **Batch Processing**: Parallel multi-VM migrations
 - **Enterprise Ready**: Kubernetes operator, monitoring, HA
 
-**See**: [Main Documentation](index.md)
+**See**: [Main Documentation](../index.md)
 
 ---
 
@@ -100,7 +100,7 @@ Unlike traditional migration tools that "boot and hope," H2KVM applies **determi
 - Security (SCCs, RBAC)
 - Audit logging
 
-**See**: [Test Results](test-results/TEST_RESULTS.md)
+**See**: [Test Results](../test-results/TEST_RESULTS.md)
 
 ---
 
@@ -130,7 +130,7 @@ Unlike traditional migration tools that "boot and hope," H2KVM applies **determi
 - ✅ raw
 - ✅ VDI (VirtualBox)
 
-**See**: [OS Support](os-support/README.md)
+**See**: [OS Support](../os-support/README.md)
 
 ---
 
@@ -149,14 +149,14 @@ Unlike traditional migration tools that "boot and hope," H2KVM applies **determi
    - **Downtime**: <5 seconds for final switchover
    - **Duration**: Preparation + quick switchover
    - **Best for**: Production systems
-   - **See**: [Live Fix Guide](guides/migration/playbooks.md#live-fix)
+   - **See**: [Live Fix Guide](../guides/migration/playbooks.md#live-fix)
 
 3. **Batch Migration**
    - **Downtime**: Per VM (can stagger)
    - **Duration**: Parallel processing
    - **Best for**: Multiple VMs
 
-**See**: [Migration Playbooks](guides/migration/playbooks.md)
+**See**: [Migration Playbooks](../guides/migration/playbooks.md)
 
 ---
 
@@ -168,14 +168,14 @@ Unlike traditional migration tools that "boot and hope," H2KVM applies **determi
 
 ```bash
 # Full installation (recommended)
-pip install "h2kvm[full]"
+pip install "h2kvm[full] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl"
 
 # Minimal installation
-pip install h2kvm
+pip install https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl
 
 # From source
-git clone https://github.com/zyvorai/h2kvm.git
-cd h2kvm
+git clone https://github.com/zyvorai/zyvor-h2kvm.git
+cd zyvor-h2kvm
 pip install -e ".[full]"
 ```
 
@@ -183,10 +183,10 @@ pip install -e ".[full]"
 
 ```bash
 h2kvmctl --version
-h2kvm --version
+h2kvmctl --version
 ```
 
-**See**: [Installation Guide](getting-started/01-Installation.md)
+**See**: [Installation Guide](../getting-started/01-Installation.md)
 
 ---
 
@@ -208,7 +208,7 @@ h2kvm --version
 - libguestfs + Python bindings (auto-used for LVM/LUKS disks)
   - `sudo dnf install libguestfs-tools python3-libguestfs`
 
-**See**: [System Requirements](getting-started/README.md#prerequisites)
+**See**: [System Requirements](../getting-started/README.md#prerequisites)
 
 ---
 
@@ -250,7 +250,7 @@ sudo -i
 h2kvmctl --config migration.yaml
 ```
 
-**Security**: See [Security Best Practices](guides/security-best-practices.md)
+**Security**: See [Security Best Practices](../guides/security-best-practices.md)
 
 ---
 
@@ -274,7 +274,7 @@ h2kvmctl --config migration.yaml
    # Via OperatorHub or Helm
    ```
 
-**See**: [Container Deployment Guide](deployment/container-deployment-guide.md)
+**See**: [Container Deployment Guide](../deployment/container-deployment-guide.md)
 
 ---
 
@@ -300,7 +300,7 @@ h2kvmctl --config migration.yaml
 - Fixes enabled
 - System performance
 
-**See**: [Performance Metrics](test-results/README.md#migration-time-benchmarks)
+**See**: [Performance Metrics](../test-results/README.md#migration-time-benchmarks)
 
 ---
 
@@ -337,7 +337,7 @@ windows_drivers: true
 # virtio_drivers_dir: /custom/path  # optional — only needed to override the standard path
 ```
 
-**See**: [Windows Migration Guide](os-support/windows/guide.md)
+**See**: [Windows Migration Guide](../os-support/windows/guide.md)
 
 ---
 
@@ -369,7 +369,7 @@ EOF
 
 **Then update libvirt XML to include both disks.**
 
-**See**: [Recipe #10](recipes/README.md#recipe-10-multi-disk-vm)
+**See**: [Recipe #10](../recipes/README.md#recipe-10-multi-disk-vm)
 
 ---
 
@@ -394,7 +394,7 @@ regen_initramfs: true
 2. Apply fixes while running
 3. Quick switchover (<5s downtime)
 
-**See**: [Migration Playbooks](guides/migration/playbooks.md#live-fix)
+**See**: [Migration Playbooks](../guides/migration/playbooks.md#live-fix)
 
 ---
 
@@ -425,7 +425,7 @@ output_dir: /kvm/batch
 
 Submit multiple MigrationJob CRDs.
 
-**See**: [Batch Migration Guide](guides/migration/batch-features.md)
+**See**: [Batch Migration Guide](../guides/migration/batch-features.md)
 
 ---
 
@@ -447,7 +447,7 @@ Submit multiple MigrationJob CRDs.
 - ✅ raw
 - ✅ VDI (VirtualBox)
 
-**See**: [CLI Reference](guides/cli/reference.md)
+**See**: [CLI Reference](../guides/cli/reference.md)
 
 ---
 
@@ -480,7 +480,7 @@ sudo h2kvmctl --config migration.yaml
 # Linux: cryptsetup luksFormat
 ```
 
-**See**: [Security Best Practices](guides/security-best-practices.md)
+**See**: [Security Best Practices](../guides/security-best-practices.md)
 
 ---
 
@@ -500,7 +500,7 @@ sudo h2kvmctl --config migration.yaml
 3. Export VM or migrate VMDK
 ```
 
-**See**: [VMDK Inspector](features/vmdk-inspector.md)
+**See**: [VMDK Inspector](../features/vmdk-inspector.md)
 
 ---
 
@@ -610,7 +610,7 @@ docker run --cpus=2 ghcr.io/zyvorai/h2kvm:latest python3 -c \
 # Output: 2 (not 16+)
 ```
 
-**See**: [CPU Detector](../../h2kvm/utils/cpu.py)
+**See**: CPU Detector
 
 ---
 
@@ -754,7 +754,7 @@ initramfs_add_drivers:
 # grub is auto-handled
 ```
 
-**See**: [Troubleshooting Guide](guides/troubleshooting.md#boot-failures)
+**See**: [Troubleshooting Guide](../guides/troubleshooting.md#boot-failures)
 
 ---
 
@@ -790,7 +790,7 @@ ip link  # Check interface name
 nmcli device  # Check NetworkManager
 ```
 
-**See**: [Troubleshooting Guide](guides/troubleshooting.md#network-issues)
+**See**: [Troubleshooting Guide](../guides/troubleshooting.md#network-issues)
 
 ---
 
@@ -825,7 +825,7 @@ nmcli device  # Check NetworkManager
    ./scripts/vmdk_inspect.py /path/to/vm.vmdk
    ```
 
-**See**: [Troubleshooting Guide](guides/troubleshooting.md)
+**See**: [Troubleshooting Guide](../guides/troubleshooting.md)
 
 ---
 
@@ -853,30 +853,30 @@ qemu-img snapshot -a before_migration vm.qcow2
 cp /vmware/original.vmdk /backup/original.vmdk.backup
 ```
 
-**See**: [Migration Playbooks](guides/migration/playbooks.md#rollback-procedures)
+**See**: [Migration Playbooks](../guides/migration/playbooks.md#rollback-procedures)
 
 ---
 
 ## Additional Resources
 
 ### Documentation
-- **[Main Documentation Hub](index.md)** - Complete documentation
-- **[Getting Started](getting-started/)** - Installation and setup
-- **[Tutorials](tutorials/)** - Step-by-step learning
-- **[Recipes](recipes/)** - Quick solutions
-- **[Troubleshooting](guides/troubleshooting.md)** - Fix common issues
+- **[Main Documentation Hub](../index.md)** - Complete documentation
+- **[Getting Started](../getting-started/)** - Installation and setup
+- **[Tutorials](../tutorials/)** - Step-by-step learning
+- **[Recipes](../recipes/)** - Quick solutions
+- **[Troubleshooting](../guides/troubleshooting.md)** - Fix common issues
 
 ### Support
-- **GitHub Issues**: [Report bugs](https://github.com/zyvorai/h2kvm/issues)
-- **GitHub Discussions**: [Ask questions](https://github.com/zyvorai/h2kvm/discussions)
+- **GitHub Issues**: [Report bugs](https://github.com/zyvorai/zyvor-h2kvm/issues)
+- **GitHub Discussions**: [Ask questions](https://github.com/zyvorai/zyvor-h2kvm/discussions)
 
 ### Examples
-- **[Migration Recipes](recipes/)** - Real-world examples
-- **[Config Examples](../examples/)** - Sample configurations
+- **[Migration Recipes](../recipes/)** - Real-world examples
+- **[Config Examples](../../examples/)** - Sample configurations
 
 ---
 
-**Can't find your question?** [Ask on GitHub Discussions](https://github.com/zyvorai/h2kvm/discussions)
+**Can't find your question?** [Ask on GitHub Discussions](https://github.com/zyvorai/zyvor-h2kvm/discussions)
 
 ---
 

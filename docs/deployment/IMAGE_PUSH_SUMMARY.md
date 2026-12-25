@@ -100,7 +100,7 @@ git tag -a v2.1.0 -m "Release v2.1.0 - OpenShift Container Platform support"
 git push origin v2.1.0
 ```
 
-Then create release at: https://github.com/zyvorai/h2kvm/releases/new
+Then create release at: https://github.com/zyvorai/zyvor-h2kvm/releases/new
 
 ### 4. Test Deployment
 ```bash
@@ -132,6 +132,6 @@ Make them public (if not already):
 **Push Status:** ✅ COMPLETE
 **Ready for:** Deployment, Git tagging, GitHub release
 **Registry URLs:**
-- Operator: https://github.com/zyvorai/h2kvm/pkgs/container/h2kvm
+- Operator: https://github.com/zyvorai/zyvor-h2kvm/pkgs/container/h2kvm
 - Bundle: https://github.com/zyvorai/h2kvm-operator-bundle/pkgs/container/h2kvm-operator-bundle
 

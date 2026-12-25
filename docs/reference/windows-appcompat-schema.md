@@ -568,7 +568,6 @@ cat C:\RLM\license.rlm
 - [Advanced Windows Support Roadmap](../roadmap/Advanced-Windows-Support.md)
 - [Windows Configuration Schema](../reference/windows-configuration-schema.md)
 - [Windows Migration Guide](../os-support/windows/guide.md)
-- [Configuration Loader](../reference/config-loader.md)
 
 ---
 

@@ -70,7 +70,7 @@ class AzureExporter:
                 2,
                 "Azure export requires the Azure Python SDK, which is not installed.\n"
                 "Install with: pip install azure-identity azure-mgmt-compute azure-mgmt-network azure-storage-blob\n"
-                "Or install with Azure support: pip install h2kvm[azure]",
+                "Or add the [azure] extra (github.com/zyvorai/zyvor-h2kvm/releases)",
             )
 
         Log.step(self.logger, "Azure export initializing...")

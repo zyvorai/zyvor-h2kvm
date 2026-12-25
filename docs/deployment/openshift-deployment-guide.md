@@ -839,10 +839,9 @@ oc delete project h2kvm-system
 - [Helm Chart README](../../helm/h2kvm-operator/README.md)
 - [OLM Bundle Guide](../../olm/README.md)
 - [Worker Protocol Spec](../worker/PROTOCOL_SPEC.md)
-- [Comprehensive v2.0 Features](v2.0.0-comprehensive-features.md)
-- [GitHub Repository](https://github.com/zyvorai/h2kvm)
+- [GitHub Repository](https://github.com/zyvorai/zyvor-h2kvm)
 
 ---
 
-**Support**: https://github.com/zyvorai/h2kvm/issues
+**Support**: https://github.com/zyvorai/zyvor-h2kvm/issues
 **License**: MIT

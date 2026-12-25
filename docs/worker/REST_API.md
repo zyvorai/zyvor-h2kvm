@@ -1010,7 +1010,6 @@ async def list_workers():
 - [Worker Protocol Specification](PROTOCOL_SPEC.md)
 - [Quick Start Guide](QUICKSTART.md)
 - [Kubernetes Deployment](../../k8s/README.md)
-- [CLI Reference](../../h2kvm/worker/cli.py)
 
 ---
 

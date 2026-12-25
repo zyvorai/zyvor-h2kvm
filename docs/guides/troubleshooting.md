@@ -795,7 +795,5 @@ export VSPHERE_PASSWORD=pass       # vSphere password
 
 ## See Also
 
-- [Installation Guide](./02-Installation.md)
-- [Quick Start](./03-Quick-Start.md)
 - [Security Best Practices](./SECURITY-BEST-PRACTICES.md)
-- [API Reference](./API-Reference.md)
+- [API Reference](../reference/api/API-Reference.md)

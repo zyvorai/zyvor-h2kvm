@@ -630,12 +630,8 @@ Congratulations! You've mastered batch migration and automation workflows.
 **Continue Learning**:
 - **[Advanced Tutorial](03-advanced-features.md)**: Live migration, DR testing
 - **[Enterprise Tutorial](04-enterprise-deployment.md)**: Production deployment
-- **[API Reference](../api/cli-api.md)**: Programmatic batch migrations
 
 **Explore Features**:
-- **[Compliance & Audit](../features/compliance-audit.md)**: Compliance reporting
-- **[Rollback Framework](../features/rollback-framework.md)**: Recover from failures
-- **[Migration Validation](../features/migration-validation.md)**: Deep validation
 
 ---
 

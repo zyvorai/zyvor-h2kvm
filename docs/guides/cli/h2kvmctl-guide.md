@@ -42,7 +42,7 @@ Both `h2kvmctl` and `h2kvm` are installed together:
 
 ```bash
 # Install via pip
-pip install h2kvm
+pip install https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl
 
 # Both commands are now available
 h2kvmctl --version          # For interactive CLI usage (recommended)

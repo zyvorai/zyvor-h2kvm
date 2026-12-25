@@ -79,8 +79,8 @@ pip install pyyaml
 
 ```bash
 # Clone repository
-git clone https://github.com/your-org/h2kvm.git
-cd h2kvm
+git clone https://github.com/zyvorai/zyvor-h2kvm.git
+cd zyvor-h2kvm
 
 # Install Python dependencies
 pip install -r requirements.txt
@@ -729,7 +729,7 @@ sudo zypper install python3-guestfs
    ```
 
 4. **Report issues**:
-   - GitHub Issues: https://github.com/your-org/h2kvm/issues
+   - GitHub Issues: https://github.com/zyvorai/zyvor-h2kvm/issues
    - Include: Tool version, OS version, error message, VM disk format
 
 ---

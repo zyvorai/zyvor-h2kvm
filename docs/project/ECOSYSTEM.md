@@ -24,8 +24,8 @@
 The **h2kvm ecosystem** is a comprehensive VM migration solution consisting of three main projects:
 
 ### 1. **h2kvm** (Python)
-**Repository:** https://github.com/zyvorai/h2kvm
-**Release:** https://pypi.org/project/h2kvm/1.4.0/
+**Repository:** https://github.com/zyvorai/zyvor-h2kvm
+**Release:** https://github.com/zyvorai/zyvor-h2kvm/releases
 **Language:** Python 3.10+
 
 Production-grade VM migration toolkit that converts hypervisor disks (VMware, Hyper-V, AWS AMI, etc.) to KVM-compatible formats with automatic guest OS fixes.
@@ -318,14 +318,14 @@ Features:
 
 ### Install h2kvm (Python)
 
-#### Method 1: From PyPI (v1.4.0)
+#### Method 1: From the GitHub release (v1.5.0)
 
 ```bash
 # Install system dependencies
 sudo dnf install -y qemu-img qemu-system-x86  # Fedora/RHEL
 sudo apt install -y qemu-utils               # Ubuntu/Debian
 
-pip install "h2kvm==1.4.0"
+pip install https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl
 
 # Or from a clone with extras
 # pip install '.[full]'
@@ -337,8 +337,8 @@ pip install "h2kvm==1.4.0"
 #### Method 2: From Source
 
 ```bash
-git clone https://github.com/zyvorai/h2kvm
-cd h2kvm
+git clone https://github.com/zyvorai/zyvor-h2kvm
+cd zyvor-h2kvm
 
 # Install in development mode
 pip install -e .
@@ -874,15 +874,15 @@ systemctl restart hypervisord
 
 ### Report Issues
 
-- **h2kvm:** https://github.com/zyvorai/h2kvm/issues
+- **h2kvm:** https://github.com/zyvorai/zyvor-h2kvm/issues
 - **hypersdk:** https://github.com/ssahani/hypersdk/issues
 
 ### Development Setup
 
 **Python (h2kvm):**
 ```bash
-git clone https://github.com/zyvorai/h2kvm
-cd h2kvm
+git clone https://github.com/zyvorai/zyvor-h2kvm
+cd zyvor-h2kvm
 pip install -e '.[dev]'
 pytest tests/
 ```

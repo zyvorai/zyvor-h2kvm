@@ -35,10 +35,8 @@
 
 For Windows VM migration, you need:
 
-- ✓ h2kvm installed ([Installation Guide](02-Installation.md))
 - ✓ VirtIO drivers ISO downloaded
 - ✓ Windows source VM disk (VMDK, VHD, etc.)
-- ✓ Understanding of [Windows Boot Cycle](11-Windows-Boot-Cycle.md)
 
 This document explains **how h2kvm makes Windows reliably boot on KVM/QEMU** after coming from *any* hypervisor (VMware, Hyper-V, cloud images, raw disks).
 
@@ -354,12 +352,8 @@ virt-win-reg --unsafe-printable-strings windows.qcow2 \
 
 For Windows migrations:
 
-- **[Windows Boot Cycle](11-Windows-Boot-Cycle.md)** - Understanding Windows boot process
-- **[Windows Troubleshooting](12-Windows-Troubleshooting.md)** - Common Windows issues
-- **[Windows Networking](13-Windows-Networking.md)** - Network and driver configuration
 
 ## Getting Help
 
-- [Troubleshooting Guide](90-Failure-Modes.md)
-- [GitHub Issues](https://github.com/zyvorai/h2kvm/issues)
+- [GitHub Issues](https://github.com/zyvorai/zyvor-h2kvm/issues)
 

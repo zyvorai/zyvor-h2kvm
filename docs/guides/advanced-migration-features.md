@@ -607,5 +607,3 @@ h2kvm_conversion_compression_ratio{format="qcow2"}
 
 - [K8s-Native Migration](k8s-native-migration.md)
 - [Automated K8s Deployment](k8s-automated-deployment.md)
-- [Monitoring Setup](../operations/monitoring.md)
-- [Troubleshooting](../operations/troubleshooting.md)

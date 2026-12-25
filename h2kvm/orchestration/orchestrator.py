@@ -338,7 +338,7 @@ class Orchestrator:  # pylint: disable=too-many-instance-attributes  # coordinat
             "pyvmomi",
             solutions=[
                 "Install pyvmomi: pip install pyvmomi",
-                "Or install with vSphere support: pip install h2kvm[vsphere]",
+                "Or add the [vsphere] extra (github.com/zyvorai/zyvor-h2kvm/releases)",
             ],
             causes=["pyvmomi package not found in Python environment", "Virtual environment not activated"],
             doc_link="02-Installation.md#vsphere-integration",
@@ -685,7 +685,7 @@ class Orchestrator:  # pylint: disable=too-many-instance-attributes  # coordinat
                 msg=(
                     "Kubernetes deployment requires the 'kubernetes' Python package, which is not installed.\n"
                     "Install with: pip install kubernetes\n"
-                    "Or install with KubeVirt support: pip install h2kvm[kubernetes]"
+                    "Or add the [kubernetes] extra (github.com/zyvorai/zyvor-h2kvm/releases)"
                 ),
             ) from e
 

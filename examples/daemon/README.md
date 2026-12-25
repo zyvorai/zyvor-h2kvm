@@ -67,7 +67,3 @@ The metrics example includes:
 
 ## Documentation
 
-- [docs/10-Daemon-Mode.md](../../docs/10-Daemon-Mode.md) - Basic daemon mode
-- [docs/12-Enhanced-Daemon-User-Guide.md](../../docs/12-Enhanced-Daemon-User-Guide.md) - Enhanced features
-- [docs/13-Integrated-Daemon-Architecture.md](../../docs/13-Integrated-Daemon-Architecture.md) - Architecture
-- [docs/guides/98-Enhanced-Features.md](../../docs/guides/98-Enhanced-Features.md) - Feature documentation

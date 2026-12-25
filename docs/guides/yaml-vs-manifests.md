@@ -540,8 +540,8 @@ When the kubevirt stage runs, the daemon:
 ## See Also
 
 - [h2kvmctl CLI Guide](cli/h2kvmctl-guide.md)
-- [Manifest Workflow Documentation](../examples/manifest-workflow/README.md)
-- [YAML Configuration Examples](../examples/yaml/)
+- [Manifest Workflow Documentation](../../examples/manifest-workflow/README.md)
+- [YAML Configuration Examples](../../examples/yaml/)
 - [CLI Reference](cli/reference.md)
 
 ---

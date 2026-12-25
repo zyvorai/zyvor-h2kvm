@@ -6,8 +6,8 @@ Install h2kvm in an isolated Python virtual environment on any Linux distributio
 
 ```bash
 # Clone the repo
-git clone https://github.com/zyvorai/h2kvm.git
-cd h2kvm
+git clone https://github.com/zyvorai/zyvor-h2kvm.git
+cd zyvor-h2kvm
 
 # Install to /opt/h2kvm (recommended)
 sudo ./scripts/install-venv.sh

@@ -416,7 +416,7 @@ kubectl rollout restart deployment/hyperconversion-operator-controller-manager -
 
 ## Next Steps
 
-1. Read the [User Guide](./docs/operator/getting-started.md)
+1. Read the [User Guide](../docs/operator/getting-started.md)
 2. Review [Examples](./config/samples/)
 3. Check [Cloud-Init Templates](./templates/cloud-init/README.md)
 4. Learn about [Multi-Disk VMs](./docs/MULTI_DISK.md)

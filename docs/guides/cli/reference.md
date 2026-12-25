@@ -10,7 +10,6 @@ This document is the **interface contract** for the CLI as implemented by your *
 
 Before using h2kvm commands, ensure you have:
 
-- ✓ h2kvm installed (see [Installation Guide](02-Installation.md))
 - ✓ Root/sudo access
 - ✓ Required system dependencies (qemu-img, qemu-nbd, etc.)
 - ✓ Source VM disk files or access to source infrastructure
@@ -699,12 +698,9 @@ For more issues, see [Failure Modes](../troubleshooting.md).
 
 Continue your migration journey:
 
-- **[CLI Reference](04-CLI-Reference.md)** - Complete command options
-- **[YAML Examples](05-YAML-Examples.md)** - Configuration templates
-- **[Cookbook](06-Cookbook.md)** - Common scenarios
 - **[Troubleshooting](../troubleshooting.md)** - When things go wrong
 
 ## Getting Help
 
-Found an issue? [Report it on GitHub](https://github.com/zyvorai/h2kvm/issues)
+Found an issue? [Report it on GitHub](https://github.com/zyvorai/zyvor-h2kvm/issues)
 

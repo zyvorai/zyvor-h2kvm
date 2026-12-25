@@ -363,5 +363,4 @@ spec:
 ## See Also
 
 - [Getting Started Guide](getting-started.md)
-- [Examples](examples.md)
 - [Operator README](../../operator/README.md)

@@ -42,7 +42,7 @@ h2kvm --version
 ```
 
 **✅ Pass**: Version displays correctly
-**❌ Fail**: Command not found → [Install H2KVM](getting-started/01-Installation.md)
+**❌ Fail**: Command not found → [Install H2KVM](../../getting-started/01-Installation.md)
 
 ---
 
@@ -721,7 +721,7 @@ chmod +x pre-flight-check.sh
 Your system is ready for migrations! Next steps:
 
 1. **Plan your migration**
-   - [ ] Review [Migration Decision Tree](MIGRATION_DECISION_TREE.md)
+   - [ ] Review [Migration Decision Tree](../decision-support/MIGRATION_DECISION_TREE.md)
    - [ ] Choose migration approach
    - [ ] Prepare YAML configurations
 
@@ -753,7 +753,7 @@ Review warnings and decide if acceptable:
 Fix critical failures before proceeding:
 
 **Installation issues**:
-- Install H2KVM: `pip install "h2kvm[full]"`
+- Install H2KVM: `pip install "h2kvm[full] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl"`
 - Install dependencies: `dnf install qemu-img qemu-system-x86`
 
 **Resource issues**:
@@ -777,7 +777,7 @@ Fix critical failures before proceeding:
 pip list | grep h2kvm
 
 # If not installed
-pip install "h2kvm[full]"
+pip install "h2kvm[full] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl"
 
 # If installed but not in PATH
 export PATH=$PATH:~/.local/bin

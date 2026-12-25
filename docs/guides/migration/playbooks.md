@@ -1144,7 +1144,4 @@ echo "✓ $VM validation passed"
 
 ## See Also
 
-- [Quick Start Guide](./03-Quick-Start.md)
-- [Troubleshooting Guide](./TROUBLESHOOTING.md)
-- [Security Best Practices](./SECURITY-BEST-PRACTICES.md)
-- [API Reference](./API-Reference.md)
+- [API Reference](../../reference/api/API-Reference.md)

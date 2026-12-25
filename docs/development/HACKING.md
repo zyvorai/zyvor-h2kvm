@@ -19,8 +19,8 @@ This guide will help you get started with contributing to h2kvm.
 
 ```bash
 # Clone repository
-git clone https://github.com/zyvorai/h2kvm.git
-cd h2kvm
+git clone https://github.com/zyvorai/zyvor-h2kvm.git
+cd zyvor-h2kvm
 
 # Create virtual environment
 python3 -m venv venv
@@ -415,7 +415,7 @@ We follow [Semantic Versioning](https://semver.org/):
 2. Update `CHANGELOG.md`
 3. Create git tag: `git tag -a v1.2.0 -m "Release v1.2.0"`
 4. Push tag: `git push origin v1.2.0`
-5. GitHub Actions will build and publish to PyPI
+5. GitHub Actions will build the packages and attach them to the release
 
 ---
 
@@ -424,15 +424,15 @@ We follow [Semantic Versioning](https://semver.org/):
 ### Documentation
 
 - [CODING_STYLE.md](CODING_STYLE.md) - Coding standards
-- [CONTRIBUTING.md](../CONTRIBUTING.md) - Contribution guidelines
-- [CODE_METRICS.md](../CODE_METRICS.md) - Code quality metrics
+- [CONTRIBUTING.md](../../CONTRIBUTING.md) - Contribution guidelines
+- [CODE_METRICS.md](CODE_METRICS.md) - Code quality metrics
 - [API Documentation](https://h2kvm.readthedocs.io) - Online docs
 
 ### Community
 
-- **GitHub Issues**: <https://github.com/zyvorai/h2kvm/issues>
-- **GitHub Discussions**: <https://github.com/zyvorai/h2kvm/discussions>
-- **Pull Requests**: <https://github.com/zyvorai/h2kvm/pulls>
+- **GitHub Issues**: <https://github.com/zyvorai/zyvor-h2kvm/issues>
+- **GitHub Discussions**: <https://github.com/zyvorai/zyvor-h2kvm/discussions>
+- **Pull Requests**: <https://github.com/zyvorai/zyvor-h2kvm/pulls>
 
 ### Asking Questions
 
@@ -658,4 +658,4 @@ pytest --cov=h2kvm --cov-report=html
 open htmlcov/index.html
 ```
 
-**Ready to contribute? Check out [CONTRIBUTING.md](../CONTRIBUTING.md)!**
+**Ready to contribute? Check out [CONTRIBUTING.md](../../CONTRIBUTING.md)!**

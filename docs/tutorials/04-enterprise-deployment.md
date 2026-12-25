@@ -312,7 +312,7 @@ validate:config:
   stage: validate
   image: python:3.10
   script:
-    - pip install h2kvm[full]
+    - pip install "h2kvm[full] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl"
     - h2kvmctl --config migrations/${VM_NAME}.yaml --dump-config
     - h2kvmctl --config migrations/${VM_NAME}.yaml --dry-run
   only:
@@ -410,7 +410,7 @@ jobs:
 
       - name: Install h2kvm
         run: |
-          pip install h2kvm[full]
+          pip install "h2kvm[full] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl"
 
       - name: Validate configuration
         run: |

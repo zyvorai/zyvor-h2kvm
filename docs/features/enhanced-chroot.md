@@ -392,10 +392,6 @@ output = g.command_with_mounts(["grub2-probe", "/"], quiet=True)
 
 ## See Also
 
-- [GuestKit Documentation](09-GuestKit.md)
-- [SUSE Migration Guide](23-SUSE.md)
-- [Architecture Overview](01-Architecture.md)
-- [Fstab Stabilization](11-Fstab-Stabilization.md)
 
 ---
 

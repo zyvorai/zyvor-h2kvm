@@ -23,9 +23,6 @@ jobs:
   publish-python:
     name: Publish Python Package
     runs-on: ubuntu-latest
-    environment:
-      name: pypi
-      url: https://pypi.org/p/h2kvm
     permissions:
       contents: write
       id-token: write
@@ -44,7 +41,7 @@ jobs:
       - name: Install build dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install build twine
+          pip install build
 
       - name: Build package
         run: python -m build
@@ -57,13 +54,6 @@ jobs:
             dist/*.whl
             dist/*.tar.gz
           fail_on_unmatched_files: false
-
-      - name: Publish to PyPI
-        uses: pypa/gh-action-pypi-publish@release/v1
-        with:
-          password: ${{ secrets.PYPI_API_TOKEN }}
-          skip-existing: true
-          verbose: true
 
       - name: Build DEB package
         continue-on-error: true
@@ -151,6 +141,7 @@ jobs:
       - name: Generate changelog
         id: changelog
         run: |
+          echo "WHEEL_VERSION=${RELEASE_TAG#v}" >> "$GITHUB_ENV"
           git fetch origin '+refs/tags/*:refs/tags/*' --force
           PREV_TAG=$(git tag -l 'v*' --sort=-v:refname | sed -n '2p')
           if [ -z "$PREV_TAG" ]; then
@@ -174,7 +165,7 @@ jobs:
 
             ### Python Package
             ```bash
-            pip install h2kvm==${{ env.RELEASE_TAG }}
+            pip install https://github.com/zyvorai/zyvor-h2kvm/releases/download/${{ env.RELEASE_TAG }}/h2kvm-${{ env.WHEEL_VERSION }}-py3-none-any.whl
             ```
 
             ### Kubernetes Operator

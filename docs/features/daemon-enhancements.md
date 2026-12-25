@@ -651,6 +651,4 @@ See `examples/yaml/50-daemon/daemon-enhanced.yaml` for a fully-commented configu
 
 ## See Also
 
-- [Main Daemon Documentation](10-Daemon-Mode.md)
-- [YAML Configuration Examples](05-YAML-Examples.md)
-- [Systemd Service Setup](../systemd/README.md)
+- [Systemd Service Setup](../../systemd/README.md)

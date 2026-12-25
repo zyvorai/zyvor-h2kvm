@@ -49,5 +49,3 @@ python async_with_tui_example.py
 
 ## Documentation
 
-- [docs/guides/Batch-Migration-Features-Guide.md](../../docs/guides/Batch-Migration-Features-Guide.md)
-- [docs/guides/Batch-Migration-Quick-Reference.md](../../docs/guides/Batch-Migration-Quick-Reference.md)

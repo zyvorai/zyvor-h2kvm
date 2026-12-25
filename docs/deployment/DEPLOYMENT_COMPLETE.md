@@ -296,10 +296,10 @@ git push origin main --tags
 ## Documentation Index
 
 ### Quick Access
-- **[5-Minute Quickstart](OPENSHIFT_QUICKSTART.md)** - Get started fast
-- **[Complete Deployment Guide](docs/deployment/openshift-deployment-guide.md)** - Full documentation
-- **[OLM Bundle Guide](olm/README.md)** - OperatorHub publishing
-- **[Feature Summary](docs/deployment/OPENSHIFT_FEATURES_SUMMARY.md)** - All features
+- **[5-Minute Quickstart](openshift/OPENSHIFT_QUICKSTART.md)** - Get started fast
+- **[Complete Deployment Guide](openshift-deployment-guide.md)** - Full documentation
+- **[OLM Bundle Guide](../../olm/README.md)** - OperatorHub publishing
+- **[Feature Summary](OPENSHIFT_FEATURES_SUMMARY.md)** - All features
 
 ### By Topic
 - **Installation:** See OPENSHIFT_QUICKSTART.md
@@ -313,9 +313,9 @@ git push origin main --tags
 ## Support
 
 ### Resources
-- **GitHub Repository:** https://github.com/zyvorai/h2kvm
-- **Issue Tracker:** https://github.com/zyvorai/h2kvm/issues
-- **Documentation:** https://github.com/zyvorai/h2kvm/tree/main/docs
+- **GitHub Repository:** https://github.com/zyvorai/zyvor-h2kvm
+- **Issue Tracker:** https://github.com/zyvorai/zyvor-h2kvm/issues
+- **Documentation:** https://github.com/zyvorai/zyvor-h2kvm/tree/main/docs
 
 ### Common Questions
 
@@ -364,7 +364,7 @@ A: Via Helm: `helm upgrade`, Via OperatorHub: Automatic or manual approval
 **Implementation:** Claude Sonnet 4.5
 **Project:** H2KVM - Enterprise VM Migration Toolkit
 **License:** Apache-2.0
-**Repository:** https://github.com/zyvorai/h2kvm
+**Repository:** https://github.com/zyvorai/zyvor-h2kvm
 
 ---
 

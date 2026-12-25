@@ -201,7 +201,7 @@ Each tutorial follows this structure:
 
 ```bash
 # Install H2KVM
-pip install "h2kvm[full]"
+pip install "h2kvm[full] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl"
 
 # Install libvirt for testing
 sudo dnf install -y libvirt qemu-kvm virt-manager  # Fedora/RHEL
@@ -239,7 +239,7 @@ If you get stuck:
 2. **Review error messages** carefully
 3. **Consult the troubleshooting guide**: [Troubleshooting Guide](../guides/troubleshooting.md)
 4. **Check migration recipes**: [Migration Recipes](../recipes/01-common-scenarios.md)
-5. **Ask for help**: [GitHub Discussions](https://github.com/zyvorai/h2kvm/discussions)
+5. **Ask for help**: [GitHub Discussions](https://github.com/zyvorai/zyvor-h2kvm/discussions)
 
 ### Additional Resources
 
@@ -318,8 +318,8 @@ If you get stuck:
 
 Help us improve these tutorials:
 
-- **Found an error?** [Open an issue](https://github.com/zyvorai/h2kvm/issues)
-- **Have a suggestion?** [Start a discussion](https://github.com/zyvorai/h2kvm/discussions)
+- **Found an error?** [Open an issue](https://github.com/zyvorai/zyvor-h2kvm/issues)
+- **Have a suggestion?** [Start a discussion](https://github.com/zyvorai/zyvor-h2kvm/discussions)
 - **Want to contribute?** [See contributing guide](../development/contributing.md)
 
 ## What's Next?
@@ -347,8 +347,7 @@ Choose your starting point:
 
 ### Before You Start
 - **[Installation Guide](../getting-started/01-Installation.md)** - Set up h2kvm
-- **[System Requirements](../getting-started/02-System-Requirements.md)** - Prerequisites check
-- **[LVM Performance Guide](../LVM_AND_ENTERPRISE_IMPROVEMENTS.md)** - Understand 7x faster LVM improvements
+- **[LVM Performance Guide](../features/LVM_AND_ENTERPRISE_IMPROVEMENTS.md)** - Understand 7x faster LVM improvements
 
 ### Learning Resources
 - **[Migration Recipes](../recipes/README.md)** - Quick reference patterns
@@ -356,7 +355,7 @@ Choose your starting point:
 - **[Troubleshooting](../guides/troubleshooting.md)** - Common issues and solutions
 
 ### Performance Features
-- **[LVM Enterprise Improvements](../LVM_AND_ENTERPRISE_IMPROVEMENTS.md)** - 7x faster LVM activation, 100% host protection
+- **[LVM Enterprise Improvements](../features/LVM_AND_ENTERPRISE_IMPROVEMENTS.md)** - 7x faster LVM activation, 100% host protection
 - **[Test Results](../test-results/LVM_ENTERPRISE_IMPROVEMENTS_TEST_RESULTS.md)** - Production validation with RHEL 8.8 and openSUSE
 
 ---

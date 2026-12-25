@@ -442,13 +442,13 @@ kubectl patch daemonset h2kvm-worker -n h2kvm-workers --type='json' \
 
 ## Next Steps
 
-- 📖 Read [LIVE_MIGRATION.md](LIVE_MIGRATION.md) for live migration features
-- 🔧 Check [UPGRADE_GUIDE.md](UPGRADE_GUIDE.md) for version migration
-- 📋 See [QUICK_REFERENCE.md](QUICK_REFERENCE.md) for command reference
-- 🐛 Report issues at https://github.com/zyvorai/h2kvm/issues
+- 📖 Read [LIVE_MIGRATION.md](../features/LIVE_MIGRATION.md) for live migration features
+- 🔧 Check [UPGRADE_GUIDE.md](../reference/UPGRADE_GUIDE.md) for version migration
+- 📋 See [QUICK_REFERENCE.md](../quick-reference/QUICK_REFERENCE.md) for command reference
+- 🐛 Report issues at https://github.com/zyvorai/zyvor-h2kvm/issues
 
 ## Support
 
 For questions and support:
-- GitHub Issues: https://github.com/zyvorai/h2kvm/issues
-- Documentation: https://github.com/zyvorai/h2kvm/docs
+- GitHub Issues: https://github.com/zyvorai/zyvor-h2kvm/issues
+- Documentation: https://github.com/zyvorai/zyvor-h2kvm/docs

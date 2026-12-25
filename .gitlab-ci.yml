@@ -165,17 +165,3 @@ release:docker:
   only:
     - tags
 
-release:pypi:
-  stage: release
-  image: python:3.12
-  before_script:
-    - pip install build twine
-  script:
-    - python -m build
-    - twine upload dist/* || echo "PyPI upload skipped (no token configured)"
-  artifacts:
-    paths:
-      - dist/
-  only:
-    - tags
-  when: manual

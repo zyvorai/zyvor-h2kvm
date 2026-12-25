@@ -189,7 +189,7 @@ Troubleshooting Path:
     └─→ [FAQ](FAQ.md) - Search for your error
         └─→ [Troubleshooting Guide](guides/troubleshooting.md)
             └─→ [Failure Modes](reference/failure-modes.md)
-                └─→ Still stuck? [GitHub Issues](https://github.com/zyvorai/h2kvm/issues)
+                └─→ Still stuck? [GitHub Issues](https://github.com/zyvorai/zyvor-h2kvm/issues)
 ```
 
 ---
@@ -506,16 +506,16 @@ Beginner → Intermediate → Advanced → Enterprise
 - Look it up in [Glossary](GLOSSARY.md)
 
 **4. Want to learn?**
-- Start with [Tutorials](tutorials/)
+- Start with [Tutorials](../tutorials/)
 
 **5. Need to do something specific?**
-- Try [Recipes](recipes/) or [Guides](guides/)
+- Try [Recipes](../recipes/) or [Guides](../guides/)
 
 **6. Getting an error?**
-- See [Troubleshooting](guides/troubleshooting.md)
+- See [Troubleshooting](../guides/troubleshooting.md)
 
 **7. Want technical details?**
-- Check [Reference](reference/) or [API Docs](reference/api/)
+- Check [Reference](../reference/) or [API Docs](../reference/api/)
 
 ---
 

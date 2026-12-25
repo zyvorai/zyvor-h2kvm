@@ -323,11 +323,11 @@ EOF
 - **[Tutorials](../tutorials/)** - Step-by-step guides
 - **[Migration Recipes](../recipes/)** - Quick solutions
 - **[Troubleshooting](../guides/troubleshooting.md)** - Common issues
-- **[FAQ](../FAQ.md)** - Frequently asked questions
+- **[FAQ](../quick-reference/FAQ.md)** - Frequently asked questions
 
 ### Support
-- **GitHub Issues**: [Report OS-specific bugs](https://github.com/zyvorai/h2kvm/issues)
-- **GitHub Discussions**: [Ask questions](https://github.com/zyvorai/h2kvm/discussions)
+- **GitHub Issues**: [Report OS-specific bugs](https://github.com/zyvorai/zyvor-h2kvm/issues)
+- **GitHub Discussions**: [Ask questions](https://github.com/zyvorai/zyvor-h2kvm/discussions)
 
 ### Testing
 - **[Test Results](../test-results/)** - Detailed test results by OS
@@ -379,7 +379,7 @@ Choose your OS to get started:
 ## Quick Links
 
 ### Performance & Features
-- **[LVM Enterprise Improvements](../LVM_AND_ENTERPRISE_IMPROVEMENTS.md)** - Technical details on 7x faster LVM activation
+- **[LVM Enterprise Improvements](../features/LVM_AND_ENTERPRISE_IMPROVEMENTS.md)** - Technical details on 7x faster LVM activation
 - **[LVM Test Results](../test-results/LVM_ENTERPRISE_IMPROVEMENTS_TEST_RESULTS.md)** - Production-ready test validation
 - **[Migration Recipes](../recipes/README.md)** - Quick migration patterns
 

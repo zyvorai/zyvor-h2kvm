@@ -421,6 +421,5 @@ Complete examples in:
 
 ## See Also
 
-- [CLI Documentation](../cli/README.md)
+- [CLI Documentation](../../docs/guides/cli/README.md)
 - [Fixer Documentation](../fixers/README.md)
-- [Orchestration Documentation](../orchestration/README.md)

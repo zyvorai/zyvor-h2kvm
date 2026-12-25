@@ -331,7 +331,7 @@
   <table>
     <tr><th style="width:5%">#</th><th style="width:18%">Step</th><th style="width:38%">h2kvm + hypersdk</th><th style="width:39%">MTV</th></tr>
     <tr><td>0</td><td><strong>Platform setup</strong></td><td class="check">Install Python + qemu-img + K3s (30 min)</td><td class="cross">Deploy OpenShift cluster (1-3 days)</td></tr>
-    <tr><td>1</td><td><strong>Tool installation</strong></td><td class="check"><code>pip install h2kvm</code> (2 min)</td><td>Install MTV operator via OLM (15 min)</td></tr>
+    <tr><td>1</td><td><strong>Tool installation</strong></td><td class="check"><code>pip install https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl</code> (2 min)</td><td>Install MTV operator via OLM (15 min)</td></tr>
     <tr><td>2</td><td><strong>Pre-flight check</strong></td><td class="check"><code>h2kvmctl doctor</code> — 9 area check</td><td class="cross">No equivalent</td></tr>
     <tr><td>3</td><td><strong>Discover VMs</strong></td><td class="check">zkvm TUI: browse vCenter, see CPU/RAM/state</td><td class="check">Add vSphere provider, inventory sync</td></tr>
     <tr><td>4</td><td><strong>Plan migration</strong></td><td class="check">Select VMs in TUI, review execution plan</td><td class="check">Create Migration Plan CR</td></tr>

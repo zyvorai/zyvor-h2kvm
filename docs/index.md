@@ -183,7 +183,7 @@ Welcome to the comprehensive documentation for H2KVM, a production-ready VM migr
 
 | API | Documentation |
 |-----|---------------|
-| **GuestKit** | [GuestKit Integration](../architecture/GUESTKIT.md) |
+| **GuestKit** | [GuestKit Integration](architecture/GUESTKIT.md) |
 | **API Reference** | [API Reference](reference/API_REFERENCE.md) |
 | **Library API** | [Library Usage](reference/api/library-api.md) |
 | **Quick Reference** | [API Quick Ref](reference/api/quick-reference.md) |
@@ -226,7 +226,6 @@ Welcome to the comprehensive documentation for H2KVM, a production-ready VM migr
 | [E2E Testing](testing/E2E_TESTING.md) | End-to-end tests |
 | [Testing Guide](development/testing-guide.md) | Testing strategies |
 | [Test Migration](testing/TEST_MIGRATION.md) | Migration testing |
-| [CentOS 8 Plan](testing/CENTOS8_TEST_PLAN.md) | CentOS test plan |
 
 ### 📊 Test Results
 **Validation and test reports**
@@ -251,7 +250,6 @@ Welcome to the comprehensive documentation for H2KVM, a production-ready VM migr
 | [Coding Style](development/CODING_STYLE.md) | Code conventions |
 | [Hacking](development/HACKING.md) | Development tips |
 | [Building](development/building.md) | Build instructions |
-| [Publishing](development/publishing.md) | Release process |
 | [Testing Guide](development/testing-guide.md) | Test development |
 | [Architecture](development/architecture.md) | Design patterns |
 | [Guardrails](development/architecture-guardrails.md) | Design principles |
@@ -347,7 +345,6 @@ Welcome to the comprehensive documentation for H2KVM, a production-ready VM migr
 ### By Component
 - **GuestKit** → [Architecture](architecture/GUESTKIT.md)
 - **CLI Tools** → [Guides/CLI](guides/cli/)
-- **TUI Dashboard** → [Guides/TUI](guides/tui/)
 - **Worker System** → [Worker Protocol](worker/)
 
 ---
@@ -383,9 +380,9 @@ Welcome to the comprehensive documentation for H2KVM, a production-ready VM migr
 
 ## 📚 External Resources
 
-- **GitHub Repository**: https://github.com/zyvorai/h2kvm
-- **PyPI Package**: https://pypi.org/project/h2kvm/
-- **Issue Tracker**: https://github.com/zyvorai/h2kvm/issues
+- **GitHub Repository**: https://github.com/zyvorai/zyvor-h2kvm
+- **Releases**: https://github.com/zyvorai/zyvor-h2kvm/releases
+- **Issue Tracker**: https://github.com/zyvorai/zyvor-h2kvm/issues
 
 ---
 

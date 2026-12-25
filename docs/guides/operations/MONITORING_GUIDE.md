@@ -855,9 +855,9 @@ sudo systemctl restart rsyslog
 ## Additional Resources
 
 - [Best Practices](BEST_PRACTICES.md) - Migration best practices
-- [Troubleshooting Flowchart](TROUBLESHOOTING_FLOWCHART.md) - Problem solving
+- [Troubleshooting Flowchart](../decision-support/TROUBLESHOOTING_FLOWCHART.md) - Problem solving
 - [Automation Scripts](AUTOMATION_SCRIPTS.md) - Monitoring scripts
-- [FAQ](FAQ.md) - Common questions
+- [FAQ](../../quick-reference/FAQ.md) - Common questions
 
 ---
 

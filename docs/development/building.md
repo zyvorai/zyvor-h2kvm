@@ -168,20 +168,7 @@ rpmbuild -ba h2kvm.spec
 
 ## Publishing
 
-### To PyPI
-
-```bash
-# Using Hatch (recommended)
-export HATCH_INDEX_USER=__token__
-export HATCH_INDEX_AUTH=pypi-...
-hatch publish
-
-# Using Make
-make publish
-
-# To TestPyPI first
-make publish-test
-```
+Packages are attached to [GitHub releases](https://github.com/zyvorai/zyvor-h2kvm/releases) by `.github/workflows/release.yml`.
 
 ## CI/CD Pipeline
 
@@ -217,8 +204,8 @@ make check       # test + lint + security (without coverage)
 
 ```bash
 # Clone repository
-git clone https://github.com/zyvorai/h2kvm.git
-cd h2kvm
+git clone https://github.com/zyvorai/zyvor-h2kvm.git
+cd zyvor-h2kvm
 
 # Install in development mode
 make dev-install

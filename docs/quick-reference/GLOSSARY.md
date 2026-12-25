@@ -432,9 +432,9 @@ Use your browser's search function (Ctrl+F / Cmd+F) to quickly locate terms in t
 
 For more detailed information about specific topics:
 
-- **Migration concepts**: See [Tutorials](tutorials/)
+- **Migration concepts**: See [Tutorials](../tutorials/)
 - **GuestKit APIs**: See [GuestKit Integration Guide](../architecture/GUESTKIT.md)
-- **Technical details**: See [Reference Documentation](reference/)
+- **Technical details**: See [Reference Documentation](../reference/)
 - **Troubleshooting**: See [FAQ](FAQ.md)
 
 ---
@@ -448,7 +448,7 @@ Found a missing term? Want to improve a definition?
 3. Add relevant cross-references
 4. Submit a pull request
 
-**See**: [Contributing Guide](development/contributing.md)
+**See**: [Contributing Guide](../development/contributing.md)
 
 ---
 
@@ -461,4 +461,4 @@ Found a missing term? Want to improve a definition?
 
 ---
 
-**Need more help?** Check the [FAQ](FAQ.md) or [Getting Started Guide](getting-started/)
+**Need more help?** Check the [FAQ](FAQ.md) or [Getting Started Guide](../getting-started/)

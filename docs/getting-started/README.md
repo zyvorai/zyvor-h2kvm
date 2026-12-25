@@ -50,18 +50,18 @@ Deep dive into H2KVM concepts and workflows.
 
 ```bash
 # Install with all features
-pip install "h2kvm[full]"
+pip install "h2kvm[full] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl"
 
 # Verify installation
 h2kvmctl --version
-h2kvm --version
+h2kvmctl --version
 ```
 
 ### Option 2: Minimal Installation
 
 ```bash
 # Core features only
-pip install h2kvm
+pip install "h2kvm[guestkit] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl"
 
 # Verify installation
 h2kvmctl --version
@@ -71,8 +71,8 @@ h2kvmctl --version
 
 ```bash
 # Clone repository
-git clone https://github.com/zyvorai/h2kvm.git
-cd h2kvm
+git clone https://github.com/zyvorai/zyvor-h2kvm.git
+cd zyvor-h2kvm
 
 # Install in development mode
 pip install -e ".[full]"
@@ -231,7 +231,7 @@ sudo h2kvmctl --config migration.yaml
 
 3. **Explore Features**
    - [Windows Support](../os-support/windows/guide.md) - Windows-specific features
-   - [GuestKit Guide](../features/architecture/GUESTKIT.md) - Advanced VM manipulation
+   - [GuestKit Guide](../architecture/GUESTKIT.md) - Advanced VM manipulation
 
 ## Common Installation Issues
 
@@ -246,7 +246,7 @@ pip install --user "h2kvm[full]"
 # Or use virtual environment
 python -m venv venv
 source venv/bin/activate
-pip install "h2kvm[full]"
+pip install "h2kvm[full] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl"
 ```
 
 ### Issue 2: Missing System Dependencies
@@ -280,11 +280,11 @@ ERROR: h2kvm requires Python >=3.10
 ### Documentation
 - **[Main Documentation Hub](../index.md)** - Complete documentation index
 - **[Troubleshooting Guide](../guides/troubleshooting.md)** - Common issues and solutions
-- **[FAQ](../FAQ.md)** - Frequently asked questions
+- **[FAQ](../quick-reference/FAQ.md)** - Frequently asked questions
 
 ### Support
-- **GitHub Issues**: [Report bugs](https://github.com/zyvorai/h2kvm/issues)
-- **GitHub Discussions**: [Ask questions](https://github.com/zyvorai/h2kvm/discussions)
+- **GitHub Issues**: [Report bugs](https://github.com/zyvorai/zyvor-h2kvm/issues)
+- **GitHub Discussions**: [Ask questions](https://github.com/zyvorai/zyvor-h2kvm/discussions)
 
 ### Examples
 - **[Migration Recipes](../recipes/)** - Real-world examples

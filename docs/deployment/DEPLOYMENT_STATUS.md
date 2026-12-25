@@ -133,7 +133,7 @@ git push origin v2.1.0
 3. Attach Helm chart artifacts
 
 **Steps:**
-1. Navigate to https://github.com/zyvorai/h2kvm/releases/new
+1. Navigate to https://github.com/zyvorai/zyvor-h2kvm/releases/new
 2. Select tag: v2.1.0
 3. Title: "v2.1.0 - OpenShift Container Platform Support"
 4. Copy release notes template from RELEASE_CHECKLIST_v2.1.0.md

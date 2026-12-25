@@ -4,7 +4,7 @@
 ### Any Hypervisor → KVM with Zero-Downtime & Automated Fixes
 
 **Author:** ZyvorAI Labs Private Limited
-**License:** Proprietary (Zyvor AI Labs) | **Python 3.10+** | **PyPI: h2kvm**
+**License:** Proprietary (Zyvor AI Labs) | **Python 3.10+** | **Releases: github.com/zyvorai/zyvor-h2kvm**
 
 ---
 
@@ -258,7 +258,7 @@ h2kvm/
 ### Installation
 
 ```bash
-pip install "h2kvm[full]"
+pip install "h2kvm[full] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl"
 ```
 
 ### System Dependencies (Optional)
@@ -296,9 +296,9 @@ Both commands are functionally identical.
 
 ### Links
 
-- **Release:** https://pypi.org/project/h2kvm/1.4.0/
+- **Release:** https://github.com/zyvorai/zyvor-h2kvm/releases
 - **GuestKit:** https://pypi.org/project/hypersdk-guestkit/
-- **GitHub:** https://github.com/zyvorai/h2kvm
+- **GitHub:** https://github.com/zyvorai/zyvor-h2kvm
 - **License:** Zyvor Production Licence v2.0
 
 ---

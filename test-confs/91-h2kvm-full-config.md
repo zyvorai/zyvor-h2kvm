@@ -453,7 +453,3 @@ See `90-h2kvm-full-config.yaml` for the fully-commented YAML equivalent.
 
 ## Additional Resources
 
-- **[CLI Reference](../docs/04-CLI-Reference.md)** - Complete command-line options
-- **[YAML Examples](../docs/05-YAML-Examples.md)** - YAML configuration format
-- **[Architecture](../docs/01-Architecture.md)** - Understanding how h2kvm works
-- **[Troubleshooting](../docs/90-Failure-Modes.md)** - Common problems and solutions

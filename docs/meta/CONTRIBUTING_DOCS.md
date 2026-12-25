@@ -723,13 +723,13 @@ For deprecated features:
 
 ### Questions About Documentation
 
-- Check [Documentation Index](index.md)
-- Review [Existing Examples](tutorials/)
-- Ask in [GitHub Discussions](https://github.com/zyvorai/h2kvm/discussions)
+- Check [Documentation Index](../index.md)
+- Review [Existing Examples](../tutorials/)
+- Ask in [GitHub Discussions](https://github.com/zyvorai/zyvor-h2kvm/discussions)
 
 ### Suggesting Improvements
 
-- Open an issue: [GitHub Issues](https://github.com/zyvorai/h2kvm/issues)
+- Open an issue: [GitHub Issues](https://github.com/zyvorai/zyvor-h2kvm/issues)
 - Describe what's unclear
 - Suggest improvements
 - Submit a PR if you can
@@ -754,10 +754,10 @@ For deprecated features:
 
 ### Well-Structured Documents
 
-- [Getting Started Guide](getting-started/README.md) - Clear navigation and progression
-- [Quick Reference](QUICK_REFERENCE.md) - Concise and scannable
-- [Glossary](GLOSSARY.md) - Comprehensive and organized
-- [GuestKit integration guide](features/architecture/GUESTKIT.md) - Thorough feature documentation
+- [Getting Started Guide](../getting-started/README.md) - Clear navigation and progression
+- [Quick Reference](../quick-reference/QUICK_REFERENCE.md) - Concise and scannable
+- [Glossary](../quick-reference/GLOSSARY.md) - Comprehensive and organized
+- [GuestKit integration guide](../architecture/GUESTKIT.md) - Thorough feature documentation
 
 ### Study These for Style
 

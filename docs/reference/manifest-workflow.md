@@ -315,7 +315,7 @@ Inject runtime configuration into the guest OS filesystem (Linux only).
 ```
 
 **See Also:**
-- [Priority-1-Features.md](Priority-1-Features.md) - Full documentation for configuration injection
+- [Priority-1-Features.md](../project/Priority-1-Features.md) - Full documentation for configuration injection
 
 ### Options Section
 
@@ -819,4 +819,4 @@ h2kvm --manifest manifest.json
 - Hostname and /etc/hosts configuration
 - Network configuration (systemd-networkd, NetworkManager)
 
-See [Priority-1-Features.md](Priority-1-Features.md) for complete configuration injection documentation.
+See [Priority-1-Features.md](../project/Priority-1-Features.md) for complete configuration injection documentation.

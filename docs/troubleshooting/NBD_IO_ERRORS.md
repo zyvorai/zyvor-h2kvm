@@ -390,7 +390,6 @@ with NBDDevice("disk.vmdk") as nbd:
 
 ## 📚 Related Files
 
-- **NBD Manager**: [h2kvm/core/nbd_manager.py](../../h2kvm/core/nbd_manager.py)
 - **System Configuration**: [etc/sysctl.d/99-h2kvm-nbd.conf](../../etc/sysctl.d/99-h2kvm-nbd.conf)
 - **NBD Module Config**: [etc/modprobe.d/nbd.conf](../../etc/modprobe.d/nbd.conf)
 - **Systemd Limits**: [etc/systemd/system.conf.d/h2kvm-limits.conf](../../etc/systemd/system.conf.d/h2kvm-limits.conf)

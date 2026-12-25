@@ -48,7 +48,6 @@ Licence text: [LICENSE](../../LICENSE) (Zyvor Production Licence v2.0). Commerci
 | Document | File | Purpose |
 |----------|------|---------|
 | Corporate facts | [CORPORATE.md](CORPORATE.md) | MCA, directors, filing references |
-| Source PDF manifest | [SOURCE-DOCUMENTS.md](SOURCE-DOCUMENTS.md) | Incorporation & board docs on file |
 | Licensing model | [LICENSING-MODEL.md](LICENSING-MODEL.md) | h2kvm production license; commercial tiers for other products |
 | Product matrix | [PRODUCT-MATRIX.md](PRODUCT-MATRIX.md) | License per product |
 | Trademark | [TRADEMARK-NOTICE.md](TRADEMARK-NOTICE.md) | Brand rights |
