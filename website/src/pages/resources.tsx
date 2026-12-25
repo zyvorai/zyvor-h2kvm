@@ -21,10 +21,10 @@ const ASSETS: Asset[] = [
   },
   {
     title: 'Install',
-    blurb: 'h2kvm 1.4.0 on PyPI. GuestKit is the guestkit extra.',
-    meta: 'pip install "h2kvm==1.4.0"',
+    blurb: 'h2kvm 1.5.0 on GitHub releases. GuestKit is the guestkit extra.',
+    meta: 'pip install https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl',
     links: [
-      {label: 'PyPI', href: 'https://pypi.org/project/h2kvm/1.4.0/'},
+      {label: 'Releases', href: 'https://github.com/zyvorai/zyvor-h2kvm/releases'},
       {label: 'Quickstart', href: '/docs/getting-started/quickstart'},
     ],
   },

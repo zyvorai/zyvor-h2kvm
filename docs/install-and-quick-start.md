@@ -11,7 +11,7 @@ Install h2kvm, run the first conversion, and find the surfaces (CLI, web, operat
 **v1.4.0** — on PyPI. GuestKit, the offline repair engine, is the `guestkit` extra.
 
 ```bash
-pip install "h2kvm[guestkit]==1.4.0"
+pip install "h2kvm[guestkit] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl"
 ```
 
 From source (extras / development):
@@ -28,7 +28,7 @@ Shell Completion is optional. Install argcomplete, then see [docs/getting-starte
 
 | Artifact | Where |
 |----------|--------|
-| **h2kvm 1.4.0** | [PyPI](https://pypi.org/project/h2kvm/1.4.0/) |
+| **h2kvm 1.4.0** | [GitHub releases](https://github.com/zyvorai/zyvor-h2kvm/releases) |
 | **hypersdk-guestkit ≥ 1.1.0** | [PyPI](https://pypi.org/project/hypersdk-guestkit/) |
 | **Operator image** | `ghcr.io/zyvorai/h2kvm/operator:v1.4.0` |
 

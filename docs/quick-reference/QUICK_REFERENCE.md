@@ -8,7 +8,7 @@ One-page reference for common commands, workflows, and configurations.
 
 ```bash
 # Python package
-pip install h2kvm
+pip install https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl
 
 # From source
 git clone https://github.com/zyvorai/h2kvm.git

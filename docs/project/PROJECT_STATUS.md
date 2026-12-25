@@ -210,7 +210,7 @@ See [IMPROVEMENTS_ROADMAP.md](IMPROVEMENTS_ROADMAP.md) for detailed plan.
 ✅ Semantic release workflow
 ✅ Automated versioning
 ✅ Conventional commits
-✅ PyPI publishing automation
+✅ Release packaging automation
 
 ---
 

@@ -51,13 +51,12 @@ Process:
   4. Update CHANGELOG.md
   5. Create Git tag
   6. Build package
-  7. Publish to PyPI
+  7. Attach packages to the GitHub release
   8. Create GitHub release
 ```
 
 **Environment variables**:
 - `GITHUB_TOKEN` - Automatic
-- `PYPI_TOKEN` - Secret (required for publishing)
 
 **Commit format**:
 ```
@@ -101,12 +100,7 @@ Add these to README.md:
 
 For full automation, configure these secrets in GitHub Settings:
 
-1. **PYPI_TOKEN** - PyPI API token
-   - Go to https://pypi.org/manage/account/token/
-   - Create token with scope: "Entire account"
-   - Add to GitHub: Settings → Secrets → Actions → New repository secret
-
-2. **CODECOV_TOKEN** (optional)
+1. **CODECOV_TOKEN** (optional)
    - Go to https://codecov.io/gh/ssahani/h2kvm
    - Copy token
    - Add to GitHub secrets
@@ -160,7 +154,6 @@ make security
 
 **3. Release failures**
 - Check commit message format
-- Verify PYPI_TOKEN is set
 - Ensure version in pyproject.toml is correct
 
 ## Workflow Permissions
@@ -192,7 +185,7 @@ Each workflow has specific permissions (GITHUB_TOKEN):
 4. **Monitor automated releases**
    - Verify version bump is correct
    - Check CHANGELOG.md generation
-   - Confirm PyPI publication
+   - Confirm the release assets
 
 ## Resources
 

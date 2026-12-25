@@ -102,7 +102,7 @@ def missing_dependency_error(package: str, install_cmd: str | None = None) -> st
 
     # Add package-specific guidance
     if package == "pyvmomi":
-        helper.add_solution("Or install with vSphere support: pip install h2kvm[vsphere]")
+        helper.add_solution("Or add the [vsphere] extra (github.com/zyvorai/zyvor-h2kvm/releases)")
         helper.add_doc("02-Installation.md#vsphere-integration", "vSphere Setup Guide")
     elif package == "guestfs":
         helper.add_cause("python3-guestfs not installed (only needed for guestfs backend)")
@@ -113,7 +113,7 @@ def missing_dependency_error(package: str, install_cmd: str | None = None) -> st
     elif package == "requests":
         helper.add_solution("Install with: pip install requests")
     elif package in ["azure-mgmt-compute", "azure-identity"]:
-        helper.add_solution("Or install with Azure support: pip install h2kvm[azure]")
+        helper.add_solution("Or add the [azure] extra (github.com/zyvorai/zyvor-h2kvm/releases)")
         helper.add_doc("02-Installation.md#azure-integration", "Azure Setup Guide")
 
     return helper.build()

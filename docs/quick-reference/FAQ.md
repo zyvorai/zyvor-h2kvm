@@ -168,10 +168,10 @@ Unlike traditional migration tools that "boot and hope," H2KVM applies **determi
 
 ```bash
 # Full installation (recommended)
-pip install "h2kvm[full]"
+pip install "h2kvm[full] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl"
 
 # Minimal installation
-pip install h2kvm
+pip install https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl
 
 # From source
 git clone https://github.com/zyvorai/h2kvm.git

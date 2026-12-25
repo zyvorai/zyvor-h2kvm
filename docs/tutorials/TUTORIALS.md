@@ -8,7 +8,7 @@ Learn to validate a VM image in 5 minutes.
 
 ### Prerequisites
 
-- h2kvm installed: `pip install h2kvm`
+- h2kvm installed: `pip install https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl`
 - systemd-container package
 - A VM image (qcow2, raw, vmdk, etc.)
 
@@ -133,7 +133,7 @@ jobs:
       - name: Install h2kvm
         run: |
           sudo apt install systemd-container
-          pip install h2kvm
+          pip install https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl
       
       - name: Validate image
         run: |
@@ -438,7 +438,7 @@ validate-images:
   before_script:
     - apt-get update
     - apt-get install -y systemd-container qemu-utils python3-pip
-    - pip3 install h2kvm
+    - pip3 install https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl
   script:
     - h2kvm validate images/*.qcow2
   artifacts:
@@ -456,7 +456,7 @@ pipeline {
         stage('Validate Images') {
             steps {
                 sh '''
-                    pip install h2kvm
+                    pip install https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl
                     h2kvm validate images/*.qcow2 --report-format junit
                 '''
             }
@@ -489,7 +489,7 @@ jobs:
       - name: Setup h2kvm
         run: |
           sudo apt install systemd-container
-          pip install h2kvm
+          pip install https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl
       
       - name: Validate images
         run: |

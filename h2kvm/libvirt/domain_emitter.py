@@ -271,7 +271,7 @@ def emit_from_args(  # pylint: disable=too-many-locals,too-many-branches,too-man
         if not _WIN_DOMAIN_OK or WinDomainSpec is None or render_windows_domain_xml is None:
             logger.warning(
                 "emit_domain_xml requested for Windows but windows_domain module not available.\n"
-                "    Install with: pip install h2kvm[libvirt]\n"
+                "    Add the [libvirt] extra (github.com/zyvorai/zyvor-h2kvm/releases)\n"
                 "    Or install libvirt Python bindings: dnf install python3-libvirt"
             )
             return None
@@ -400,7 +400,7 @@ def emit_from_args(  # pylint: disable=too-many-locals,too-many-branches,too-man
     if not _LINUX_DOMAIN_OK or emit_linux_domain is None:
         logger.warning(
             "emit_domain_xml requested but libvirt linux_domain module not available.\n"
-            "    Install with: pip install h2kvm[libvirt]\n"
+            "    Add the [libvirt] extra (github.com/zyvorai/zyvor-h2kvm/releases)\n"
             "    Or install libvirt Python bindings: dnf install python3-libvirt"
         )
         return None

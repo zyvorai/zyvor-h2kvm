@@ -887,7 +887,7 @@ restorecon -Rv /var/lib/h2kvm/
 **1. Install Prerequisites:**
 ```bash
 # Python daemon
-sudo pip3 install h2kvm
+sudo pip3 install https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl
 
 # Go daemon
 sudo wget https://github.com/ssahani/hypersdk/releases/latest/download/hypervisord

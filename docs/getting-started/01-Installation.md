@@ -20,10 +20,10 @@
 
 Install h2kvm and **all** dependencies on a fresh Fedora, RHEL, Ubuntu, Debian, or openSUSE machine.
 
-From PyPI:
+From the GitHub release:
 
 ```bash
-pip install "h2kvm==1.4.0"
+pip install https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl
 ```
 
 Or from source:

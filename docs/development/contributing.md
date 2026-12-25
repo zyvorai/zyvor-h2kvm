@@ -8,7 +8,7 @@ h2kvm is available on multiple platforms:
 
 - **GitHub (Primary)**: https://github.com/zyvorai/h2kvm
 - **GitLab (Mirror)**: https://gitlab.com/ssahani/h2kvm - Auto-synced from GitHub
-- **PyPI**: https://pypi.org/project/h2kvm/
+- **Releases**: https://github.com/zyvorai/zyvor-h2kvm/releases
 
 **Note:** All development happens on GitHub. GitLab is an automatic mirror for users who prefer that platform.
 

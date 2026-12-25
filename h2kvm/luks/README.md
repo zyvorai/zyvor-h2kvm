@@ -50,7 +50,7 @@ Boot Flow:
 ### 1. Install
 
 ```bash
-pip install h2kvm[luks]
+pip install "h2kvm[luks] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl"
 ```
 
 ### 2. Seal LUKS Key to TPM2

@@ -27,30 +27,30 @@ h2kvm now includes enhanced features that provide better developer experience wh
 
 ```bash
 # All enhancements
-pip install h2kvm[enhanced]
+pip install "h2kvm[enhanced] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl"
 
 # Or install full (includes all optional deps)
-pip install h2kvm[full]
+pip install "h2kvm[full] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl"
 ```
 
 ### Selective Installation
 
 ```bash
 # Just validation enhancements
-pip install h2kvm[validation]
+pip install "h2kvm[validation] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl"
 
 # Just retry enhancements
-pip install h2kvm[retry]
+pip install "h2kvm[retry] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl"
 
 # Just daemon mode
-pip install h2kvm[daemon]
+pip install "h2kvm[daemon] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl"
 ```
 
 ### Minimal Installation (RHEL 10 Compatible)
 
 ```bash
 # Core only - everything still works!
-pip install h2kvm
+pip install https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl
 ```
 
 ## 1. Configuration Validation
@@ -484,7 +484,7 @@ No migration needed! All existing code continues to work. To adopt enhanced feat
 
 1. **Add optional dependencies** (or don't for RHEL 10):
    ```bash
-   pip install h2kvm[enhanced]
+   pip install "h2kvm[enhanced] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl"
    ```
 
 2. **Use enhanced imports**:

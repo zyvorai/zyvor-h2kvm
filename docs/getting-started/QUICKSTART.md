@@ -4,10 +4,10 @@ Get started with h2kvm in minutes.
 
 ## Installation
 
-### From PyPI
+### From the GitHub release
 
 ```bash
-pip install h2kvm
+pip install https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl
 ```
 
 ### From Source

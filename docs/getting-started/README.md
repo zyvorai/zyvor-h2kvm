@@ -50,7 +50,7 @@ Deep dive into H2KVM concepts and workflows.
 
 ```bash
 # Install with all features
-pip install "h2kvm[full]"
+pip install "h2kvm[full] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl"
 
 # Verify installation
 h2kvmctl --version
@@ -61,7 +61,7 @@ h2kvm --version
 
 ```bash
 # Core features only
-pip install h2kvm
+pip install https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl
 
 # Verify installation
 h2kvmctl --version
@@ -246,7 +246,7 @@ pip install --user "h2kvm[full]"
 # Or use virtual environment
 python -m venv venv
 source venv/bin/activate
-pip install "h2kvm[full]"
+pip install "h2kvm[full] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl"
 ```
 
 ### Issue 2: Missing System Dependencies

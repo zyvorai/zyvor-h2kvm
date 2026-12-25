@@ -20,7 +20,7 @@
 #   3. Install pyvmomi (vSphere Python SDK):
 #      pip install pyvmomi
 #      # Or install h2kvm with vSphere support:
-#      pip install h2kvm[vsphere]
+#      pip install "h2kvm[vsphere] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl"
 #
 #   4. Install qemu-img (for VMDK → qcow2 conversion):
 #      # Fedora/RHEL

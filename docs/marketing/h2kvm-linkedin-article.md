@@ -258,7 +258,7 @@ h2kvmctl wizard
 h2kvm is **Proprietary (Zyvor AI Labs) licensed** and built for the enterprise Linux ecosystem.
 
 **GitHub**: [zyvorai/h2kvm](https://github.com/zyvorai/h2kvm)
-**PyPI**: `pip install h2kvm[full]`
+**PyPI**: `pip install "h2kvm[full] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl"`
 **Platform**: Linux (Fedora, RHEL, CentOS, Ubuntu, Debian)
 
 We believe in:
@@ -325,7 +325,7 @@ With the right tools, it can be **deterministic, automated, and successful**.
 
 ```bash
 # Install
-pip install "h2kvm[full]"
+pip install "h2kvm[full] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl"
 
 # Quick migration
 h2kvmctl --config migration.yaml

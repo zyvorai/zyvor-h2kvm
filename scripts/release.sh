@@ -175,6 +175,6 @@ echo
 echo "🎉 === Release v$VERSION Complete ==="
 echo
 echo "📋 Next steps:"
-echo "  1. ⚙️  GitHub Actions will build and publish to PyPI"
+echo "  1. ⚙️  GitHub Actions will build the packages and attach them to the release"
 echo "  2. 📝 Update CHANGELOG.md with release notes"
 echo "  3. 📢 Create GitHub release with notes"

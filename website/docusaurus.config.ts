@@ -113,7 +113,7 @@ const config: Config = {
           title: 'Project',
           items: [
             {label: 'GitHub', href: 'https://github.com/zyvorai/zyvor-h2kvm'},
-            {label: 'PyPI', href: 'https://pypi.org/project/h2kvm/'},
+            {label: 'Releases', href: 'https://github.com/zyvorai/zyvor-h2kvm/releases'},
             {
               label: 'License',
               href: 'https://github.com/zyvorai/zyvor-h2kvm/blob/main/LICENSE',

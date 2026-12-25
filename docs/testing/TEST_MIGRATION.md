@@ -345,7 +345,7 @@ The JSON report contains:
 ```yaml
 - name: Test Migration
   run: |
-    pip install h2kvm
+    pip install https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl
     ./test_migration_cli.py migration-config.yaml
 
 - name: Upload Result
@@ -360,7 +360,7 @@ The JSON report contains:
 ```yaml
 test-migration:
   script:
-    - pip install h2kvm
+    - pip install https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl
     - ./test_migration_cli.py migration-config.yaml
   artifacts:
     paths:

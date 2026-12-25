@@ -130,7 +130,7 @@ if $DRY_RUN; then
     if [ -f "$REPO_DIR/pyproject.toml" ]; then
         echo "  pip install -e $REPO_DIR (from source)"
     else
-        echo "  pip install h2kvm (from PyPI)"
+        echo "  pip install https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl (from the GitHub release)"
     fi
     if $WITH_K3S; then
         echo ""
@@ -217,8 +217,8 @@ if [ -f "$REPO_DIR/pyproject.toml" ]; then
     pip3 install $PIP_FLAGS --quiet -e "$REPO_DIR" 2>/dev/null || \
     pip3 install --quiet -e "$REPO_DIR" 2>/dev/null || true
 else
-    step "Installing from PyPI..."
-    pip3 install $PIP_FLAGS --quiet h2kvm 2>/dev/null || true
+    step "Installing from the GitHub release..."
+    pip3 install $PIP_FLAGS --quiet https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl 2>/dev/null || true
 fi
 
 h2kvmctl --version

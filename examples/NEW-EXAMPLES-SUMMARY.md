@@ -418,7 +418,7 @@ Automated migration pipelines for major CI/CD platforms.
 3. **Configure GitLab Runner:**
    ```bash
    # Install h2kvm on runner
-   pip install h2kvm
+   pip install https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl
 
    # Tag runner
    gitlab-runner register --tag-list kvm-migration

@@ -46,7 +46,7 @@ Comprehensive checklists for planning and executing VM migrations with H2KVM.
 
 - [ ] **Install H2KVM**
   ```bash
-  pip install "h2kvm[full]"
+  pip install "h2kvm[full] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl"
   h2kvmctl --version
   ```
 

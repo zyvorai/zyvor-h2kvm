@@ -268,7 +268,7 @@ From 'Boot and Hope' to First-Boot Success"
 - "Comment 'interested' if you want updates"
 
 **For Growth**:
-- "Try it: `pip install h2kvm[full]`"
+- "Try it: `pip install "h2kvm[full] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl"`"
 - "Check out the docs: [link]"
 - "Join our community: [GitHub/Discord]"
 

@@ -123,7 +123,7 @@ podman run -d --name h2kvm-worker \
 
 ```bash
 # Install via pip
-pip install "h2kvm[full]"
+pip install "h2kvm[full] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl"
 
 # Run migration
 h2kvm --config migration.yaml

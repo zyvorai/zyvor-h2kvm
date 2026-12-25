@@ -9,7 +9,7 @@ h2kvm is designed to work with minimal dependencies, making it suitable for ente
 For systems where only official repositories are available:
 
 ```bash
-pip install h2kvm
+pip install https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl
 ```
 
 This installs only core dependencies:
@@ -29,7 +29,7 @@ This installs only core dependencies:
 Install with Rich library for better terminal UI:
 
 ```bash
-pip install h2kvm[ui]
+pip install "h2kvm[ui] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl"
 ```
 
 **Additional features:**
@@ -42,7 +42,7 @@ pip install h2kvm[ui]
 For VMware vSphere/vCenter migrations:
 
 ```bash
-pip install h2kvm[vsphere]
+pip install "h2kvm[vsphere] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl"
 ```
 
 **Additional features:**
@@ -62,7 +62,7 @@ If you have govc or ovftool installed, you don't need the `[vsphere]` extras!
 For Microsoft Azure VM migrations:
 
 ```bash
-pip install h2kvm[azure]
+pip install "h2kvm[azure] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl"
 ```
 
 **Additional features:**
@@ -83,7 +83,7 @@ If you have Azure CLI installed and authenticated (`az login`), h2kvm can use th
 For AWS AMI/EBS extraction:
 
 ```bash
-pip install h2kvm  # No extras needed - AMI extraction included in core
+pip install https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl  # No extras needed - AMI extraction included in core
 ```
 
 **Features:**
@@ -99,13 +99,13 @@ pip install h2kvm  # No extras needed - AMI extraction included in core
 Install all optional dependencies:
 
 ```bash
-pip install h2kvm[full]
+pip install "h2kvm[full] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl"
 ```
 
 Or combine specific extras:
 
 ```bash
-pip install h2kvm[ui,vsphere,azure]
+pip install "h2kvm[ui,vsphere,azure] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl"
 ```
 
 ## System Dependencies
@@ -256,7 +256,7 @@ ImportError: cannot import name 'Progress' from 'rich.progress'
 
 This usually means:
 1. You're using a feature that requires optional dependencies
-2. Install the appropriate extras: `pip install h2kvm[ui]`
+2. Install the appropriate extras: `pip install "h2kvm[ui] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl"`
 
 ### RHEL/CentOS Compatibility
 
@@ -264,7 +264,7 @@ Rich is not available in RHEL 10 base repositories. Options:
 
 1. **Use minimal installation** (recommended for production):
    ```bash
-   pip install h2kvm  # Works without Rich
+   pip install https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl  # Works without Rich
    ```
 
 2. **Install Rich from PyPI** (if external packages allowed):
@@ -345,7 +345,7 @@ curl -L https://github.com/vmware/govmomi/releases/download/${VERSION}/govc_Linu
 govc version
 
 # No pip install needed for vSphere!
-pip install h2kvm  # Just core
+pip install https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl  # Just core
 ```
 
 **Advantages:**
@@ -381,7 +381,7 @@ ovftool --version
 # Expected: VMware ovftool 5.0.0 (build-...)
 
 # No pip install needed for vSphere!
-pip install h2kvm  # Just core
+pip install https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl  # Just core
 ```
 
 **Advantages:**
@@ -396,7 +396,7 @@ pip install h2kvm  # Just core
 
 ```bash
 # ONLY if you cannot install govc or ovftool
-pip install h2kvm[vsphere]  # Includes pyvmomi
+pip install "h2kvm[vsphere] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl"  # Includes pyvmomi
 ```
 
 **When to use:**
@@ -431,7 +431,7 @@ sudo dnf install -y azure-cli
 az login
 
 # Install h2kvm minimal (no [azure] extras needed for auth!)
-pip install h2kvm
+pip install https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl
 ```
 
 **Advantages:**
@@ -451,7 +451,7 @@ pip install h2kvm
 
 ```bash
 # ONLY if you cannot install Azure CLI
-pip install h2kvm[azure]  # Includes all Azure SDKs
+pip install "h2kvm[azure] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl"  # Includes all Azure SDKs
 ```
 
 **When to use:**

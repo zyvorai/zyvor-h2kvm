@@ -250,7 +250,7 @@ Sources, the disk pipeline and every target in detail: [docs/how-it-works.md](do
 ## Quickstart
 
 ```bash
-pip install "h2kvm[guestkit]==1.4.0"
+pip install "h2kvm[guestkit] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl"
 
 # Local VMDK → qcow2 (GuestKit repair is the default backend)
 h2kvmctl --cmd local --vmdk ubuntu.vmdk --to-output ubuntu.qcow2 --backend guestkit

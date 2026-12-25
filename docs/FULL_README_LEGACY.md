@@ -5,8 +5,6 @@
 **Enterprise-Grade VM Migration Toolkit**
 *Any Hypervisor → KVM with Zero-Downtime & Automated Fixes*
 
-[![PyPI version](https://badge.fury.io/py/h2kvm.svg)](https://pypi.org/project/h2kvm/)
-[![PyPI - Downloads](https://img.shields.io/pypi/dm/h2kvm)](https://pypi.org/project/h2kvm/)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![GitHub stars](https://img.shields.io/github/stars/zyvorai/h2kvm.svg?style=social&label=Star&maxAge=2592000)](https://github.com/zyvorai/h2kvm/stargazers/)
 
@@ -274,7 +272,7 @@ rpmbuild -bb h2kvm.spec
 Or install via pip:
 
 ```bash
-pip install "h2kvm[full]"
+pip install "h2kvm[full] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl"
 ```
 
 ### 🖥️ Interactive TUI (zkvm)
@@ -1050,11 +1048,11 @@ sudo apt install -y ./dist/h2kvm_*.deb
 
 See [docs/development/deb-build.md](docs/development/deb-build.md) for details.
 
-### PyPI
+### GitHub release
 
 ```bash
-pip install "h2kvm[full]"     # full install
-pip install h2kvm             # minimal
+pip install "h2kvm[full] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl"     # full install
+pip install https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl             # minimal
 ```
 
 ### From Source (make install)

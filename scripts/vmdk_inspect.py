@@ -365,12 +365,12 @@ def apply_auto_fix(info: VMDKInfo, output_path: str) -> bool:
         result = subprocess.run(["h2kvm", "--version"], capture_output=True, text=True)
         if result.returncode != 0:
             print(f"\n❌ h2kvm not found in PATH")
-            print(f"   Install with: pip install h2kvm")
+            print(f"   Install h2kvm from github.com/zyvorai/zyvor-h2kvm/releases")
             print(f"\n   Manual fix: h2kvm --config {config_file}")
             return False
     except FileNotFoundError:
         print(f"\n❌ h2kvm not found in PATH")
-        print(f"   Install with: pip install h2kvm")
+        print(f"   Install h2kvm from github.com/zyvorai/zyvor-h2kvm/releases")
         print(f"\n   Manual fix: h2kvm --config {config_file}")
         return False
 

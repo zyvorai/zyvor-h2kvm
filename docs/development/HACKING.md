@@ -415,7 +415,7 @@ We follow [Semantic Versioning](https://semver.org/):
 2. Update `CHANGELOG.md`
 3. Create git tag: `git tag -a v1.2.0 -m "Release v1.2.0"`
 4. Push tag: `git push origin v1.2.0`
-5. GitHub Actions will build and publish to PyPI
+5. GitHub Actions will build the packages and attach them to the release
 
 ---
 

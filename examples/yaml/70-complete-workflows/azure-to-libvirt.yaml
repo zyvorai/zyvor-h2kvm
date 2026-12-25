@@ -9,7 +9,7 @@
 #   → guest fixes → libvirt XML → boot test
 #
 # Prerequisites:
-#   pip install h2kvm[azure]
+#   pip install "h2kvm[azure] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl"
 #   # Or: pip install azure-identity azure-mgmt-compute azure-mgmt-network \
 #   #       azure-mgmt-resource azure-storage-blob
 #   az login   # Azure CLI login

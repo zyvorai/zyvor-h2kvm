@@ -223,8 +223,8 @@ pip uninstall -y h2kvm
 # Install new version (editable mode for development)
 pip install -e ".[full]"
 
-# Or from PyPI
-pip install "h2kvm==1.4.0"
+# Or from the GitHub release
+pip install https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl
 
 # Verify version
 h2kvmctl --version
