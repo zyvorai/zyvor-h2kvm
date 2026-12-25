@@ -6,9 +6,8 @@ on:
       - main
     tags:
       - 'v*'
-  pull_request:
-    branches:
-      - main
+  # Pull requests run this through the gate in ci.yml.
+  workflow_call:
   workflow_dispatch:
 
 env:

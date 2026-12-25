@@ -1,0 +1,76 @@
+name: README quickstart
+
+# Runs the commands under "## Quickstart" in README.md, taken from the README itself.
+# Called by the gate in ci.yml on every pull request and every push to main.
+# Not covered: the vSphere command needs a vCenter and a Veyron, so only its
+# arguments are checked (it has to get as far as connecting); nothing boots the
+# converted disk.
+
+on:
+  workflow_call:
+  workflow_dispatch:
+  schedule:
+    - cron: '30 5 * * 1'
+
+permissions:
+  contents: read
+
+jobs:
+  quickstart:
+    name: Quickstart (${{ matrix.source }})
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        # "release" is the wheel the README names; "checkout" installs this commit
+        source: [release, checkout]
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Stand-in disks and govc
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y qemu-utils
+          curl -fsSL --retry 5 -o "$RUNNER_TEMP/base.img" \
+            https://cloud-images.ubuntu.com/minimal/releases/noble/release/ubuntu-24.04-minimal-cloudimg-amd64.img
+          qemu-img convert -O vmdk "$RUNNER_TEMP/base.img" ubuntu.vmdk
+          cp ubuntu.vmdk web.vmdk
+          curl -fsSL --retry 5 https://github.com/vmware/govmomi/releases/latest/download/govc_Linux_x86_64.tar.gz |
+            sudo tar -xz -C /usr/local/bin govc
+
+      - name: Run the README quickstart (all but vSphere)
+        env:
+          SOURCE: ${{ matrix.source }}
+        run: |
+          sub=()
+          if [ "$SOURCE" = checkout ]; then
+            sub=(--sub 'https://\S+?\.whl' "file://$PWD")
+          fi
+          python3 -I scripts/readme-quickstart.py Quickstart \
+            --drop vc.example.com --drop VC_PASSWORD= "${sub[@]}" > "$RUNNER_TEMP/quickstart.sh"
+          cat "$RUNNER_TEMP/quickstart.sh"
+          bash -euxo pipefail "$RUNNER_TEMP/quickstart.sh"
+
+      - name: Check what it produced
+        run: |
+          for name in ubuntu web; do
+            image="$(sudo find . -name "$name.qcow2" -print -quit)"
+            test -n "$image"
+            sudo qemu-img check "$image"
+          done
+          sudo virsh list --all
+          test -n "$(sudo virsh list --all --name | tr -d '[:space:]')"
+
+      - name: The vSphere command parses and tries to connect
+        run: |
+          export PATH="$PWD/h2kvm-venv/bin:$PATH" VC_PASSWORD=not-a-password
+          python3 -I scripts/readme-quickstart.py Quickstart --only vc.example.com > "$RUNNER_TEMP/vsphere.sh"
+          cat "$RUNNER_TEMP/vsphere.sh"
+          status=0
+          timeout 300 bash -euo pipefail "$RUNNER_TEMP/vsphere.sh" > vsphere.log 2>&1 || status=$?
+          cat vsphere.log
+          # it must fail (there is no vCenter), at the connection and not at an argument
+          test "$status" -ne 0
+          ! grep -Eq 'missing required|unrecognized arguments|unknown action|requires root|is required|not installed' vsphere.log
+          grep -q 'vc.example.com' vsphere.log

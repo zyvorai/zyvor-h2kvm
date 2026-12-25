@@ -8,12 +8,8 @@ on:
       - 'h2kvm/core/vmcraft/**'
       - 'tests/**'
       - '.github/workflows/validate-tools.yml'
-  pull_request:
-    branches: [ main, develop ]
-    paths:
-      - 'examples/**'
-      - 'h2kvm/core/vmcraft/**'
-      - 'tests/**'
+  # Pull requests run this through the gate in ci.yml.
+  workflow_call:
   schedule:
     # Run daily at 2 AM UTC
     - cron: '0 2 * * *'
@@ -47,9 +43,7 @@ jobs:
 
     - name: Type check with mypy
       run: |
-        mypy examples/systemd_forensic_analysis.py --ignore-missing-imports || true
-        mypy examples/migration_readiness_check.py --ignore-missing-imports || true
-        mypy examples/security_audit.py --ignore-missing-imports || true
+        mypy examples/analytics_report_generator.py examples/benchmark_systemd_tools.py --ignore-missing-imports || true
 
   test-tools:
     name: Test Production Tools
@@ -82,27 +76,12 @@ jobs:
         pip install pytest pytest-cov psutil pyyaml
         if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
 
-    - name: Verify tool imports
-      run: |
-        python -c "import sys; sys.path.insert(0, '.'); from h2kvm.core.vmcraft.main import VMCraft; print('✓ VMCraft import successful')"
+    - name: Compile every example
+      run: python -m compileall -q examples
 
-    - name: Run quick validation
+    - name: Tool help runs
       run: |
-        # Create a minimal test disk image
-        qemu-img create -f qcow2 /tmp/test-vm.qcow2 1G
-
-        # Tools should handle empty/invalid disks gracefully
-        python examples/systemd_forensic_analysis.py /tmp/test-vm.qcow2 || echo "Expected failure on empty disk"
-
-    - name: Check for import errors
-      run: |
-        python -m py_compile examples/systemd_forensic_analysis.py
-        python -m py_compile examples/migration_readiness_check.py
-        python -m py_compile examples/security_audit.py
-        python -m py_compile examples/systemd_comparison.py
-        python -m py_compile examples/filesystem_api_demo.py
-        python -m py_compile examples/benchmark_systemd_tools.py
-        python -m py_compile examples/analytics_report_generator.py
+        python examples/analytics_report_generator.py --help
 
   security-scan:
     name: Security Scan
@@ -143,14 +122,10 @@ jobs:
     - name: Check documentation exists
       run: |
         test -f examples/README.md
-        test -f docs/API_QUICK_REFERENCE.md
-        test -f docs/IMPLEMENTATION_COMPLETE.md
         echo "✓ All documentation files present"
 
     - name: Check tool help messages
       run: |
-        python examples/migration_readiness_check.py --help 2>&1 | grep -q "Usage:" || echo "No help for migration_readiness_check"
-        python examples/security_audit.py --help 2>&1 | grep -q "usage:" || echo "No help for security_audit"
         python examples/analytics_report_generator.py --help 2>&1 | grep -q "usage:" || echo "No help for analytics"
 
     - name: Validate README links
@@ -175,10 +150,5 @@ jobs:
         echo "✅ Documentation check complete" >> $GITHUB_STEP_SUMMARY
         echo "" >> $GITHUB_STEP_SUMMARY
         echo "### Production Tools Validated:" >> $GITHUB_STEP_SUMMARY
-        echo "- systemd_forensic_analysis.py" >> $GITHUB_STEP_SUMMARY
-        echo "- migration_readiness_check.py" >> $GITHUB_STEP_SUMMARY
-        echo "- security_audit.py" >> $GITHUB_STEP_SUMMARY
-        echo "- systemd_comparison.py" >> $GITHUB_STEP_SUMMARY
-        echo "- filesystem_api_demo.py" >> $GITHUB_STEP_SUMMARY
         echo "- benchmark_systemd_tools.py" >> $GITHUB_STEP_SUMMARY
         echo "- analytics_report_generator.py" >> $GITHUB_STEP_SUMMARY

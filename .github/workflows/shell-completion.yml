@@ -8,13 +8,8 @@ on:
       - 'h2kvm/cli/args/parser.py'
       - '.github/workflows/shell-completion.yml'
       - 'pyproject.toml'
-  pull_request:
-    branches: [ main, develop ]
-    paths:
-      - 'completions/**'
-      - 'h2kvm/cli/args/parser.py'
-      - '.github/workflows/shell-completion.yml'
-      - 'pyproject.toml'
+  # Pull requests run this through the gate in ci.yml.
+  workflow_call:
   workflow_dispatch:
 
 jobs:

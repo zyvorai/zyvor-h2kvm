@@ -23,24 +23,32 @@ h2kvm picks up a disk from wherever the VM lives today, repairs the guest **offl
 
 ## Quickstart
 
+On a Debian or Ubuntu x86_64 host with Python 3.10 or newer:
+
 ```bash
-pip install "h2kvm[guestkit] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl"
+# Prerequisites, and h2kvm in its own virtual environment (system pip refuses to install on current releases)
+sudo apt-get update
+sudo apt-get install -y python3-venv qemu-utils libvirt-daemon-system libvirt-clients
+python3 -m venv h2kvm-venv
+./h2kvm-venv/bin/pip install "h2kvm[guestkit,vsphere] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl"
+export PATH="$PWD/h2kvm-venv/bin:$PATH"
 
-# Local VMDK → qcow2 (GuestKit repair is the default backend)
-h2kvmctl --cmd local --vmdk ubuntu.vmdk --to-output ubuntu.qcow2 --backend guestkit
+# Local VMDK → qcow2 (GuestKit repair is the default backend). Repair mounts the disk, so it runs as root.
+sudo env "PATH=$PATH" h2kvmctl --cmd local --vmdk ubuntu.vmdk --to-output ubuntu.qcow2 --backend guestkit
 
-# vSphere → repair → Kairon via Veyron (there are no subcommands; --cmd picks the mode)
-h2kvmctl --cmd vsphere --vcenter vc.example.com --vc-user admin \
-  --vc-password-env VC_PASSWORD --vs-vm web-prod-01 \
+# vSphere → repair → Kairon via Veyron (there are no subcommands; --cmd picks the mode). Needs govc on PATH.
+export VC_PASSWORD='your-vcenter-password'
+sudo env "PATH=$PATH" "VC_PASSWORD=$VC_PASSWORD" h2kvmctl --cmd vsphere --vcenter vc.example.com --vc-user admin \
+  --vc-password-env VC_PASSWORD --vs-action export_vm --vm-name web-prod-01 \
   --output-dir ./out --to-output web-prod-01.qcow2 --flatten \
   --deploy-kairon --kairon-veyron-url https://veyron.example:30151 \
   --kairon-serve 0.0.0.0:8099 --kairon-advertise-url http://10.0.0.5:8099
 
 # Local VMDK → repair → libvirt domain defined on a Machina host
-h2kvmctl --cmd local --vmdk web.vmdk --to-output web.qcow2 --emit-domain-xml --virsh-define
+sudo env "PATH=$PATH" h2kvmctl --cmd local --vmdk web.vmdk --to-output web.qcow2 --emit-domain-xml --virsh-define
 ```
 
-Host needs Linux with `qemu-img`, `qemu-nbd`, and `losetup`. More: [install, artifacts and surfaces](docs/install-and-quick-start.md) · [remote lab deploy](docs/remote-lab-deploy.md) · [GuestKit](docs/guestkit-integration.md).
+Replace the disk, vCenter and Veyron names with yours; [govc](https://github.com/vmware/govmomi/releases) is a separate download. The host needs `qemu-img`, `qemu-nbd` and `losetup`. More: [install, artifacts and surfaces](docs/install-and-quick-start.md) · [remote lab deploy](docs/remote-lab-deploy.md) · [GuestKit](docs/guestkit-integration.md).
 
 <a id="guestkit"></a><a id="remote-lab-deploy"></a><a id="why-h2kvm"></a><a id="how-it-works"></a>
 
