@@ -416,7 +416,7 @@ class ManifestLoader:  # pylint: disable=too-many-public-methods
         boot_disk = sorted_disks[0]
 
         self.logger.info(
-            f"Boot disk identified: {boot_disk.id} (boot_order_hint={boot_disk.boot_order_hint})"
+            "Boot disk identified: %s (boot_order_hint=%s)", boot_disk.id, boot_disk.boot_order_hint
         )
         return boot_disk
 

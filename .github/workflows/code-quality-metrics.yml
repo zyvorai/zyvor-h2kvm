@@ -236,6 +236,10 @@ jobs:
     name: Generate Metrics Summary
     runs-on: ubuntu-latest
     needs: [complexity-analysis, dead-code-detection, maintainability-index]
+    # The summary is posted as a comment on the pull request.
+    permissions:
+      contents: read
+      pull-requests: write
 
     steps:
     - name: Download all reports

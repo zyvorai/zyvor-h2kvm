@@ -103,7 +103,7 @@ class MappingApplier:
             "model": "virtio",  # Default to virtio for KVM
         }
 
-        self.logger.debug(f"🌐 Network mapping applied: {source_network} -> {result}")
+        self.logger.debug("🌐 Network mapping applied: %s -> %s", source_network, result)
 
         return result
 
@@ -155,7 +155,7 @@ class MappingApplier:
         }
 
         self.logger.debug(
-            f"💾 Storage mapping applied: {disk_id} -> {result['output_path']} ({result['format']})"
+            "💾 Storage mapping applied: %s -> %s (%s)", disk_id, result["output_path"], result["format"]
         )
 
         return result
@@ -198,7 +198,7 @@ class MappingApplier:
 
             transformed.append(transformed_iface)
 
-            self.logger.info(f"  Interface {idx}: {source_network} -> {mapping['bridge']}")
+            self.logger.info("  Interface %s: %s -> %s", idx, source_network, mapping["bridge"])
 
         return transformed
 
@@ -241,7 +241,7 @@ class MappingApplier:
 
             transformed.append(transformed_disk)
 
-            self.logger.info(f"  Disk {disk_id}: {mapping['output_path']} ({mapping['format']})")
+            self.logger.info("  Disk %s: %s (%s)", disk_id, mapping["output_path"], mapping["format"])
 
         return transformed
 

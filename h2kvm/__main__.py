@@ -9,8 +9,8 @@ from __future__ import annotations
 
 import sys
 
-from .cli.args import parse_args_with_config
 from . import licence
+from .cli.args import parse_args_with_config
 from .core.exceptions import Fatal, H2KvmError, format_exception_for_cli
 from .orchestration.manifest.orchestrator import ManifestOrchestrator
 from .orchestration.orchestrator import Orchestrator

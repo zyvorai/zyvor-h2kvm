@@ -76,7 +76,7 @@ class BatchLoader:
                 f"Create a batch manifest YAML file or check the path."
             )
 
-        self.logger.info(f"Loading Batch Manifest: {self.path}")
+        self.logger.info("Loading Batch Manifest: %s", self.path)
 
         try:
             with open(self.path, encoding="utf-8") as f:

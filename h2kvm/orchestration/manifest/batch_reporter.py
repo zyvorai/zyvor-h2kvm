@@ -169,7 +169,7 @@ class BatchReporter:
         try:
             with open(output_path, "w", encoding="utf-8") as f:
                 json.dump(report, f, indent=2, ensure_ascii=False)
-            self.logger.info(f"📊 Batch report written: {output_path}")
+            self.logger.info("📊 Batch report written: %s", output_path)
         except Exception as e:  # pylint: disable=broad-exception-caught  # report writing is best-effort; must not abort the batch over a write failure
             self.logger.exception("Failed to write batch report: %s", e)
             self.logger.debug("💥 Batch report write exception", exc_info=True)
@@ -241,7 +241,7 @@ class BatchReporter:
 
                 f.write("=" * 80 + "\n")
 
-            self.logger.info(f"📄 Batch summary written: {output_path}")
+            self.logger.info("📄 Batch summary written: %s", output_path)
 
         except Exception as e:  # pylint: disable=broad-exception-caught  # summary writing is best-effort; must not abort the batch over a write failure
             self.logger.exception("Failed to write batch summary: %s", e)
