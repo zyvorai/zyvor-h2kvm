@@ -112,7 +112,7 @@ jobs:
         if: matrix.python-version == '3.12' && matrix.os == 'ubuntu-24.04'
         uses: codecov/codecov-action@v7
         with:
-          file: ./coverage.xml
+          files: ./coverage.xml
           flags: unit-tests
           name: ${{ matrix.os }}-py${{ matrix.python-version }}
 

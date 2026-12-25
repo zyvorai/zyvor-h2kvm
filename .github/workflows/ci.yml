@@ -13,7 +13,7 @@ concurrency:
 
 env:
   PYTHON_VERSION: "3.11"
-  GO_VERSION: "1.25"
+  GO_VERSION: "1.27"
 
 jobs:
   # Static analysis gate: ruff (lint + format), mypy. Pylint runs in pylint.yml.
@@ -275,7 +275,7 @@ jobs:
       - name: Set up Node.js
         uses: actions/setup-node@v7
         with:
-          node-version: '20'
+          node-version: '24'
 
       - name: Install dependencies
         working-directory: web/dashboard
@@ -337,7 +337,7 @@ jobs:
 
       - uses: actions/setup-node@v7
         with:
-          node-version: "22"
+          node-version: "24"
           cache: npm
           cache-dependency-path: website/package-lock.json
 
