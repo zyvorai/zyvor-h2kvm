@@ -33,3 +33,7 @@ Production use beyond 3 nodes (see the [Free Use Addendum](https://github.com/zy
 The Enterprise subscription is one quoted price, not metered by VM count. Buy / get a quote: [zyvor.dev/buy](https://zyvor.dev/buy). Contact [sales@zyvor.dev](mailto:sales@zyvor.dev) for custom pricing. Prices: INR incl. 18% GST in India; US dollars excl. tax elsewhere (VAT, GST or sales tax added where applicable). Pay online by UPI, card or netbanking where a buy page exists; international cards work (charged in rupees); or request a US-dollar invoice by bank transfer. A 30-day trial key is available for production evaluation. h2kvm is included at no charge in a Transiva migration project.
 
 Details: [`COMMERCIAL_LICENSE.md`](../COMMERCIAL_LICENSE.md).
+
+## Licence key (30-day trial)
+
+h2kvm verifies a signed licence key (`ZYV1.`) offline against a public key built in; nothing is sent to Zyvor. A 30-day trial key from [sales@zyvor.dev](mailto:sales@zyvor.dev) applies to the paid production licence and support. Enforcement is soft: nothing is disabled when a trial or licence ends or when there is no key. Set `H2KVM_LICENCE_KEY` or put the key in `~/.config/h2kvm/licence.key` (or the file named by `H2KVM_LICENCE_FILE`). The status (`licensed`, `trial`, `licence_expired`, `unlicensed`, `invalid`) is logged at the start of each run and returned as `licence` by the daemon `status` control command.
