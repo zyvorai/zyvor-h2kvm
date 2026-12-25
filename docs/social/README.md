@@ -2,7 +2,7 @@
 
 | File | What it is |
 |---|---|
-| `h2kvm-social-preview.png` / `.html` | 1280x640 card: README top image, website social card and GitHub Social preview |
+| `h2kvm-social-preview.png` / `.html` | 1280x640 card: website social card and GitHub Social preview (the README banners are h2kvm-banner-*.png, built by build-banner.sh) |
 | `h2kvm-share-card.png` / `.svg` | Older 1200x630 light card |
 | `h2kvm-share-card-dark.png` / `.svg` | Dark variant, shown to dark-theme readers via `<picture>` |
 | `h2kvm-flow.svg` | README pipeline diagram (light, with a `prefers-color-scheme: dark` rule built in) |
