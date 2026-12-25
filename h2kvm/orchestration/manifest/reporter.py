@@ -139,7 +139,7 @@ class ManifestReporter:
         path = Path(path)
         with open(path, "w", encoding="utf-8") as f:
             json.dump(self.report, f, indent=2)
-        self.logger.info(f"📊 Report written: {path}")
+        self.logger.info("📊 Report written: %s", path)
 
     def to_json(self) -> str:
         """Return report as JSON string."""

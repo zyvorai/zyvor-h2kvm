@@ -129,7 +129,9 @@ class CheckpointManager:
             # Verify batch ID matches
             if data["batch_id"] != self.batch_id:
                 self.logger.warning(
-                    f"Checkpoint batch_id mismatch: expected '{self.batch_id}', found '{data['batch_id']}'"
+                    "Checkpoint batch_id mismatch: expected '%s', found '%s'",
+                    self.batch_id,
+                    data["batch_id"],
                 )
 
             self.logger.info("📂 Loaded checkpoint: %d VMs completed", len(data.get("completed_vms", [])))
@@ -182,7 +184,7 @@ class CheckpointManager:
             # Atomic replace
             tmp_file.replace(self.checkpoint_file)
 
-            self.logger.info(f"💾 Checkpoint saved: {len(completed_vms)}/{total_vms} VMs completed")
+            self.logger.info("💾 Checkpoint saved: %s/%s VMs completed", len(completed_vms), total_vms)
 
         except Exception as e:
             # Clean up temp file on error

@@ -368,7 +368,7 @@ def disable_defender_offline(  # pylint: disable=too-many-nested-blocks  # two i
                                 },
                             )
                             result["disabled_services"].append(svc)
-                            log.info(f"Disabled service: {svc} (Start=4)")
+                            log.info("Disabled service: %s (Start=4)", svc)
                     # pylint: disable-next=broad-exception-caught  # hivex errors are dynamic/untyped; one service failing must not abort the others
                     except Exception as e:
                         result["errors"].append(f"{svc}: {e}")

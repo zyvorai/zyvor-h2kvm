@@ -177,7 +177,7 @@ class ProfileCache:
             self._cache[profile_name] = entry
 
             source = source_path.name if source_path else "builtin"
-            self.logger.debug(f"Profile cache: STORE '{profile_name}' (source={source})")
+            self.logger.debug("Profile cache: STORE '%s' (source=%s)", profile_name, source)
 
     def invalidate(self, profile_name: str) -> bool:
         """
@@ -193,7 +193,7 @@ class ProfileCache:
             if profile_name in self._cache:
                 del self._cache[profile_name]
                 self._invalidations += 1
-                self.logger.debug(f"Profile cache: INVALIDATE '{profile_name}'")
+                self.logger.debug("Profile cache: INVALIDATE '%s'", profile_name)
                 return True
             return False
 
@@ -203,7 +203,7 @@ class ProfileCache:
             count = len(self._cache)
             self._cache.clear()
             self._invalidations += count
-            self.logger.debug(f"Profile cache: CLEAR (removed {count} entries)")
+            self.logger.debug("Profile cache: CLEAR (removed %s entries)", count)
 
     def get_statistics(self) -> dict[str, Any]:
         """

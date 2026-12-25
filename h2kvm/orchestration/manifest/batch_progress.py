@@ -214,7 +214,7 @@ class ProgressTracker:
             self.progress.updated_at = time.time()
             self._write_progress()
 
-        self.logger.debug(f"Progress: VM {vm_id} started")
+        self.logger.debug("Progress: VM %s started", vm_id)
 
     def update_vm_stage(self, vm_id: str, stage: str) -> None:
         """
@@ -233,7 +233,7 @@ class ProgressTracker:
                 self.progress.updated_at = time.time()
                 self._write_progress()
 
-        self.logger.debug(f"Progress: VM {vm_id} stage: {stage}")
+        self.logger.debug("Progress: VM %s stage: %s", vm_id, stage)
 
     def complete_vm(self, vm_id: str, success: bool, error: str | None = None) -> None:
         """
@@ -259,7 +259,7 @@ class ProgressTracker:
                 self._write_progress()
 
         status = "completed" if success else "failed"
-        self.logger.debug(f"Progress: VM {vm_id} {status}")
+        self.logger.debug("Progress: VM %s %s", vm_id, status)
 
     def skip_vm(self, vm_id: str, reason: str = "skipped from checkpoint") -> None:
         """
@@ -278,7 +278,7 @@ class ProgressTracker:
             self.progress.updated_at = time.time()
             self._write_progress()
 
-        self.logger.debug(f"Progress: VM {vm_id} skipped ({reason})")
+        self.logger.debug("Progress: VM %s skipped (%s)", vm_id, reason)
 
     def complete_batch(self) -> None:
         """Mark batch as completed."""

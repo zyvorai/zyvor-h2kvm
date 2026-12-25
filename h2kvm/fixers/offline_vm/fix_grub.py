@@ -288,8 +288,10 @@ class GrubFixer:  # pylint: disable=too-many-instance-attributes  # tracks detec
         )
 
         self.logger.debug(
-            f"Boot disk: {disk_info.device}, virtio={disk_info.is_virtio}, "
-            f"scheme={disk_info.partition_scheme}"
+            "Boot disk: %s, virtio=%s, scheme=%s",
+            disk_info.device,
+            disk_info.is_virtio,
+            disk_info.partition_scheme,
         )
 
         return disk_info

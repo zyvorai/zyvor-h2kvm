@@ -69,6 +69,20 @@ jobs:
           cache-to: type=gha,mode=max
           platforms: linux/amd64,linux/arm64
 
+      # Pull requests do not push, and a multi-platform build cannot be loaded into
+      # the local Docker daemon, so load the amd64 image for Trivy to scan.
+      - name: Load ${{ matrix.target }} image for scanning (pull requests)
+        if: github.event_name == 'pull_request'
+        uses: docker/build-push-action@v7
+        with:
+          context: .
+          target: ${{ matrix.target }}
+          load: true
+          tags: ${{ steps.meta.outputs.tags }}
+          labels: ${{ steps.meta.outputs.labels }}
+          cache-from: type=gha
+          platforms: linux/amd64
+
       - name: Scan ${{ matrix.target }} image with Trivy
         uses: aquasecurity/trivy-action@master
         with:
