@@ -3,8 +3,8 @@ name: Pylint
 on:
   push:
     branches: [ main, develop ]
-  pull_request:
-    branches: [ main, develop ]
+  # Pull requests run this through the gate in ci.yml.
+  workflow_call:
 
 jobs:
   pylint:

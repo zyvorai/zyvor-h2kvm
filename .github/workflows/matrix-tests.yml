@@ -3,14 +3,14 @@ name: Matrix Testing
 on:
   push:
     branches: [main, develop]
-  pull_request:
-    branches: [main, develop]
+  # Pull requests run this through the gate in ci.yml.
+  workflow_call:
   schedule:
     - cron: '0 4 * * 1'
   workflow_dispatch:
 
 concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
+  group: matrix-tests-${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:

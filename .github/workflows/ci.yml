@@ -6,6 +6,11 @@ on:
   pull_request:
     branches: [ main, develop ]
 
+# A newer push to a pull request cancels the older run. Runs on main are never cancelled.
+concurrency:
+  group: ci-gate-${{ github.event_name == 'pull_request' && github.ref || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
 env:
   PYTHON_VERSION: "3.11"
   GO_VERSION: "1.25"
@@ -341,3 +346,80 @@ jobs:
 
       - name: Build
         run: cd website && npm run build
+
+  # The other workflows that must pass before a merge. On pull requests they run from
+  # here so that the gate can wait for them; on pushes they run on their own triggers.
+
+  tests:
+    if: github.event_name == 'pull_request'
+    uses: ./.github/workflows/tests.yml
+
+  pylint:
+    if: github.event_name == 'pull_request'
+    uses: ./.github/workflows/pylint.yml
+
+  security:
+    if: github.event_name == 'pull_request'
+    uses: ./.github/workflows/security.yml
+    permissions:
+      contents: read
+      security-events: write
+
+  matrix:
+    if: github.event_name == 'pull_request'
+    uses: ./.github/workflows/matrix-tests.yml
+
+  e2e:
+    if: github.event_name == 'pull_request'
+    uses: ./.github/workflows/e2e-k8s-test.yml
+
+  images:
+    if: github.event_name == 'pull_request'
+    uses: ./.github/workflows/build-and-push-images.yml
+    permissions:
+      contents: read
+      packages: write
+      security-events: write
+
+  tools:
+    if: github.event_name == 'pull_request'
+    uses: ./.github/workflows/validate-tools.yml
+
+  completion:
+    if: github.event_name == 'pull_request'
+    uses: ./.github/workflows/shell-completion.yml
+
+  quickstart:
+    uses: ./.github/workflows/quickstart.yml
+
+  # The one check branch protection requires. It always runs, on every pull request.
+  gate:
+    name: gate
+    if: always()
+    needs:
+      - python-lint
+      - python-tests
+      - operator-tests
+      - operator-build
+      - package-build
+      - go-web
+      - frontend
+      - security-scan
+      - website
+      - tests
+      - pylint
+      - security
+      - matrix
+      - e2e
+      - images
+      - tools
+      - completion
+      - quickstart
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fail if a needed job failed or was cancelled
+        env:
+          NEEDS: ${{ toJSON(needs) }}
+        run: |
+          jq -r 'to_entries[] | "\(.key): \(.value.result)"' <<<"$NEEDS"
+          jq -e 'all(.[]; .result == "success" or .result == "skipped")' <<<"$NEEDS" >/dev/null
