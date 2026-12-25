@@ -46,6 +46,6 @@ GuestKit and h2kvm fix the disk and land the VM. Where it lands decides the Zyvo
 
 </div>
 
-**VMware to Kairon or Machina:** [Transiva](https://github.com/zyvorai/zyvor-transiva) (export) → h2kvm (convert and deploy, Zyvor Production Licence) → GuestKit (repair) → [Kairon](https://github.com/zyvorai/kairon) + [Veyron](https://github.com/zyvorai/veyron) on Kubernetes, or [Machina](https://zyvor.dev/machina?utm_source=github&utm_medium=h2kvm&utm_campaign=readme_suite) on your own hosts. Each is a separate tool with its own licence; h2kvm needs a paid licence for production use.
+**VMware to Kairon or Machina:** [Transiva](https://github.com/zyvorai/zyvor-transiva) (export) → h2kvm (convert and deploy, Zyvor Production Licence) → GuestKit (repair) → [Kairon](https://github.com/zyvorai/kairon) + [Veyron](https://github.com/zyvorai/veyron) on Kubernetes, or [Machina](https://zyvor.dev/machina?utm_source=github&utm_medium=h2kvm&utm_campaign=readme_suite) on your own hosts. Each is a separate tool with its own licence; h2kvm needs a paid licence beyond the free grants of the [Free Use Addendum](https://github.com/zyvorai/zyvor-h2kvm/blob/main/FREE-USE-ADDENDUM.md) for production use.
 
 → [zyvor.dev](https://zyvor.dev)

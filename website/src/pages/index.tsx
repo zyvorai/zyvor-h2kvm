@@ -324,7 +324,7 @@ function Licensing() {
             A commercial licence for <Grad>production use.</Grad>
           </>
         }
-        lede="Production use requires a commercial licence: INR 8,499 per migrated VM, one-time, including GST, or an Enterprise subscription quoted by Zyvor."
+        lede="Production use beyond 3 nodes (see the Free Use Addendum) requires a commercial licence: INR 8,499 per migrated VM, one-time, including GST, or an Enterprise subscription quoted by Zyvor."
       />
       <Actions>
         <Btn to="/docs/licensing">Read the licensing guide</Btn>
