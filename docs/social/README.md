@@ -2,11 +2,12 @@
 
 | File | What it is |
 |---|---|
-| `h2kvm-share-card.png` / `.svg` | 1200x630 light card: README hero and the repo's Open Graph image |
+| `h2kvm-social-preview.png` / `.html` | 1280x640 card: README top image, website social card and GitHub Social preview |
+| `h2kvm-share-card.png` / `.svg` | Older 1200x630 light card |
 | `h2kvm-share-card-dark.png` / `.svg` | Dark variant, shown to dark-theme readers via `<picture>` |
 | `h2kvm-flow.svg` | README pipeline diagram (light, with a `prefers-color-scheme: dark` rule built in) |
 | `h2kvm-flow-dark.svg` | The same diagram, always dark, for `<picture>` use |
-| `h2kvm-hero-dark.html` / `.jpg` | README hero card, rendered by `build-hero-dark.sh` |
+| `h2kvm-hero-dark.html` / `.jpg` | Older dark hero card, rendered by `build-hero-dark.sh` |
 | `migration-path-dark.html` / `.jpg` | VMware to Kairon or Machina path card, rendered by `build-hero-dark.sh` |
 | `migration-1200x630.png` / `-dark.png` | Older Zorvia "VMware to KubeVirt" card, no longer used by the README |
 | `h2kvm-vsphere-path.jpg` | Unchanged image used elsewhere |
@@ -33,6 +34,14 @@ in `h2kvm-flow.svg` and the dark copy is regenerated from it.
 ## GitHub Social preview
 
 The repository's Social preview image (shown when the repo URL is shared) is not settable through the API. Upload
-`docs/social/h2kvm-share-card.png` by hand under Settings, Social preview.
+`docs/social/h2kvm-social-preview.png` by hand under Settings, Social preview.
+
+To re-render it (macOS, from the repository root):
+
+```bash
+"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --hide-scrollbars \
+  --force-device-scale-factor=1 --window-size=1280,640 \
+  --screenshot="$PWD/docs/social/h2kvm-social-preview.png" "file://$PWD/docs/social/h2kvm-social-preview.html"
+```
 
 Copy follows the project README. The licence line reads "Zyvor Production Licence"; see `LICENSE`.

@@ -11,7 +11,7 @@
 [![30-day PoC](https://img.shields.io/badge/30--day_PoC-000000?style=for-the-badge)](https://zyvor.dev/poc?utm_source=github&utm_medium=h2kvm&utm_campaign=readme_hero)
 [![Quickstart](https://img.shields.io/badge/Quickstart_with_pip-2ec4b6?style=for-the-badge)](#quickstart)
 
-<img src="docs/social/h2kvm-hero-dark.jpg" alt="h2kvm - Any hypervisor to KVM. Fixed before first boot." width="100%">
+<img src="docs/social/h2kvm-social-preview.png" alt="h2kvm: Any hypervisor to KVM. Fixed before first boot. vSphere, ESXi, Azure or a disk image, repaired offline and converted to qcow2." width="100%">
 
 ### Any hypervisor to KVM. Fixed before first boot.
 

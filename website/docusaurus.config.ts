@@ -57,7 +57,7 @@ const config: Config = {
   ],
 
   themeConfig: {
-    image: 'h2kvm-vsphere-path.jpg',
+    image: 'h2kvm-social-preview.png',
     colorMode: {
       defaultMode: 'dark',
       respectPrefersColorScheme: false,
