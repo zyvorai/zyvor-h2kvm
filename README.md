@@ -36,7 +36,7 @@ sudo env "PATH=$PATH" h2kvmctl --cmd local --vmdk ubuntu.vmdk --to-output ubuntu
 # vSphere → repair → Kairon via Veyron (there are no subcommands; --cmd picks the mode). Needs govc on PATH.
 export VC_PASSWORD='your-vcenter-password'
 sudo env "PATH=$PATH" "VC_PASSWORD=$VC_PASSWORD" h2kvmctl --cmd vsphere --vcenter vc.example.com --vc-user admin \
-  --vc-password-env VC_PASSWORD --vs-action export_vm --vm-name web-prod-01 \
+  --vc-password-env VC_PASSWORD --vs-action export_vm --vs-vm web-prod-01 --vm-name web-prod-01 \
   --output-dir ./out --to-output web-prod-01.qcow2 --flatten \
   --deploy-kairon --kairon-veyron-url https://veyron.example:30151 \
   --kairon-serve 0.0.0.0:8099 --kairon-advertise-url http://10.0.0.5:8099
