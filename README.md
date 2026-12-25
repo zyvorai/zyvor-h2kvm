@@ -1,9 +1,6 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/social/h2kvm-banner-dark.png">
-  <img src="docs/social/h2kvm-banner-light.png" width="840" alt="h2kvm: any hypervisor to KVM, fixed before first boot.">
-</picture>
+<img src="docs/assets/hero.svg" width="100%" alt="h2kvm: any hypervisor to KVM, fixed before first boot.">
 
 [![Release](https://img.shields.io/github/v/release/zyvorai/zyvor-h2kvm?label=release&color=0071e3)](https://github.com/zyvorai/zyvor-h2kvm/releases)
 [![License: Zyvor Production Licence v2.0](https://img.shields.io/badge/license-Zyvor_Production_Licence_v2.0-0071e3)](LICENSE)
