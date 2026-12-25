@@ -192,6 +192,6 @@ Environment variables: `DEPLOY_HOST`, `DEPLOY_USER`, `DEPLOY_PASS`, `DEPLOY_DIR`
 
 ## See Also
 
-- [HACKING.md](../docs/HACKING.md) - Developer guide
-- [CODING_STYLE.md](../docs/CODING_STYLE.md) - Coding standards
+- [HACKING.md](../docs/development/HACKING.md) - Developer guide
+- [CODING_STYLE.md](../docs/development/CODING_STYLE.md) - Coding standards
 - [CONTRIBUTING.md](../CONTRIBUTING.md) - Contribution guidelines

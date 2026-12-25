@@ -405,8 +405,7 @@ kubectl logs virt-launcher-centos9-xxxxx
 ## 📚 See Also
 
 - [K8s-Native Migration Guide](../../docs/guides/k8s-native-migration.md)
-- [MigrationJob CRD](../operator/migrationjob-crd.yaml)
-- [Operator Setup](../operator/README.md)
+- [Operator Setup](../../operator/README.md)
 
 ## 💡 Tips
 

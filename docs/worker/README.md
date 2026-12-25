@@ -228,12 +228,6 @@ docs/worker/
 
 | Version | Status | Features | Documentation |
 |---------|--------|----------|---------------|
-| **v2.1.0** | ✅ Current | OpenShift support, SCCs, Routes | [Release](../deployment/releases/RELEASE_COMPLETE_v2.1.0.md) |
-| **v2.0.0** | ✅ Stable | Full operator features | [v2.0.0](../deployment/v2.0.0-comprehensive-features.md) |
-| **v1.9.0** | ✅ Stable | Advanced job scheduling | [v1.9.0](../deployment/v1.9.0-advanced-job-scheduling.md) |
-| **v1.8.0** | ✅ Stable | Operator HA | [v1.8.0](../deployment/v1.8.0-operator-ha.md) |
-| **v1.6.0** | ✅ Stable | Helm charts | [v1.6.0](../deployment/v1.6.0-helm-chart.md) |
-| **v1.4.0** | ✅ Stable | Kubernetes operator | [v1.4.0](../deployment/v1.4.0-operator.md) |
 
 ## API Endpoints
 
@@ -263,9 +257,6 @@ GET    /metrics                  # Prometheus metrics
 ## Examples
 
 ### Example Job Files
-- [Inspect Job](../../k8s/operator/examples/inspect-job.yaml)
-- [Convert Job](../../k8s/operator/examples/convert-job.yaml)
-- [Offline Fix Job](../../k8s/operator/examples/offline-fix-job.yaml)
 - [Batch Jobs](../../examples/batch/)
 
 ### Example Helm Values
@@ -299,7 +290,7 @@ Pre-built dashboard with 9 panels:
 - API latency
 - Error rates
 
-**See**: [v1.2.0 Enhancements](../deployment/v1.2.0-enhancements.md)
+**See**: v1.2.0 Enhancements
 
 ## Testing
 
@@ -323,8 +314,8 @@ helm install h2kvm-worker ./helm/h2kvm-worker
 
 ## Support
 
-- **Issues**: [GitHub Issues](https://github.com/zyvorai/h2kvm/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/zyvorai/h2kvm/discussions)
+- **Issues**: [GitHub Issues](https://github.com/zyvorai/zyvor-h2kvm/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/zyvorai/zyvor-h2kvm/discussions)
 - **Documentation**: [Main Index](../index.md)
 
 ## Contributing

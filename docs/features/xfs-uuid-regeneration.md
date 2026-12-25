@@ -479,8 +479,6 @@ INFO: ✓ Mount succeeded with nouuid: /dev/nbd4p2
 ### Documentation
 
 - [fstab Stabilization Guide](fstab-stabilization.md) - Related fstab fixing
-- [GuestKit API](../api/guestkit-api.md) - Complete API reference
-- [Offline Fixer Architecture](../development/offline-fixer-design.md) - Implementation details
 
 ### External Resources
 

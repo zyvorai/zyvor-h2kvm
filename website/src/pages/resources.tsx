@@ -22,7 +22,7 @@ const ASSETS: Asset[] = [
   {
     title: 'Install',
     blurb: 'h2kvm 1.5.0 on GitHub releases. GuestKit is the guestkit extra.',
-    meta: 'pip install https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl',
+    meta: 'pip install "h2kvm[guestkit] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl"',
     links: [
       {label: 'Releases', href: 'https://github.com/zyvorai/zyvor-h2kvm/releases'},
       {label: 'Quickstart', href: '/docs/getting-started/quickstart'},
@@ -31,12 +31,12 @@ const ASSETS: Asset[] = [
   {
     title: 'Source',
     blurb: 'The converter, the operator, and the docs live in one repository.',
-    meta: 'github.com/zyvorai/h2kvm',
+    meta: 'github.com/zyvorai/zyvor-h2kvm',
     links: [
-      {label: 'GitHub', href: 'https://github.com/zyvorai/h2kvm'},
+      {label: 'GitHub', href: 'https://github.com/zyvorai/zyvor-h2kvm'},
       {
         label: 'Changelog',
-        href: 'https://github.com/zyvorai/h2kvm/blob/main/CHANGELOG.md',
+        href: 'https://github.com/zyvorai/zyvor-h2kvm/blob/main/CHANGELOG.md',
       },
     ],
   },

@@ -47,8 +47,8 @@ make deploy IMG=ghcr.io/zyvorai/h2kvm-operator:latest
 
 ```bash
 # Clone repository
-git clone https://github.com/zyvorai/h2kvm.git
-cd h2kvm/operator
+git clone https://github.com/zyvorai/zyvor-h2kvm.git
+cd zyvor-h2kvm/operator
 
 # Download Go dependencies
 go mod download
@@ -293,12 +293,10 @@ make uninstall
 ## Next Steps
 
 - Read [API Reference](hyperconversion-crd.md) for complete field documentation
-- See [Examples](examples.md) for more complex use cases
-- Check [Troubleshooting](troubleshooting.md) if you encounter issues
 - Review operator [README](../../operator/README.md) for development information
 
 ## Getting Help
 
 - **Documentation**: See [docs/operator/](.)
-- **Issues**: https://github.com/zyvorai/h2kvm/issues
+- **Issues**: https://github.com/zyvorai/zyvor-h2kvm/issues
 - **Examples**: [operator/config/samples/](../../operator/config/samples/)

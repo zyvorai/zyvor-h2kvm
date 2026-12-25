@@ -1205,9 +1205,9 @@ kubectl delete namespace h2kvm-system
 
 - [Kubernetes Documentation](https://kubernetes.io/docs/)
 - [CentOS 8 Documentation](https://docs.centos.org/en-US/8-stream/)
-- [H2KVM Migration Guide](../MIGRATION_CHECKLIST.md)
-- [Best Practices](../BEST_PRACTICES.md)
-- [Troubleshooting Guide](../TROUBLESHOOTING_FLOWCHART.md)
+- [H2KVM Migration Guide](../guides/operations/MIGRATION_CHECKLIST.md)
+- [Best Practices](../guides/operations/BEST_PRACTICES.md)
+- [Troubleshooting Guide](../guides/decision-support/TROUBLESHOOTING_FLOWCHART.md)
 
 ---
 

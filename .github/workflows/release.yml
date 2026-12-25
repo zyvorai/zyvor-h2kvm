@@ -141,6 +141,7 @@ jobs:
       - name: Generate changelog
         id: changelog
         run: |
+          echo "WHEEL_VERSION=${RELEASE_TAG#v}" >> "$GITHUB_ENV"
           git fetch origin '+refs/tags/*:refs/tags/*' --force
           PREV_TAG=$(git tag -l 'v*' --sort=-v:refname | sed -n '2p')
           if [ -z "$PREV_TAG" ]; then
@@ -164,7 +165,7 @@ jobs:
 
             ### Python Package
             ```bash
-            pip install https://github.com/zyvorai/zyvor-h2kvm/releases/download/${{ env.RELEASE_TAG }}/h2kvm-<version>-py3-none-any.whl
+            pip install https://github.com/zyvorai/zyvor-h2kvm/releases/download/${{ env.RELEASE_TAG }}/h2kvm-${{ env.WHEEL_VERSION }}-py3-none-any.whl
             ```
 
             ### Kubernetes Operator

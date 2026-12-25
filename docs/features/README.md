@@ -8,7 +8,7 @@ Comprehensive documentation for all H2KVM features and capabilities.
 - ✅ **7x Faster LVM Activation** - 0.71s vs 5-10s for traditional methods
 - ✅ **100% Host Protection** - Device-filtered VG activation prevents corruption
 - ✅ **Production Validated** - RHEL 8.8 and openSUSE Leap 15.4 tested
-- 📖 **[Technical Guide](../LVM_AND_ENTERPRISE_IMPROVEMENTS.md)** - Architecture details
+- 📖 **[Technical Guide](LVM_AND_ENTERPRISE_IMPROVEMENTS.md)** - Architecture details
 - 📊 **[Test Results](../test-results/LVM_ENTERPRISE_IMPROVEMENTS_TEST_RESULTS.md)** - Validation reports
 
 ## Quick Navigation
@@ -115,7 +115,7 @@ GuestKit is h2kvm's default offline inspect/repair backend — a **Rust/PyO3 eng
 - **[GuestKit Integration](../architecture/GUESTKIT.md)** — architecture, permissions, deployment
 - **[GuestKit API Reference](../reference/api/guestkit.md)** — Python facade + assurance APIs
 - **[Remote deploy](../deployment/deploy-remote.md)** — lab/bare-metal SSH deploy
-- **[Windows Support](os-support/windows/README.md)** — Windows-specific features
+- **[Windows Support](../os-support/windows/README.md)** — Windows-specific features
 
 ---
 
@@ -428,9 +428,9 @@ EOF
 Have an idea for a new feature?
 
 1. **Check existing features**: Review this documentation
-2. **Search issues**: [GitHub Issues](https://github.com/zyvorai/h2kvm/issues)
-3. **Create feature request**: [New Feature Request](https://github.com/zyvorai/h2kvm/issues/new)
-4. **Discuss**: [GitHub Discussions](https://github.com/zyvorai/h2kvm/discussions)
+2. **Search issues**: [GitHub Issues](https://github.com/zyvorai/zyvor-h2kvm/issues)
+3. **Create feature request**: [New Feature Request](https://github.com/zyvorai/zyvor-h2kvm/issues/new)
+4. **Discuss**: [GitHub Discussions](https://github.com/zyvorai/zyvor-h2kvm/discussions)
 
 ---
 
@@ -439,7 +439,7 @@ Have an idea for a new feature?
 Choose your area of interest:
 
 ### 🔧 I want to use GuestKit
-→ Read [GuestKit integration guide](architecture/GUESTKIT.md)
+→ Read [GuestKit integration guide](../architecture/GUESTKIT.md)
 
 ### 🔍 I want to inspect VMDKs
 → See [VMDK Inspector](vmdk-inspector.md)
@@ -454,7 +454,7 @@ Choose your area of interest:
 → See [API Reference](../reference/api/API-Reference.md)
 
 ### 🚀 I want performance optimization
-→ Read [LVM Enterprise Improvements](../LVM_AND_ENTERPRISE_IMPROVEMENTS.md)
+→ Read [LVM Enterprise Improvements](LVM_AND_ENTERPRISE_IMPROVEMENTS.md)
 
 ---
 

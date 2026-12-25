@@ -102,7 +102,7 @@
 
 ## 📋 Improvement Roadmap
 
-See [IMPROVEMENTS_ROADMAP.md](IMPROVEMENTS_ROADMAP.md) for detailed plan.
+See IMPROVEMENTS_ROADMAP.md for detailed plan.
 
 ### Week 1-2: Critical Fixes
 - [ ] Fix bare except clauses
@@ -252,8 +252,8 @@ See [IMPROVEMENTS_ROADMAP.md](IMPROVEMENTS_ROADMAP.md) for detailed plan.
 ### For Developers
 ```bash
 # Quick setup
-git clone https://github.com/zyvorai/h2kvm.git
-cd h2kvm
+git clone https://github.com/zyvorai/zyvor-h2kvm.git
+cd zyvor-h2kvm
 make quickstart  # Installs everything
 
 # Development workflow
@@ -285,11 +285,7 @@ Needed:
 ## 📞 Getting Help
 
 ### Documentation
-- **User Guide**: [docs/03-Quick-Start.md](docs/03-Quick-Start.md)
-- **Developer Guide**: [BUILDING.md](BUILDING.md)
-- **Architecture**: [docs/01-Architecture.md](docs/01-Architecture.md)
-- **Security**: [SECURITY.md](SECURITY.md)
-- **Improvements**: [IMPROVEMENTS_ROADMAP.md](IMPROVEMENTS_ROADMAP.md)
+- **Security**: [SECURITY.md](../../SECURITY.md)
 
 ### Community
 - **GitHub Issues**: Report bugs, request features

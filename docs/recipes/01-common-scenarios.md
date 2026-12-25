@@ -966,8 +966,6 @@ cp /snapshots/original.qcow2 /vms/restored.qcow2
 ## See Also
 
 - **[Beginner Tutorial](../tutorials/01-beginner-migration.md)**: Step-by-step first migration
-- **[OS-Specific Recipes](02-os-specific.md)**: Operating system specific migrations
-- **[Application Recipes](03-application-specific.md)**: Application-specific migrations
 - **[Troubleshooting Guide](../guides/troubleshooting.md)**: Common issues and solutions
 
 ---

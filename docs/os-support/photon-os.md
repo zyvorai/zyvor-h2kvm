@@ -14,8 +14,6 @@ a VMware VMDK to qcow2 and applying offline fixes
 
 Before migrating this platform, ensure:
 
-- ✓ h2kvm installed ([Installation Guide](02-Installation.md))
-- ✓ Familiarity with [Quick Start Guide](03-Quick-Start.md)
 - ✓ Root/sudo access
 - ✓ Source VM accessible
 
@@ -286,13 +284,8 @@ After conversion, the VM should:
 
 After migrating this platform:
 
-- **[Test your VM](../examples/README.md)** - Validation examples
-- **[Troubleshooting](90-Failure-Modes.md)** - Common issues
-- **[Cookbook](06-Cookbook.md)** - More migration scenarios
+- **[Test your VM](../../examples/README.md)** - Validation examples
 
 ## Related Documentation
 
-- [Quick Start](03-Quick-Start.md)
-- [CLI Reference](04-CLI-Reference.md)
-- [Architecture](01-Architecture.md)
 

@@ -569,7 +569,7 @@ integration.apply_all_features(boot_env, auto_grow_mounts=["/"])
 
 - [Systemd Integration README](../../h2kvm/systemd/README.md)
 - [Boot Integration Examples](../../examples/systemd_boot_integration_examples.py)
-- [LVM Enterprise Improvements](../LVM_AND_ENTERPRISE_IMPROVEMENTS.md)
+- [LVM Enterprise Improvements](LVM_AND_ENTERPRISE_IMPROVEMENTS.md)
 - [Test Results](../test-results/README.md)
 
 ## See Also

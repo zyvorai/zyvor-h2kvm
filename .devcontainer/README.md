@@ -341,4 +341,4 @@ Add to `devcontainer.json`:
 For issues or questions:
 
 - GitHub Issues: <https://github.com/ssahani/h2kvm/issues>
-- Documentation: [HACKING.md](../docs/HACKING.md)
+- Documentation: [HACKING.md](../docs/development/HACKING.md)

@@ -757,16 +757,16 @@ Planned features (Priority 2+):
 ## References
 
 - [Main Documentation](../README.md)
-- [Network Configuration Examples](../test-confs/98-linux-network-config-injection-examples.yaml)
-- [User Management Examples](../test-confs/99-linux-user-ssh-management-examples.yaml)
-- [Service Management Examples](../test-confs/99-linux-service-management-examples.yaml)
-- [Hostname Examples](../test-confs/99-linux-hostname-hosts-examples.yaml)
+- [Network Configuration Examples](../../test-confs/98-linux-network-config-injection-examples.yaml)
+- [User Management Examples](../../test-confs/99-linux-user-ssh-management-examples.yaml)
+- [Service Management Examples](../../test-confs/99-linux-service-management-examples.yaml)
+- [Hostname Examples](../../test-confs/99-linux-hostname-hosts-examples.yaml)
 
 ---
 
 ## Support
 
 For issues or questions:
-- GitHub Issues: https://github.com/zyvorai/h2kvm/issues
+- GitHub Issues: https://github.com/zyvorai/zyvor-h2kvm/issues
 - Documentation: Check docs/ directory
 - Examples: See test-confs/ directory

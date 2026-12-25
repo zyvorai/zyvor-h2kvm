@@ -509,9 +509,6 @@ networkPolicy:
 
 For comprehensive documentation, see:
 
-- **Architecture**: [docs/architecture/worker-job-protocol.md](../../docs/architecture/worker-job-protocol.md)
-- **Operator Guide**: [docs/deployment/v1.4.0-operator.md](../../docs/deployment/v1.4.0-operator.md)
-- **Webhook Guide**: [docs/deployment/v1.5.0-webhooks-metrics.md](../../docs/deployment/v1.5.0-webhooks-metrics.md)
 - **Main Repository**: https://github.com/ssahani/h2kvm
 
 ## Support

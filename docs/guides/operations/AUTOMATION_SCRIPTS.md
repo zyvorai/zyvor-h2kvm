@@ -830,8 +830,8 @@ cd scripts
 2. **Download all scripts**:
 ```bash
 # Clone repository
-git clone https://github.com/zyvorai/h2kvm.git
-cd h2kvm/scripts
+git clone https://github.com/zyvorai/zyvor-h2kvm.git
+cd zyvor-h2kvm/scripts
 
 # Or download individually
 curl -O https://raw.githubusercontent.com/zyvorai/h2kvm/main/scripts/bulk-vmdk-inspect.sh
@@ -958,7 +958,7 @@ sudo yum install parallel
 - [Best Practices](BEST_PRACTICES.md) - Migration best practices
 - [Examples Library](EXAMPLES_LIBRARY.md) - Configuration examples
 - [Migration Checklist](MIGRATION_CHECKLIST.md) - Step-by-step checklist
-- [Troubleshooting](TROUBLESHOOTING_FLOWCHART.md) - Problem solving
+- [Troubleshooting](../decision-support/TROUBLESHOOTING_FLOWCHART.md) - Problem solving
 
 ---
 

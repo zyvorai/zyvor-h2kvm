@@ -818,13 +818,11 @@ You've learned:
 
 ## Additional Resources
 
-- [Live Migration API Documentation](../api/live-migration-api.md)
 - [Rollback API Documentation](../api/rollback-api.md)
-- [Performance Tuning Guide](../guides/performance-tuning.md)
 - [Troubleshooting Guide](../guides/troubleshooting.md)
 
 ---
 
 **Need Help?**
-- GitHub Issues: [Report problems](https://github.com/zyvorai/h2kvm/issues)
+- GitHub Issues: [Report problems](https://github.com/zyvorai/zyvor-h2kvm/issues)
 - Documentation: [Full documentation](../index.md)

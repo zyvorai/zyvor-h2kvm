@@ -100,7 +100,7 @@ Still supported for teams that cannot move yet. New deployments should land on K
 | Product | What zyvor.dev says | Site | Repo |
 |---------|---------------------|------|------|
 | [GuestKit](https://zyvor.dev/guestkit) | Inspects the disk offline so you know it is safe before power-on | [zyvor.dev/guestkit](https://zyvor.dev/guestkit) | [zyvorai/guestkit](https://github.com/zyvorai/guestkit) |
-| [h2kvm](https://zyvor.dev/h2kvm) | Any hypervisor to KVM. The guest is fixed so the VM boots the first time | [zyvor.dev/h2kvm](https://zyvor.dev/h2kvm) | [zyvorai/h2kvm](https://github.com/zyvorai/h2kvm) |
+| [h2kvm](https://zyvor.dev/h2kvm) | Any hypervisor to KVM. The guest is fixed so the VM boots the first time | [zyvor.dev/h2kvm](https://zyvor.dev/h2kvm) | [zyvorai/h2kvm](https://github.com/zyvorai/zyvor-h2kvm) |
 | [Kairon](https://github.com/zyvorai/kairon) | Real VMs on Kubernetes, straight on KVM, 0 pods per VM | — | [zyvorai/kairon](https://github.com/zyvorai/kairon) |
 | [Veyron](https://zyvorai.github.io/veyron/) | The command center for virtual machines on Kubernetes | [zyvorai.github.io/veyron](https://zyvorai.github.io/veyron/) | [zyvorai/veyron](https://github.com/zyvorai/veyron) |
 | [Machina](https://zyvor.dev/machina) | Your metal, your cloud, one control plane | [zyvor.dev/machina](https://zyvor.dev/machina) | [zyvorai/machina](https://github.com/zyvorai/machina) |

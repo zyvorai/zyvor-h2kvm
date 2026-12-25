@@ -616,6 +616,5 @@ The Windows enterprise firstboot integration is **production-ready** and provide
 ---
 
 **For more information:**
-- [Windows VirtIO Driver Installation](./windows-virtio-drivers.md)
 - [Linux Systemd Firstboot Integration](./SYSTEMD_FIRSTBOOT_INTEGRATION.md)
 - [VMware to KVM Migration Guide](../guides/windows-migration-guide.md)

@@ -682,7 +682,6 @@ foreach ($Service in $HyperVServices) {
 - [Advanced Windows Support Roadmap](../roadmap/Advanced-Windows-Support.md)
 - [Windows Configuration Schema](../reference/windows-configuration-schema.md)
 - [Windows Application Compatibility Schema](../reference/windows-appcompat-schema.md)
-- [VirtIO Drivers Documentation](../os-support/windows/virtio-drivers.md)
 
 ---
 

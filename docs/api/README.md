@@ -108,7 +108,7 @@ report = orchestrator.execute_full_rollback(
 ---
 
 ### CLI API
-**[Complete Documentation](cli-api.md)** ✨ NEW
+**Complete Documentation** ✨ NEW
 
 Rich terminal interface with interactive wizard and configuration management.
 
@@ -139,7 +139,7 @@ for i in range(100):
 ## Feature APIs
 
 ### Live Migration API
-**[Complete Documentation](live-migration-api.md)**
+**Complete Documentation**
 
 Live migration with minimal downtime using HyperSDK integration.
 
@@ -171,7 +171,7 @@ if analysis.recommendation == "EXCELLENT":
 ---
 
 ### Backup Integration API
-**[Complete Documentation](backup-api.md)**
+**Complete Documentation**
 
 Backup restore and DR testing integration.
 
@@ -315,7 +315,7 @@ See the [examples directory](../../examples/) for complete, runnable examples:
 - **Documentation**: This directory
 - **Tutorials**: [docs/tutorials/](../tutorials/)
 - **Recipes**: [docs/recipes/](../recipes/)
-- **Issues**: [GitHub Issues](https://github.com/zyvorai/h2kvm/issues)
+- **Issues**: [GitHub Issues](https://github.com/zyvorai/zyvor-h2kvm/issues)
 
 ---
 
@@ -323,8 +323,8 @@ See the [examples directory](../../examples/) for complete, runnable examples:
 
 Help improve H2KVM APIs:
 
-- **Report Issues**: [GitHub Issues](https://github.com/zyvorai/h2kvm/issues)
-- **Suggest Features**: [Feature Requests](https://github.com/zyvorai/h2kvm/issues/new?labels=enhancement)
+- **Report Issues**: [GitHub Issues](https://github.com/zyvorai/zyvor-h2kvm/issues)
+- **Suggest Features**: [Feature Requests](https://github.com/zyvorai/zyvor-h2kvm/issues/new?labels=enhancement)
 - **Submit PRs**: [Contributing Guide](../development/contributing.md)
 
 ---

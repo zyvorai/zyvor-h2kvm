@@ -638,12 +638,12 @@ h2kvmctl --config minimal-test.yaml
 ## Getting Additional Help
 
 ### 1. Check Documentation
-- [FAQ](FAQ.md) - Common questions
-- [Troubleshooting Guide](guides/troubleshooting.md) - Detailed guide
-- [Failure Modes](reference/failure-modes.md) - Known issues
+- [FAQ](../../quick-reference/FAQ.md) - Common questions
+- [Troubleshooting Guide](../troubleshooting.md) - Detailed guide
+- [Failure Modes](../../reference/failure-modes.md) - Known issues
 
 ### 2. Search GitHub Issues
-- [Existing Issues](https://github.com/zyvorai/h2kvm/issues)
+- [Existing Issues](https://github.com/zyvorai/zyvor-h2kvm/issues)
 - Search for your error message
 
 ### 3. Create Detailed Issue
@@ -676,7 +676,7 @@ Include:
 ```
 
 ### 4. Support
-- [GitHub Discussions](https://github.com/zyvorai/h2kvm/discussions)
+- [GitHub Discussions](https://github.com/zyvorai/zyvor-h2kvm/discussions)
 - Stack Overflow (tag: h2kvm)
 
 ---

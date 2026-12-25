@@ -314,5 +314,4 @@ mv /var/lib/h2kvm/manifest-workflow/failed/2026-01-24/my-vm.json \
 ## See Also
 
 - [Disk Workflow Documentation](../workflow-daemon/README.md)
-- [Manifest Format Specification](../../docs/Manifest-Format.md)
 - [YAML Configuration Examples](../yaml/)

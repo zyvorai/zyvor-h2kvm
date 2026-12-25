@@ -7,14 +7,14 @@ Get started with h2kvm in minutes.
 ### From the GitHub release
 
 ```bash
-pip install https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl
+pip install "h2kvm[guestkit] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl"
 ```
 
 ### From Source
 
 ```bash
-git clone https://github.com/zyvorai/h2kvm.git
-cd h2kvm
+git clone https://github.com/zyvorai/zyvor-h2kvm.git
+cd zyvor-h2kvm
 pip install -e .
 ```
 
@@ -92,10 +92,10 @@ asyncio.run(validate_batch())
 
 ```bash
 # Install CRDs
-kubectl apply -f https://github.com/zyvorai/h2kvm/releases/latest/download/crd.yaml
+kubectl apply -f https://github.com/zyvorai/zyvor-h2kvm/releases/latest/download/crd.yaml
 
 # Install operator
-kubectl apply -f https://github.com/zyvorai/h2kvm/releases/latest/download/operator.yaml
+kubectl apply -f https://github.com/zyvorai/zyvor-h2kvm/releases/latest/download/operator.yaml
 ```
 
 ### Create Validation
@@ -266,14 +266,12 @@ If empty, nodes need KVM device plugin.
 
 ## Next Steps
 
-- Read the [User Guide](USER_GUIDE.md) for detailed usage
-- See [API Reference](API_REFERENCE.md) for Python API docs
-- Check [Examples](../examples/) for more code samples
-- Review [Performance Guide](performance/BENCHMARKS.md) for optimization
-- Learn about [Architecture](ARCHITECTURE.md) for internals
+- See [API Reference](../reference/API_REFERENCE.md) for Python API docs
+- Check [Examples](../../examples/) for more code samples
+- Review [Performance Guide](../performance/BENCHMARKS.md) for optimization
 
 ## Getting Help
 
-- Issues: https://github.com/zyvorai/h2kvm/issues
-- Discussions: https://github.com/zyvorai/h2kvm/discussions
+- Issues: https://github.com/zyvorai/zyvor-h2kvm/issues
+- Discussions: https://github.com/zyvorai/zyvor-h2kvm/discussions
 - Email: contact@h2kvm.io

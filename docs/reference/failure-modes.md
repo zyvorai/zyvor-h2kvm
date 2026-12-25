@@ -278,7 +278,7 @@ sudo h2kvmctl --cmd local \
   --virtio-win-iso ./virtio-win.iso
 ```
 
-**See also:** [Windows Migration Guide](10-Windows-Guide.md)
+**See also:** Windows Migration Guide
 
 ---
 
@@ -562,7 +562,7 @@ If you encounter issues not covered here:
 
 1. **Enable debug logging:** `--log-level DEBUG`
 2. **Generate a report:** `--report issue-report.md`
-3. **Check GitHub Issues:** https://github.com/zyvorai/h2kvm/issues
+3. **Check GitHub Issues:** https://github.com/zyvorai/zyvor-h2kvm/issues
 4. **Create a bug report:** Use the issue template
 
 ### Information to Include
@@ -579,7 +579,3 @@ When reporting issues, provide:
 
 ## Related Documentation
 
-- [Windows Troubleshooting](12-Windows-Troubleshooting.md)
-- [Windows Boot Cycle](11-Windows-Boot-Cycle.md)
-- [Quick Start Guide](03-Quick-Start.md)
-- [CLI Reference](04-CLI-Reference.md)

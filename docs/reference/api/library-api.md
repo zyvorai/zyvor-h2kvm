@@ -69,12 +69,12 @@ pip install https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kv
 For development or to get the latest unreleased features:
 
 ```bash
-git clone https://github.com/zyvorai/h2kvm.git
-cd h2kvm
+git clone https://github.com/zyvorai/zyvor-h2kvm.git
+cd zyvor-h2kvm
 pip install -e ".[full]"
 ```
 
-**GitHub Repository:** https://github.com/zyvorai/h2kvm
+**GitHub Repository:** https://github.com/zyvorai/zyvor-h2kvm
 
 ### Dependencies
 
@@ -1629,9 +1629,6 @@ if progress:
 
 ## Next Steps
 
-- **[Quick Start Guide](03-Quick-Start.md)** - CLI usage
-- **[Architecture](01-Architecture.md)** - Internal design
-- **[Cookbook](06-Cookbook.md)** - Advanced scenarios
 - **[API Examples](/examples)** - Complete example scripts
 
 ---

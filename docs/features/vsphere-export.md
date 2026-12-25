@@ -374,10 +374,6 @@ export VSPHERE_DEBUG=1
 
 ## See Also
 
-- [vSphere Design](07-vSphere-Design.md) - Architecture details
-- [Batch Migration Guide](Batch-Migration-Features-Guide.md) - Batch processing
-- [Library API](08-Library-API.md) - Programmatic usage
-- [Troubleshooting](12-Windows-Troubleshooting.md) - Common issues
 
 ## Examples
 

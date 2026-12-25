@@ -9,7 +9,7 @@ The examples leverage h2kvm's enterprise improvements:
 - **100% Host Protection** - Safe VG activation prevents corruption
 - **Production Validated** - Tested with RHEL 8.8 and openSUSE Leap 15.4
 
-See [LVM Enterprise Improvements](../docs/LVM_AND_ENTERPRISE_IMPROVEMENTS.md) for technical details.
+See [LVM Enterprise Improvements](../docs/features/LVM_AND_ENTERPRISE_IMPROVEMENTS.md) for technical details.
 
 ## Quick Start
 
@@ -662,7 +662,7 @@ for distro-specific examples (Ubuntu, RHEL, Fedora, Windows, etc.).
 
 ## See Also
 
-- **[LVM Performance Guide](../docs/LVM_AND_ENTERPRISE_IMPROVEMENTS.md)** - Technical details on 7x faster LVM
+- **[LVM Performance Guide](../docs/features/LVM_AND_ENTERPRISE_IMPROVEMENTS.md)** - Technical details on 7x faster LVM
 - **[Test Results](../docs/test-results/LVM_ENTERPRISE_IMPROVEMENTS_TEST_RESULTS.md)** - Production validation
 - **[Tutorials](../docs/tutorials/README.md)** - Step-by-step learning paths
 - **[Migration Recipes](../docs/recipes/README.md)** - Quick reference patterns

@@ -11,8 +11,8 @@ One-page reference for common commands, workflows, and configurations.
 pip install https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl
 
 # From source
-git clone https://github.com/zyvorai/h2kvm.git
-cd h2kvm && pip install -e .
+git clone https://github.com/zyvorai/zyvor-h2kvm.git
+cd zyvor-h2kvm && pip install -e .
 
 # Container
 docker pull ghcr.io/zyvorai/h2kvm:latest
@@ -29,7 +29,7 @@ sudo ./scripts/install-deps.sh --all
 ### 1. Simple Local Migration (Most Common)
 
 ```bash
-h2kvm --config << EOF
+h2kvmctl --config << EOF
 command: local
 vmdk: /vmware/myvm.vmdk
 output_dir: /kvm/vms
@@ -70,7 +70,7 @@ h2kvmctl tui
 ### 4. Remote vSphere Export
 
 ```bash
-h2kvm --config << EOF
+h2kvmctl --config << EOF
 command: vsphere
 vcenter_host: vcenter.example.com
 vcenter_user: admin@vsphere.local
@@ -160,22 +160,20 @@ luks_passphrase: "password"   # VM prompts at boot after migration
 ### Batch Migration
 
 ```bash
-# Submit multiple migrations to daemon
-h2kvm daemon start
-
-for vmdk in /vmware/*.vmdk; do
-    h2kvm daemon submit migration-$(basename $vmdk .vmdk).yaml
+# One config file per VM
+for cfg in migration-*.yaml; do
+    sudo h2kvmctl --config "$cfg"
 done
 
-# Monitor progress
-h2kvm daemon status
+# Check a running daemon
+python3 -m h2kvm.cli.daemon_ctl status
 ```
 
 ### Live Fix (Minimal Downtime)
 
 ```bash
 # Fix running VM via SSH (<5 sec downtime)
-h2kvmctl fix ssh 192.168.1.100 --user root --key ~/.ssh/id_rsa
+sudo h2kvmctl --cmd live-fix --host 192.168.1.100 --user root --identity ~/.ssh/id_rsa
 ```
 
 ---
@@ -193,19 +191,6 @@ python3 -m h2kvm.cli.daemon_ctl status
 
 # Validate QCOW2
 qemu-img check /kvm/vms/myvm.qcow2
-```
-
-### Fix Common Issues
-
-```bash
-# Regenerate initramfs manually
-h2kvmctl fix initramfs /dev/vda1
-
-# Fix fstab
-h2kvmctl fix fstab /dev/vda1 --mode stabilize-all
-
-# Fix XFS UUID
-h2kvmctl fix xfs-uuid /dev/vda1
 ```
 
 ### Boot VM for Testing
@@ -636,9 +621,9 @@ sudo systemctl enable --now h2kvm
 
 ## Support
 
-- **Issues**: https://github.com/zyvorai/h2kvm/issues
-- **Discussions**: https://github.com/zyvorai/h2kvm/discussions
-- **Documentation**: https://github.com/zyvorai/h2kvm/tree/main/docs
+- **Issues**: https://github.com/zyvorai/zyvor-h2kvm/issues
+- **Discussions**: https://github.com/zyvorai/zyvor-h2kvm/discussions
+- **Documentation**: https://github.com/zyvorai/zyvor-h2kvm/tree/main/docs
 
 ---
 

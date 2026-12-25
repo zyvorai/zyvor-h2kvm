@@ -600,9 +600,7 @@ def validate(self, context):
 
 ## Related Documentation
 
-- [Batch Migration Guide](../../docs/Batch-Migration-Features-Guide.md)
-- [Manifest Orchestrator](../../h2kvm/manifest/orchestrator.py)
-- [BaseValidator API](../../h2kvm/validation/validation_framework.py)
+- [BaseValidator API](../../h2kvm/quality/validation/validation_framework.py)
 
 ## Conclusion
 

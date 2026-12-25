@@ -24,7 +24,7 @@
 The **h2kvm ecosystem** is a comprehensive VM migration solution consisting of three main projects:
 
 ### 1. **h2kvm** (Python)
-**Repository:** https://github.com/zyvorai/h2kvm
+**Repository:** https://github.com/zyvorai/zyvor-h2kvm
 **Release:** https://github.com/zyvorai/zyvor-h2kvm/releases
 **Language:** Python 3.10+
 
@@ -337,8 +337,8 @@ pip install https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kv
 #### Method 2: From Source
 
 ```bash
-git clone https://github.com/zyvorai/h2kvm
-cd h2kvm
+git clone https://github.com/zyvorai/zyvor-h2kvm
+cd zyvor-h2kvm
 
 # Install in development mode
 pip install -e .
@@ -874,15 +874,15 @@ systemctl restart hypervisord
 
 ### Report Issues
 
-- **h2kvm:** https://github.com/zyvorai/h2kvm/issues
+- **h2kvm:** https://github.com/zyvorai/zyvor-h2kvm/issues
 - **hypersdk:** https://github.com/ssahani/hypersdk/issues
 
 ### Development Setup
 
 **Python (h2kvm):**
 ```bash
-git clone https://github.com/zyvorai/h2kvm
-cd h2kvm
+git clone https://github.com/zyvorai/zyvor-h2kvm
+cd zyvor-h2kvm
 pip install -e '.[dev]'
 pytest tests/
 ```

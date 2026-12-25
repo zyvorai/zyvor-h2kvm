@@ -9,7 +9,7 @@ Task-oriented guides for using H2KVM effectively. Learn how to accomplish specif
 - ✅ **100% Host Protection** - Device-filtered VG activation prevents corruption
 - ✅ **Production Validated** - RHEL 8.8 and openSUSE Leap 15.4 tested
 
-See [LVM Enterprise Improvements](../LVM_AND_ENTERPRISE_IMPROVEMENTS.md) and [Test Results](../test-results/LVM_ENTERPRISE_IMPROVEMENTS_TEST_RESULTS.md)
+See [LVM Enterprise Improvements](../features/LVM_AND_ENTERPRISE_IMPROVEMENTS.md) and [Test Results](../test-results/LVM_ENTERPRISE_IMPROVEMENTS_TEST_RESULTS.md)
 
 ## Quick Navigation
 
@@ -28,11 +28,6 @@ See [LVM Enterprise Improvements](../LVM_AND_ENTERPRISE_IMPROVEMENTS.md) and [Te
 - **[Batch Migration Features](migration/batch-features.md)** - Multi-VM migration
 - **[Batch Quick Reference](migration/batch-quick-reference.md)** - Quick batch operations
 - **[Migration Quick Reference](migration/quick-reference.md)** - Essential migration commands
-
-### 🎨 Terminal UI (TUI) Guides
-- **[TUI Quickstart](tui/quickstart.md)** - Get started with the dashboard
-- **[Dashboard Guide](tui/dashboard.md)** - Interactive terminal interface
-- **[Run TUI](tui/run-tui.md)** - Launch and use the TUI
 
 ### ⚙️ Configuration Guides
 - **[Conversion Directory](configuration/conversion-directory.md)** - Configure VMDK conversion temporary directory
@@ -53,7 +48,7 @@ See [LVM Enterprise Improvements](../LVM_AND_ENTERPRISE_IMPROVEMENTS.md) and [Te
 | Difficulty | Guides | Best For |
 |------------|--------|----------|
 | **⭐ Beginner** | Cookbook, CLI Reference, YAML Examples | Getting started |
-| **⭐⭐ Intermediate** | Migration Playbooks, Batch Migration, TUI | Regular usage |
+| **⭐⭐ Intermediate** | Migration Playbooks, Batch Migration | Regular usage |
 | **⭐⭐⭐ Advanced** | Enhanced Features, HyperSDK, Security | Power users |
 
 ### By Use Case
@@ -65,7 +60,6 @@ See [LVM Enterprise Improvements](../LVM_AND_ENTERPRISE_IMPROVEMENTS.md) and [Te
 | **Production deployment** | Security Best Practices → Migration Playbooks |
 | **Automation** | YAML Examples → HyperSDK Quickstart |
 | **Troubleshooting** | Troubleshooting Guide → Cookbook |
-| **Interactive work** | TUI Quickstart → Dashboard Guide |
 
 ### By Task
 
@@ -75,7 +69,6 @@ See [LVM Enterprise Improvements](../LVM_AND_ENTERPRISE_IMPROVEMENTS.md) and [Te
 | **Migrate multiple VMs** | [Batch Migration](migration/batch-features.md) | 30 min |
 | **Set up automation** | [HyperSDK Quickstart](hypersdk-quickstart.md) | 45 min |
 | **Configure CLI** | [CLI Reference](cli/reference.md) | 15 min |
-| **Use TUI** | [TUI Quickstart](tui/quickstart.md) | 10 min |
 | **Troubleshoot issues** | [Troubleshooting](troubleshooting.md) | Varies |
 | **Secure migrations** | [Security Best Practices](security-best-practices.md) | 30 min |
 
@@ -223,10 +216,6 @@ regen_initramfs: true
 3. Plan migration strategy (30 min)
 4. Execute migrations (30 min)
 
-### Path 4: Interactive User (20 minutes)
-1. Read [TUI Quickstart](tui/quickstart.md) (10 min)
-2. Launch TUI dashboard (2 min)
-3. Explore [Dashboard Guide](tui/dashboard.md) (8 min)
 
 ---
 
@@ -353,7 +342,7 @@ sudo h2kvmctl --config fetch.yaml
 ### While Using Guides
 - **[Migration Recipes](../recipes/)** - Quick solutions
 - **[OS Support](../os-support/)** - OS-specific guides
-- **[FAQ](../FAQ.md)** - Common questions
+- **[FAQ](../quick-reference/FAQ.md)** - Common questions
 
 ### After Using Guides
 - **[API Reference](../reference/api/)** - Complete API docs
@@ -365,7 +354,7 @@ sudo h2kvmctl --config fetch.yaml
 
 Help improve the guides:
 
-1. **Found an issue?** [Open an issue](https://github.com/zyvorai/h2kvm/issues)
+1. **Found an issue?** [Open an issue](https://github.com/zyvorai/zyvor-h2kvm/issues)
 2. **Have a recipe?** Share it in the [Cookbook](cookbook.md)
 3. **Found a workaround?** Add to [Troubleshooting](troubleshooting.md)
 
@@ -386,9 +375,6 @@ Choose your path:
 ### 🔄 I want migration workflows
 → See [Migration Playbooks](migration/playbooks.md)
 
-### 🎨 I want interactive UI
-→ Try [TUI Quickstart](tui/quickstart.md)
-
 ### 🔒 I want security guidance
 → Review [Security Best Practices](security-best-practices.md)
 
@@ -396,12 +382,12 @@ Choose your path:
 → Check [Troubleshooting Guide](troubleshooting.md)
 
 ### 🚀 I want performance tips
-→ Read [LVM Enterprise Improvements](../LVM_AND_ENTERPRISE_IMPROVEMENTS.md)
+→ Read [LVM Enterprise Improvements](../features/LVM_AND_ENTERPRISE_IMPROVEMENTS.md)
 
 ---
 
 **Last Updated**: March 29, 2026
 **Version**: 0.3.0
 **Total Guides**: 15+
-**Coverage**: CLI, Migration, TUI, Security, Troubleshooting
+**Coverage**: CLI, Migration, Security, Troubleshooting
 **LVM Performance**: 7x faster with 100% host protection

@@ -730,9 +730,8 @@ diff coverage_before.txt coverage_after.txt
 ## See Also
 
 - [Contributing Guide](CONTRIBUTING.md) - Contribution guidelines
-- [Architecture](01-Architecture.md) - System architecture
 - [Development Setup](BUILDING.md) - Development environment setup
-- [CI/CD Pipeline](../.github/workflows/) - GitHub Actions workflows
+- [CI/CD Pipeline](../../.github/workflows/) - GitHub Actions workflows
 
 ---
 

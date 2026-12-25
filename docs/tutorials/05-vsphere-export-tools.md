@@ -503,4 +503,3 @@ apt install ovmf
 
 - [YAML Examples](../../examples/yaml/70-complete-workflows/) — Distro-specific vSphere to libvirt configs
 - [vSphere YAML Examples](../../examples/yaml/60-vsphere/) — Individual vSphere operations
-- [Installation Guide](../02-Installation.md) — Full installation instructions

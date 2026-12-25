@@ -41,7 +41,6 @@ Comprehensive validation of enterprise LVM safety improvements and GuestKit enha
 - **[OpenShift Photon Test](OPENSHIFT_PHOTON_TEST.md)** - Photon OS on OpenShift
 
 ### 📋 Test Plans
-- **[CentOS Test Plan](CENTOS_TEST_PLAN.md)** - Comprehensive CentOS testing strategy
 
 ## Test Coverage
 
@@ -198,7 +197,7 @@ If you encounter issues during migration:
 
 1. Check [Troubleshooting Guide](../guides/troubleshooting.md)
 2. Review relevant test results in this directory
-3. Report at [GitHub Issues](https://github.com/zyvorai/h2kvm/issues)
+3. Report at [GitHub Issues](https://github.com/zyvorai/zyvor-h2kvm/issues)
 
 Include:
 - OS and version
@@ -218,10 +217,10 @@ We welcome test result contributions! See [Contributing Guide](../development/co
 → Check [LVM Enterprise Test Results](LVM_ENTERPRISE_IMPROVEMENTS_TEST_RESULTS.md)
 
 ### 🚀 I want performance details
-→ Read [LVM Enterprise Improvements](../LVM_AND_ENTERPRISE_IMPROVEMENTS.md)
+→ Read [LVM Enterprise Improvements](../features/LVM_AND_ENTERPRISE_IMPROVEMENTS.md)
 
 ### 🔬 I want to run tests
-→ See [Testing Guide](../../tests/README.md)
+→ See Testing Guide
 
 ### 📚 I want migration guides
 → Review [Migration Recipes](../recipes/README.md)

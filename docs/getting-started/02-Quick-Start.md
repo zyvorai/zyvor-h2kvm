@@ -108,8 +108,8 @@ qemu-img --version
 
 ```bash
 # Clone the repository
-git clone https://github.com/zyvorai/h2kvm.git
-cd h2kvm
+git clone https://github.com/zyvorai/zyvor-h2kvm.git
+cd zyvor-h2kvm
 
 # Create virtual environment
 python3 -m venv .venv
@@ -127,7 +127,7 @@ h2kvmctl --help
 ### Option B: Install from the GitHub release (v1.5.0)
 
 ```bash
-pip install https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl
+pip install "h2kvm[guestkit] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl"
 h2kvmctl --help
 ```
 
@@ -176,13 +176,13 @@ qemu-img info /var/lib/libvirt/images/your-vm.qcow2
 
 ### Linux VM with Network/Bootloader Fixes
 
+GuestKit repairs bootloader, fstab and network settings by default, so no extra flags are needed.
+
 ```bash
 sudo h2kvmctl --cmd local \
   --vmdk linux-vm.vmdk \
   --flatten \
   --to-output linux-vm.qcow2 \
-  --fix-network \
-  --fix-bootloader \
   --compress
 ```
 
@@ -201,7 +201,6 @@ sudo h2kvmctl --cmd local \
   --flatten \
   --to-output windows-vm.qcow2 \
   --windows \
-  --inject-virtio \
   --compress
 
 # Or specify a custom ISO path as an override:
@@ -210,7 +209,6 @@ sudo h2kvmctl --cmd local \
 #   --flatten \
 #   --to-output windows-vm.qcow2 \
 #   --windows \
-#   --inject-virtio \
 #   --virtio-win-iso /path/to/custom/virtio-win.iso \
 #   --compress
 ```
@@ -233,9 +231,7 @@ sudo h2kvmctl --cmd fetch-and-fix \
 sudo h2kvmctl --cmd live-fix \
   --host 192.168.1.100 \
   --user root \
-  --sudo \
-  --fix-network \
-  --fix-bootloader
+  --sudo
 ```
 
 ---
@@ -393,11 +389,11 @@ sudo h2kvmctl --cmd local \
 
 **Solution:**
 ```bash
-# Use network fixing
+# Network repair runs by default; check the report for what changed
 sudo h2kvmctl --cmd local \
   --vmdk vm.vmdk \
   --to-output vm.qcow2 \
-  --fix-network
+  --report report.md
 ```
 
 ### Issue: Windows won't boot
@@ -412,7 +408,6 @@ sudo h2kvmctl --cmd local \
   --vmdk windows.vmdk \
   --to-output windows.qcow2 \
   --windows \
-  --inject-virtio
   # --virtio-win-iso /path/to/virtio-win.iso  # optional override
 ```
 
@@ -423,9 +418,7 @@ sudo h2kvmctl --cmd local \
 ### Explore Documentation
 
 - **[Installation Guide](01-Installation.md)** - Detailed installation instructions
-- **[Examples](../examples/)** - 30+ working configuration examples
-- **[Architecture](01-Architecture.md)** - How h2kvm works internally
-- **[Troubleshooting](90-Failure-Modes.md)** - Common problems and solutions
+- **[Examples](../../examples/)** - 30+ working configuration examples
 
 ### Try Advanced Features
 
@@ -436,7 +429,7 @@ sudo h2kvmctl --cmd local \
 
 ### Get Help
 
-- **GitHub Issues:** https://github.com/zyvorai/h2kvm/issues
+- **GitHub Issues:** https://github.com/zyvorai/zyvor-h2kvm/issues
 - **Documentation:** `docs/` directory
 - **Examples:** `examples/` directory
 
@@ -451,11 +444,11 @@ sudo h2kvmctl --cmd local --vmdk INPUT.vmdk --to-output OUTPUT.qcow2
 # With compression and flattening
 sudo h2kvmctl --cmd local --vmdk INPUT.vmdk --flatten --compress --to-output OUTPUT.qcow2
 
-# Linux with fixes
-sudo h2kvmctl --cmd local --vmdk INPUT.vmdk --fix-network --fix-bootloader --to-output OUTPUT.qcow2
+# Linux (guest repair is on by default)
+sudo h2kvmctl --cmd local --vmdk INPUT.vmdk --to-output OUTPUT.qcow2
 
 # Windows with VirtIO (auto-discovers /var/lib/h2kvm/virtio-win.iso)
-sudo h2kvmctl --cmd local --vmdk INPUT.vmdk --windows --inject-virtio --to-output OUTPUT.qcow2
+sudo h2kvmctl --cmd local --vmdk INPUT.vmdk --windows --to-output OUTPUT.qcow2
 
 # Fetch from ESXi
 sudo h2kvmctl --cmd fetch-and-fix --host ESXI_HOST --remote VMDK_PATH --to-output OUTPUT.qcow2
@@ -473,7 +466,7 @@ sudo h2kvmctl --cmd local --vmdk INPUT.vmdk --to-output OUTPUT.qcow2 --dry-run
 sudo h2kvmctl --cmd local --vmdk INPUT.vmdk --to-output OUTPUT.qcow2 --report REPORT.md
 
 # Debug mode
-sudo h2kvmctl --log-level DEBUG local --vmdk INPUT.vmdk --to-output OUTPUT.qcow2
+sudo h2kvmctl --debug --cmd local --vmdk INPUT.vmdk --to-output OUTPUT.qcow2
 ```
 
 ---
@@ -511,7 +504,7 @@ done < vms.txt
 sudo h2kvmctl --cmd local \
   --vmdk ubuntu-template.vmdk \
   --to-output cloud-ubuntu.qcow2 \
-  --inject-cloud-init \
+  --cloud-init-config cloud-init.yaml \
   --compress
 ```
 
@@ -555,20 +548,16 @@ sudo usermod -aG kvm $(whoami)
 qemu-img info /path/to/disk.vmdk
 ```
 
-For more issues, see [Failure Modes](90-Failure-Modes.md).
+For more issues, see [Troubleshooting](../guides/troubleshooting.md).
 
 ## Next Steps
 
 Now that you've completed your first migration:
 
-1. **[Explore Examples](../examples/README.md)** - 40+ ready-to-use configuration files
-2. **[Read the Cookbook](06-Cookbook.md)** - Common migration recipes
-3. **[Understand Architecture](01-Architecture.md)** - How h2kvm works internally
-4. **[Windows Migrations](10-Windows-Guide.md)** - If you need to migrate Windows VMs
+1. **[Explore Examples](../../examples/README.md)** - 40+ ready-to-use configuration files
 
 ## Getting Help
 
-- **Issues:** [GitHub Issues](https://github.com/zyvorai/h2kvm/issues)
-- **Troubleshooting:** [Failure Modes Guide](90-Failure-Modes.md)
+- **Issues:** [GitHub Issues](https://github.com/zyvorai/zyvor-h2kvm/issues)
 - **Documentation:** All docs in `docs/` directory
 

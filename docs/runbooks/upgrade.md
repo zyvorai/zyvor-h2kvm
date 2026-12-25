@@ -17,7 +17,7 @@ Upgrading h2kvm operator, worker images, or dependencies (KubeVirt, CDI) to new 
 cat CHANGELOG.md
 
 # Review GitHub release notes
-# https://github.com/zyvorai/h2kvm/releases
+# https://github.com/zyvorai/zyvor-h2kvm/releases
 
 # Check for breaking changes
 grep -i "breaking" CHANGELOG.md
@@ -520,7 +520,7 @@ groups:
 1. Collect debug bundle: `./scripts/collect-debug-bundle.sh`
 2. Save upgrade timeline and steps taken
 3. Document current state vs expected state
-4. Check GitHub issues: https://github.com/zyvorai/h2kvm/issues
+4. Check GitHub issues: https://github.com/zyvorai/zyvor-h2kvm/issues
 5. Contact platform team or file GitHub issue with:
    - Old version → new version
    - Kubernetes version

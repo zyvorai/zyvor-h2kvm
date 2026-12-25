@@ -284,6 +284,5 @@ See the example files in this directory:
 
 ## See Also
 
-- [Daemon Mode Documentation](../../docs/Daemon-Mode.md)
 - [YAML Configuration Examples](../yaml/)
 - [Systemd Service Setup](../../systemd/)

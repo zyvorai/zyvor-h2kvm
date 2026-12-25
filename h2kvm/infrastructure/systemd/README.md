@@ -497,7 +497,7 @@ sudo usermod -a -G systemd-journal $USER
 
 ## Contributing
 
-See [Development Guide](../../docs/development/contributing.md) for contribution guidelines.
+See [Development Guide](../../../docs/development/contributing.md) for contribution guidelines.
 
 ## License
 
@@ -505,10 +505,10 @@ Apache-2.0
 
 ## Related Documentation
 
-- [Systemd Boot Integration Examples](../../examples/systemd_boot_integration_examples.py)
-- [LVM Enterprise Improvements](../../docs/LVM_AND_ENTERPRISE_IMPROVEMENTS.md)
-- [Test Results](../../docs/test-results/README.md)
-- [API Documentation](../../docs/api/README.md)
+- [Systemd Boot Integration Examples](../../../examples/systemd_boot_integration_examples.py)
+- [LVM Enterprise Improvements](../../../docs/features/LVM_AND_ENTERPRISE_IMPROVEMENTS.md)
+- [Test Results](../../../docs/test-results/README.md)
+- [API Documentation](../../../docs/api/README.md)
 
 ---
 

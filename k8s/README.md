@@ -10,7 +10,7 @@ Production-ready Kubernetes deployment for h2kvm Worker Job Protocol v1.
 - ✅ **Production Validated** - RHEL 8.8 and openSUSE Leap 15.4 tested
 - ✅ **Safe Multi-Tenant** - Workers safely activate only job-specific VGs
 
-See [LVM Enterprise Improvements](../docs/LVM_AND_ENTERPRISE_IMPROVEMENTS.md) for technical details.
+See [LVM Enterprise Improvements](../docs/features/LVM_AND_ENTERPRISE_IMPROVEMENTS.md) for technical details.
 
 ---
 
@@ -462,7 +462,7 @@ affinity:
 → See [Deployment Documentation](../docs/deployment/README.md)
 
 ### 🚀 I want performance details
-→ Read [LVM Enterprise Improvements](../docs/LVM_AND_ENTERPRISE_IMPROVEMENTS.md)
+→ Read [LVM Enterprise Improvements](../docs/features/LVM_AND_ENTERPRISE_IMPROVEMENTS.md)
 
 ### 🔍 I want to monitor workers
 → Check [Monitoring](#monitoring) section
@@ -474,7 +474,7 @@ affinity:
 
 - **Documentation:** [docs/worker/PROTOCOL_SPEC.md](../docs/worker/PROTOCOL_SPEC.md)
 - **Quick Start:** [docs/worker/QUICKSTART.md](../docs/worker/QUICKSTART.md)
-- **LVM Performance:** [docs/LVM_AND_ENTERPRISE_IMPROVEMENTS.md](../docs/LVM_AND_ENTERPRISE_IMPROVEMENTS.md)
+- **LVM Performance:** [docs/LVM_AND_ENTERPRISE_IMPROVEMENTS.md](../docs/features/LVM_AND_ENTERPRISE_IMPROVEMENTS.md)
 - **Test Results:** [docs/test-results/LVM_ENTERPRISE_IMPROVEMENTS_TEST_RESULTS.md](../docs/test-results/LVM_ENTERPRISE_IMPROVEMENTS_TEST_RESULTS.md)
 - **Issues:** https://github.com/ssahani/h2kvm/issues
 

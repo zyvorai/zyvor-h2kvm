@@ -550,9 +550,6 @@ done
 
 ## 📚 See Also
 
-- [MigrationJob CRD Reference](../api/migrationjob.md)
-- [Operator Installation](operator-setup.md)
-- [NBD DaemonSet Configuration](nbd-daemonset.md)
 - [Traditional K8s Deployment](k8s-automated-deployment.md)
 
 ## 🎉 Summary

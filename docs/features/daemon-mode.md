@@ -680,7 +680,6 @@ sudo systemctl kill -s SIGKILL h2kvm.service
 
 ## See Also
 
-- [YAML Configuration Examples](05-YAML-Examples.md#6-daemon-mode-watch-a-directory-and-auto-convert)
-- [Systemd Service Units](../systemd/README.md)
+- [Systemd Service Units](../../systemd/README.md)
 - [h2kvm Main Documentation](../README.md)
 - [Integration with hypervisord](https://github.com/ssahani/hypersdk)

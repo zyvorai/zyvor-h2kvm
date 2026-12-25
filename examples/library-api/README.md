@@ -50,4 +50,4 @@ pip install 'h2kvm[azure]'    # For Azure examples
 
 ## Documentation
 
-See [docs/08-Library-API.md](../../docs/08-Library-API.md) for complete API documentation.
+See docs/08-Library-API.md for complete API documentation.

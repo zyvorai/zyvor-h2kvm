@@ -69,9 +69,9 @@ helm install h2kvm-operator h2kvm/h2kvm-operator \
   --set webhook.replicaCount=2
 ```
 
-**Chart README**: [h2kvm-operator/README.md](../helm/h2kvm-operator/README.md)
+**Chart README**: [h2kvm-operator/README.md](../../helm/h2kvm-operator/README.md)
 
-**Documentation**: [Operator Deployment Guide](deployment/v1.6.0-helm-chart.md)
+**Documentation**: Operator Deployment Guide
 
 ### h2kvm-worker
 
@@ -92,9 +92,9 @@ helm install h2kvm-worker h2kvm/h2kvm-worker \
   --set worker.replicas=3
 ```
 
-**Chart README**: [h2kvm-worker/README.md](../helm/h2kvm-worker/README.md)
+**Chart README**: [h2kvm-worker/README.md](../../helm/h2kvm-worker/README.md)
 
-**Documentation**: [Worker Protocol Summary](deployment/WORKER_PROTOCOL_SUMMARY.md)
+**Documentation**: [Worker Protocol Summary](WORKER_PROTOCOL_SUMMARY.md)
 
 ---
 
@@ -490,18 +490,17 @@ spec:
 ### Documentation
 
 - **Chart READMEs**:
-  - [Operator Chart](../helm/h2kvm-operator/README.md)
-  - [Worker Chart](../helm/h2kvm-worker/README.md)
+  - [Operator Chart](../../helm/h2kvm-operator/README.md)
+  - [Worker Chart](../../helm/h2kvm-worker/README.md)
 
 - **Deployment Guides**:
-  - [Operator Deployment (v1.6.0)](deployment/v1.6.0-helm-chart.md)
-  - [Worker Protocol Summary](deployment/WORKER_PROTOCOL_SUMMARY.md)
+  - [Worker Protocol Summary](WORKER_PROTOCOL_SUMMARY.md)
 
 ### Community
 
-- **GitHub Issues**: [Report bugs](https://github.com/zyvorai/h2kvm/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/zyvorai/h2kvm/discussions)
-- **Repository**: [https://github.com/zyvorai/h2kvm](https://github.com/zyvorai/h2kvm)
+- **GitHub Issues**: [Report bugs](https://github.com/zyvorai/zyvor-h2kvm/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/zyvorai/zyvor-h2kvm/discussions)
+- **Repository**: [https://github.com/zyvorai/zyvor-h2kvm](https://github.com/zyvorai/zyvor-h2kvm)
 
 ---
 
@@ -531,10 +530,10 @@ For maintainers publishing new chart versions:
    - Publishes to GitHub Pages
    - Creates GitHub Release
 
-See [Release Documentation](../scripts/README.md) for details.
+See [Release Documentation](../../scripts/README.md) for details.
 
 ---
 
 **Repository**: https://ssahani.github.io/h2kvm
-**Source Code**: https://github.com/zyvorai/h2kvm
+**Source Code**: https://github.com/zyvorai/zyvor-h2kvm
 **License**: Apache-2.0

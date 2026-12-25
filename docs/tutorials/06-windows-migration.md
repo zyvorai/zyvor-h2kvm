@@ -537,4 +537,3 @@ Production VM on KVM (VirtIO disk + network)
 - [vSphere Export Tutorial](05-vsphere-export-tools.md) — govc and OVF Tool setup
 - [Installation Guide](../getting-started/01-Installation.md) — dependency installation
 - [YAML Examples](../../examples/yaml/70-complete-workflows/) — distro-specific configs
-- [VirtIO Driver Documentation](../../docs/windows-virtio-injection.md) — driver injection internals

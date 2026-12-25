@@ -6,7 +6,6 @@ Advanced configuration options for H2KVM.
 
 ## Configuration Documentation
 
-- **[Advanced Configuration](advanced-config.md)** - Complete configuration reference
 
 ---
 

@@ -314,7 +314,7 @@ sudo dnf install hypersdk
 ## See Also
 
 - [hypersdk Repository](https://github.com/ssahani/hypersdk)
-- [Example: export_with_hyperctl.py](../examples/export_with_hyperctl.py)
+- [Example: export_with_hyperctl.py](../../examples/export_with_hyperctl.py)
 - [REST API Documentation](https://github.com/ssahani/hypersdk/blob/main/docs/API.md)
 
 ---

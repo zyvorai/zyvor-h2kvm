@@ -204,8 +204,8 @@ make check       # test + lint + security (without coverage)
 
 ```bash
 # Clone repository
-git clone https://github.com/zyvorai/h2kvm.git
-cd h2kvm
+git clone https://github.com/zyvorai/zyvor-h2kvm.git
+cd zyvor-h2kvm
 
 # Install in development mode
 make dev-install

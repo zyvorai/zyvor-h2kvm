@@ -581,4 +581,4 @@ sudo ./h2kvmctl --config centos9.yaml --deploy-k8s
 - [KubeVirt Documentation](https://kubevirt.io/user-guide/)
 - [k3s Documentation](https://docs.k3s.io/)
 - [Longhorn Documentation](https://longhorn.io/docs/)
-- [h2kvm Migration Guide](../migration/quick-reference.md)
+- [h2kvm Migration Guide](migration/quick-reference.md)

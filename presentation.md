@@ -298,7 +298,7 @@ Both commands are functionally identical.
 
 - **Release:** https://github.com/zyvorai/zyvor-h2kvm/releases
 - **GuestKit:** https://pypi.org/project/hypersdk-guestkit/
-- **GitHub:** https://github.com/zyvorai/h2kvm
+- **GitHub:** https://github.com/zyvorai/zyvor-h2kvm
 - **License:** Zyvor Production Licence v2.0
 
 ---

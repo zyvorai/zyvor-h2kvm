@@ -550,6 +550,4 @@ Start: Need to migrate a VM?
 ## See Also
 
 - [KubeVirt Live Migration Documentation](https://kubevirt.io/user-guide/operations/live_migration/)
-- [MigrationJob CRD Reference](../k8s/operator/migrationjob-crd.yaml)
-- [MigrationPolicy CRD Reference](../k8s/operator/crds/migrationpolicy.yaml)
-- [Example YAMLs](../k8s/examples/)
+- [Example YAMLs](../../k8s/examples/)

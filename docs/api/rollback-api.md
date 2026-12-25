@@ -793,9 +793,7 @@ if __name__ == "__main__":
 
 ## See Also
 
-- **[Rollback Framework Guide](../features/rollback-framework.md)**: Feature documentation
 - **[Validation API](validation-api.md)**: Post-migration validation
-- **[GuestKit API](guestkit-api.md)**: Guest filesystem manipulation
 - **[Troubleshooting Guide](../guides/troubleshooting.md)**: Rollback troubleshooting
 
 ---

@@ -382,6 +382,3 @@ See `examples/batch/` for complete examples:
 
 ## See Also
 
-- [Batch Migration Guide](../docs/14-Batch-Migration-Guide.md)
-- [YAML Examples](../docs/05-YAML-Examples.md)
-- [Library API](../docs/08-Library-API.md)

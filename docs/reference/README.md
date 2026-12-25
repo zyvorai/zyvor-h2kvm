@@ -22,7 +22,6 @@ Technical reference materials including API documentation, architecture, install
 
 ### 🔌 Integrations
 - **[HyperCtl Integration](HYPERCTL_INTEGRATION.md)** - hyperctl/hypersdk integration
-- **[Native GuestFS](native-guestfs.md)** - GuestFS backend options
 
 ### 📋 Specifications & Schemas
 - **[Manifest Workflow](manifest-workflow.md)** - Artifact manifest specification
@@ -239,7 +238,7 @@ result = migration.run()
 
 ### Native GuestFS
 
-**[Native GuestFS](native-guestfs.md)** - GuestFS backend guide:
+**Native GuestFS** - GuestFS backend guide:
 - GuestKit as the default backend
 - Backend comparison and selection
 - Hybrid approach
@@ -443,7 +442,7 @@ All code examples are:
 ### While Using Reference
 - **[User Guides](../guides/)** - Task-oriented guides
 - **[Features](../features/)** - Feature documentation
-- **[FAQ](../FAQ.md)** - Common questions
+- **[FAQ](../quick-reference/FAQ.md)** - Common questions
 
 ### After Using Reference
 - **[Development](../development/)** - Development guides

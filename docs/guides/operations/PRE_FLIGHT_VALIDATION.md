@@ -42,7 +42,7 @@ h2kvm --version
 ```
 
 **✅ Pass**: Version displays correctly
-**❌ Fail**: Command not found → [Install H2KVM](getting-started/01-Installation.md)
+**❌ Fail**: Command not found → [Install H2KVM](../../getting-started/01-Installation.md)
 
 ---
 
@@ -721,7 +721,7 @@ chmod +x pre-flight-check.sh
 Your system is ready for migrations! Next steps:
 
 1. **Plan your migration**
-   - [ ] Review [Migration Decision Tree](MIGRATION_DECISION_TREE.md)
+   - [ ] Review [Migration Decision Tree](../decision-support/MIGRATION_DECISION_TREE.md)
    - [ ] Choose migration approach
    - [ ] Prepare YAML configurations
 

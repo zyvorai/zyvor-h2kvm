@@ -323,8 +323,8 @@ for vm in vm_list:
 ## 📖 Documentation
 
 - **Full Documentation**: [SYSTEMD_INTEGRATION_SUMMARY.md](SYSTEMD_INTEGRATION_SUMMARY.md)
-- **Complete Example**: [systemd_complete_migration.py](../examples/systemd_complete_migration.py)
-- **Tool README**: [systemd/README.md](../h2kvm/systemd/README.md)
+- **Complete Example**: [systemd_complete_migration.py](../../examples/systemd_complete_migration.py)
+- **Tool README**: [systemd/README.md](../../h2kvm/systemd/README.md)
 
 ## 💡 Tips
 

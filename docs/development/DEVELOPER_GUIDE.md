@@ -291,7 +291,7 @@ error.user_message(include_context=True)
 #   2. Insufficient permissions
 #   3. Incorrect datacenter specified
 #
-# Documentation: https://github.com/zyvorai/h2kvm/blob/main/docs/30-vSphere-Export.md#troubleshooting
+# Documentation: https://github.com/zyvorai/zyvor-h2kvm/blob/main/docs/30-vSphere-Export.md#troubleshooting
 
 # With cause
 error.user_message(include_cause=True)
@@ -690,7 +690,7 @@ def run_command_old(cmd):
 
 ## Additional Resources
 
-- [CommandRunner API Reference](../h2kvm/core/command_runner.py)
-- [Exception Hierarchy](../h2kvm/core/exceptions.py)
-- [Configuration README](../h2kvm/config/README.md)
-- [Fixer Documentation](../h2kvm/fixers/README.md)
+- [CommandRunner API Reference](../../h2kvm/core/command_runner.py)
+- [Exception Hierarchy](../../h2kvm/core/exceptions.py)
+- [Configuration README](../../h2kvm/config/README.md)
+- [Fixer Documentation](../../h2kvm/fixers/README.md)

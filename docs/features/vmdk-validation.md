@@ -588,8 +588,6 @@ Error: invalid VMDK image descriptor
 
 ## See Also
 
-- [NBD Device Management](../reference/nbd-management.md)
-- [Pre-Migration Checklist](../guides/migration/pre-migration.md)
 - [Troubleshooting Guide](../guides/troubleshooting.md)
 
 ---

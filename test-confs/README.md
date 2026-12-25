@@ -322,11 +322,6 @@ To customize a configuration:
 ## 📖 Documentation
 
 For detailed documentation, see:
-- **[docs/03-Quick-Start.md](../docs/03-Quick-Start.md)** - Getting started guide
-- **[docs/04-CLI-Reference.md](../docs/04-CLI-Reference.md)** - All CLI options
-- **[docs/05-YAML-Examples.md](../docs/05-YAML-Examples.md)** - Configuration examples
-- **[docs/06-Cookbook.md](../docs/06-Cookbook.md)** - Common recipes
-- **[docs/09-GuestKit.md](../docs/09-GuestKit.md)** - GuestKit (307+ methods) ⭐ NEW
 
 ---
 

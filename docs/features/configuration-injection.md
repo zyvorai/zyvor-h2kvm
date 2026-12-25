@@ -860,7 +860,3 @@ Check logs for:
 
 ## See Also
 
-- [YAML Examples](05-YAML-Examples.md) - Complete manifest examples
-- [Batch Migration Guide](Batch-Migration-Features-Guide.md) - Using injectors in batch workflows
-- [Library API](08-Library-API.md) - Programmatic injection usage
-- [Quick Start](03-Quick-Start.md) - Basic usage examples

@@ -345,7 +345,6 @@ Look for VM ID in `completed_vms` or `failed_vms` arrays.
 
 ## Related Documentation
 
-- [Batch Migration Guide](../../docs/Batch-Migration-Features-Guide.md)
 - [Batch Manifest Schema](./batch-simple.json)
 - [Error Handling](./batch-with-profiles.yaml)
 
@@ -406,4 +405,4 @@ class CheckpointManager:
 
 The checkpoint/resume feature makes batch migrations resilient to interruptions, enabling reliable long-running conversions without manual state tracking. Simply re-run the same command to resume from the last completed VM.
 
-For questions or issues, see the [main documentation](../../docs/Batch-Migration-Features-Guide.md) or file an issue at https://github.com/zyvorai/h2kvm/issues.
+For questions or issues, see the main documentation or file an issue at https://github.com/zyvorai/zyvor-h2kvm/issues.

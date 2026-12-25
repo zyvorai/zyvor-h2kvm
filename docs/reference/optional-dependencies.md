@@ -278,9 +278,7 @@ Rich is not available in RHEL 10 base repositories. Options:
 
 ## See Also
 
-- [Installation Guide](01-Installation.md)
-- [Configuration](02-Configuration.md)
-- [Library API](08-Library-API.md)
+- [Installation Guide](../getting-started/01-Installation.md)
 
 ## Complete Package Availability Matrix
 
@@ -581,8 +579,8 @@ For air-gapped or strictly controlled RHEL environments, build an RPM with bundl
 
 ```bash
 # On build system (with internet)
-git clone https://github.com/zyvorai/h2kvm.git
-cd h2kvm
+git clone https://github.com/zyvorai/zyvor-h2kvm.git
+cd zyvor-h2kvm
 make rpm  # or rpmbuild -ba h2kvm.spec
 
 # Transfer RPM to target system

@@ -19,8 +19,8 @@ This guide will help you get started with contributing to h2kvm.
 
 ```bash
 # Clone repository
-git clone https://github.com/zyvorai/h2kvm.git
-cd h2kvm
+git clone https://github.com/zyvorai/zyvor-h2kvm.git
+cd zyvor-h2kvm
 
 # Create virtual environment
 python3 -m venv venv
@@ -424,15 +424,15 @@ We follow [Semantic Versioning](https://semver.org/):
 ### Documentation
 
 - [CODING_STYLE.md](CODING_STYLE.md) - Coding standards
-- [CONTRIBUTING.md](../CONTRIBUTING.md) - Contribution guidelines
-- [CODE_METRICS.md](../CODE_METRICS.md) - Code quality metrics
+- [CONTRIBUTING.md](../../CONTRIBUTING.md) - Contribution guidelines
+- [CODE_METRICS.md](CODE_METRICS.md) - Code quality metrics
 - [API Documentation](https://h2kvm.readthedocs.io) - Online docs
 
 ### Community
 
-- **GitHub Issues**: <https://github.com/zyvorai/h2kvm/issues>
-- **GitHub Discussions**: <https://github.com/zyvorai/h2kvm/discussions>
-- **Pull Requests**: <https://github.com/zyvorai/h2kvm/pulls>
+- **GitHub Issues**: <https://github.com/zyvorai/zyvor-h2kvm/issues>
+- **GitHub Discussions**: <https://github.com/zyvorai/zyvor-h2kvm/discussions>
+- **Pull Requests**: <https://github.com/zyvorai/zyvor-h2kvm/pulls>
 
 ### Asking Questions
 
@@ -658,4 +658,4 @@ pytest --cov=h2kvm --cov-report=html
 open htmlcov/index.html
 ```
 
-**Ready to contribute? Check out [CONTRIBUTING.md](../CONTRIBUTING.md)!**
+**Ready to contribute? Check out [CONTRIBUTING.md](../../CONTRIBUTING.md)!**

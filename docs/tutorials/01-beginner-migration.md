@@ -560,8 +560,6 @@ Congratulations! You've completed your first VM migration. Here's what to explor
 
 ### Explore Features
 - **[Live Migration](03-advanced-features.md#live-migration)**: Migrate running VMs with <5s downtime
-- **[Validation Framework](../features/migration-validation.md)**: Deep validation checks
-- **[Rollback](../features/rollback-framework.md)**: Recover from failed migrations
 
 ### OS-Specific Guides
 - **[Windows Migration](../os-support/windows/guide.md)**: Windows-specific tips
@@ -586,7 +584,7 @@ Congratulations! You've completed your first VM migration. Here's what to explor
 - **Documentation Hub**: [docs/index.md](../index.md)
 - **Troubleshooting**: [guides/troubleshooting.md](../guides/troubleshooting.md)
 - **Migration Recipes**: [recipes/01-common-scenarios.md](../recipes/01-common-scenarios.md)
-- **GitHub Issues**: https://github.com/zyvorai/h2kvm/issues
+- **GitHub Issues**: https://github.com/zyvorai/zyvor-h2kvm/issues
 
 **Time to completion**: 30-45 minutes ✅
 

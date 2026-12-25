@@ -148,8 +148,8 @@ EOF
 
 ```bash
 # Clone repository
-git clone https://github.com/zyvorai/h2kvm.git
-cd h2kvm
+git clone https://github.com/zyvorai/zyvor-h2kvm.git
+cd zyvor-h2kvm
 
 # Deploy using automation script
 ./scripts/deploy-to-openshift.sh 2.1.0 manual h2kvm-system
@@ -248,8 +248,8 @@ If you need to build and push images to your own registry:
 ./scripts/build-operator-images.sh 2.1.0 your-registry.io/your-org
 
 # Or build individually
-docker build --target operator -t your-registry.io/your-org/h2kvm:2.1.0-operator .
-docker build --target worker -t your-registry.io/your-org/h2kvm:2.1.0-worker .
+docker build --target operator -t your-registry.io/zyvorai/zyvor-h2kvm:2.1.0-operator .
+docker build --target worker -t your-registry.io/zyvorai/zyvor-h2kvm:2.1.0-worker .
 ```
 
 ### Build OLM Bundle
@@ -260,7 +260,7 @@ docker build --target worker -t your-registry.io/your-org/h2kvm:2.1.0-worker .
 
 # Or manually
 docker build -f olm/bundle.Dockerfile \
-  -t your-registry.io/your-org/h2kvm-operator-bundle:v2.1.0 \
+  -t your-registry.io/zyvorai/zyvor-h2kvm-operator-bundle:v2.1.0 \
   olm/
 ```
 
@@ -268,9 +268,9 @@ docker build -f olm/bundle.Dockerfile \
 
 ```bash
 # Push all images
-docker push your-registry.io/your-org/h2kvm:2.1.0-operator
-docker push your-registry.io/your-org/h2kvm:2.1.0-worker
-docker push your-registry.io/your-org/h2kvm-operator-bundle:v2.1.0
+docker push your-registry.io/zyvorai/zyvor-h2kvm:2.1.0-operator
+docker push your-registry.io/zyvorai/zyvor-h2kvm:2.1.0-worker
+docker push your-registry.io/zyvorai/zyvor-h2kvm-operator-bundle:v2.1.0
 ```
 
 ---
@@ -824,8 +824,8 @@ Located in `k8s/operator/examples/`:
 
 ### Support and Community
 
-- **GitHub Issues:** https://github.com/zyvorai/h2kvm/issues
-- **Discussions:** https://github.com/zyvorai/h2kvm/discussions
+- **GitHub Issues:** https://github.com/zyvorai/zyvor-h2kvm/issues
+- **Discussions:** https://github.com/zyvorai/zyvor-h2kvm/discussions
 - **Documentation:** https://ssahani.github.io/h2kvm
 
 ---

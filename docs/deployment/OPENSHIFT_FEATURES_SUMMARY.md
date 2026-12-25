@@ -220,7 +220,7 @@ openshift:
     annotations:
       openshift.io/display-name: "H2KVM Operator"
       openshift.io/provider-display-name: "H2KVM Project"
-      openshift.io/documentation-url: "https://github.com/zyvorai/h2kvm"
+      openshift.io/documentation-url: "https://github.com/zyvorai/zyvor-h2kvm"
       description: "Kubernetes operator for automated VM migration"
       iconClass: "icon-openshift"
       tags: "migration,vmware,kvm,virtualization"
@@ -505,7 +505,7 @@ Operator requires:
 - [OpenShift Operators Documentation](https://docs.openshift.com/container-platform/latest/operators/index.html)
 - [OLM Documentation](https://olm.operatorframework.io/)
 - [Operator SDK](https://sdk.operatorframework.io/)
-- [H2KVM GitHub](https://github.com/zyvorai/h2kvm)
+- [H2KVM GitHub](https://github.com/zyvorai/zyvor-h2kvm)
 
 ---
 

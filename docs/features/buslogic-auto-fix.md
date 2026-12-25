@@ -491,7 +491,6 @@ VM may not boot, but you'll get a migration report with details.
 ### Related Documentation
 
 - [VMDK Inspector](vmdk-inspector.md) - Pre-migration VMDK validation
-- [Virtio Driver Injection](../guides/virtio-injection.md) - Guest driver preparation
 - [Offline Guest Fixes](../architecture/guestkit.md) - Filesystem manipulation
 
 ### External Resources
@@ -516,7 +515,7 @@ For issues with BusLogic auto-fix:
 2. Verify `workdir` has sufficient space
 3. Ensure `regen_initramfs: true` in config
 4. Check VM console logs for boot errors
-5. Report issues: https://github.com/zyvorai/h2kvm/issues
+5. Report issues: https://github.com/zyvorai/zyvor-h2kvm/issues
 
 ## Author
 

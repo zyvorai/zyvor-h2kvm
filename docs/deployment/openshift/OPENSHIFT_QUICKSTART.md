@@ -102,8 +102,8 @@ oc get routes -n h2kvm-system
 ### Step 1: Clone Repository
 
 ```bash
-git clone https://github.com/zyvorai/h2kvm.git
-cd h2kvm
+git clone https://github.com/zyvorai/zyvor-h2kvm.git
+cd zyvor-h2kvm
 ```
 
 ### Step 2: Build Images
@@ -365,14 +365,14 @@ oc delete crd jobtemplates.h2kvm.io
 
 ## Next Steps
 
-- **[Full Documentation](docs/deployment/openshift-deployment-guide.md)** - Complete deployment guide
-- **[OLM Bundle Guide](olm/README.md)** - OperatorHub publishing
-- **[Feature Summary](docs/deployment/OPENSHIFT_FEATURES_SUMMARY.md)** - All OpenShift features
-- **[GitHub Repository](https://github.com/zyvorai/h2kvm)** - Source code and issues
+- **[Full Documentation](../openshift-deployment-guide.md)** - Complete deployment guide
+- **[OLM Bundle Guide](../../../olm/README.md)** - OperatorHub publishing
+- **[Feature Summary](../OPENSHIFT_FEATURES_SUMMARY.md)** - All OpenShift features
+- **[GitHub Repository](https://github.com/zyvorai/zyvor-h2kvm)** - Source code and issues
 
 ---
 
 **Need Help?**
 
-- GitHub Issues: https://github.com/zyvorai/h2kvm/issues
-- Documentation: https://github.com/zyvorai/h2kvm/tree/main/docs
+- GitHub Issues: https://github.com/zyvorai/zyvor-h2kvm/issues
+- Documentation: https://github.com/zyvorai/zyvor-h2kvm/tree/main/docs
