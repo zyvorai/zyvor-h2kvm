@@ -43,18 +43,10 @@ const ASSETS: Asset[] = [
   {
     title: 'Product',
     blurb:
-      'GuestKit, h2kvm, Zorvia, Zeus OS, and Machina on zyvor.dev. Book a demo or start a 30-day proof of concept.',
+      'GuestKit, h2kvm, Zorvia, Zeus OS, and Machina on zyvor.dev.',
     meta: 'zyvor.dev',
     links: [
       {label: 'zyvor.dev/h2kvm', href: 'https://zyvor.dev/h2kvm'},
-      {
-        label: 'Book a demo',
-        href: 'https://zyvor.dev/contact?intent=demo&utm_source=github&utm_medium=h2kvm&utm_campaign=docs_site',
-      },
-      {
-        label: '30-day PoC',
-        href: 'https://zyvor.dev/poc?utm_source=github&utm_medium=h2kvm&utm_campaign=docs_site',
-      },
     ],
   },
 ];
@@ -94,7 +86,7 @@ export default function Resources(): ReactNode {
   return (
     <Layout
       title="Resources"
-      description="Install h2kvm, read the source, and book a demo.">
+      description="Install h2kvm and read the source.">
       <main className="container margin-vert--lg">
         <header className={styles.header}>
           <Heading as="h1">Resources</Heading>
