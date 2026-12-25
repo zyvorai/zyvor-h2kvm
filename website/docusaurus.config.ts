@@ -124,14 +124,6 @@ const config: Config = {
           title: 'Zyvor Enterprise',
           items: [
             {label: 'zyvor.dev/h2kvm', href: 'https://zyvor.dev/h2kvm'},
-            {
-              label: 'Book a demo',
-              href: 'https://zyvor.dev/contact?intent=demo&utm_source=github&utm_medium=h2kvm&utm_campaign=docs_site',
-            },
-            {
-              label: '30-day PoC',
-              href: 'https://zyvor.dev/poc?utm_source=github&utm_medium=h2kvm&utm_campaign=docs_site',
-            },
           ],
         },
       ],

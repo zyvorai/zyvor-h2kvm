@@ -55,7 +55,7 @@ const FeatureList: FeatureItem[] = [
   {
     title: 'Community, then Enterprise',
     description:
-      'Install from the GitHub release for a lab. Book a demo when the wave needs a named owner.',
+      'Install from the GitHub release for a lab.',
     to: '/resources',
   },
 ];

@@ -7,8 +7,6 @@
 [![Python](https://img.shields.io/badge/python-3.10+-0071e3.svg?style=flat-square&labelColor=1d1d1f)](https://www.python.org/)
 [![License: Zyvor Production Licence v2.0](https://img.shields.io/badge/license-Zyvor%20Production%20Licence%20v2.0-0071e3.svg?style=flat-square&labelColor=1d1d1f)](LICENSE)
 
-[![Book a demo](https://img.shields.io/badge/Book_a_demo-0071e3?style=for-the-badge)](https://zyvor.dev/schedule?utm_source=github&utm_medium=h2kvm&utm_campaign=readme_hero)
-[![30-day PoC](https://img.shields.io/badge/30--day_PoC-000000?style=for-the-badge)](https://zyvor.dev/poc?utm_source=github&utm_medium=h2kvm&utm_campaign=readme_hero)
 [![Quickstart](https://img.shields.io/badge/Quickstart_with_pip-2ec4b6?style=for-the-badge)](#quickstart)
 
 <img src="docs/social/h2kvm-social-preview.png" alt="h2kvm: Any hypervisor to KVM. Fixed before first boot. vSphere, ESXi, Azure or a disk image, repaired offline and converted to qcow2." width="100%">
@@ -279,12 +277,6 @@ Host needs Linux with `qemu-img`, `qemu-nbd`, and `losetup`. More: [install, art
 
 Production use needs a commercial licence. Pricing and terms are in [COMMERCIAL_LICENSE.md](COMMERCIAL_LICENSE.md), [docs/LICENSING.md](docs/LICENSING.md) and [docs/SUBSCRIPTION-MODEL.md](docs/SUBSCRIPTION-MODEL.md); a 30-day trial key is available from [sales@zyvor.dev](mailto:sales@zyvor.dev).
 
-<div align="center">
-
-**Bring us your worst wave.** 30-day PoC on your estate.
-
-</div>
-
 <a id="why-teams-upgrade"></a>
 
 ## Documentation
@@ -304,7 +296,7 @@ Production use needs a commercial licence. Pricing and terms are in [COMMERCIAL_
 
 | | |
 |---|---|
-| **Enterprise / PoC** | [Book a demo](https://zyvor.dev/schedule?utm_source=github&utm_medium=h2kvm&utm_campaign=readme_footer) · [30-day PoC](https://zyvor.dev/poc?utm_source=github&utm_medium=h2kvm&utm_campaign=readme_footer) · [sales@zyvor.dev](mailto:sales@zyvor.dev) |
+| **Enterprise** | [sales@zyvor.dev](mailto:sales@zyvor.dev) |
 | **Issues** | [GitHub Issues](https://github.com/zyvorai/zyvor-h2kvm/issues) |
 | **Product** | [zyvor.dev/h2kvm](https://zyvor.dev/h2kvm?utm_source=github&utm_medium=h2kvm&utm_campaign=readme_footer) |
 
@@ -387,7 +379,7 @@ This repository converts and lands the VM. **[The enterprise version](https://zy
 | **Where it lands** | **Kairon**, libvirt (Machina), KubeVirt, OpenStack | libvirt, KubeVirt, OpenStack. Kairon deploy is in this repository |
 | **Support** | GitHub Issues | **Enterprise subscription** with response targets, up to 24x7 critical intake |
 
-Production use of either needs a paid licence. Plans: [docs/SUBSCRIPTION-MODEL.md](docs/SUBSCRIPTION-MODEL.md) · [30-day PoC](https://zyvor.dev/poc?utm_source=github&utm_medium=h2kvm&utm_campaign=readme_edition) · [Book a demo](https://zyvor.dev/schedule?utm_source=github&utm_medium=h2kvm&utm_campaign=readme_edition)
+Production use of either needs a paid licence. Plans: [docs/SUBSCRIPTION-MODEL.md](docs/SUBSCRIPTION-MODEL.md)
 
 ---
 
@@ -408,8 +400,6 @@ Contributions: [CLA.md](CLA.md) + [DCO.md](DCO.md) (`git commit -s`); see [CONTR
 
 ### Bring us your worst wave
 
-[![Book a demo](https://img.shields.io/badge/Book_a_demo-0071e3?style=for-the-badge)](https://zyvor.dev/schedule?utm_source=github&utm_medium=h2kvm&utm_campaign=readme_footer)
-[![30-day PoC](https://img.shields.io/badge/Start_a_30--day_PoC-000000?style=for-the-badge)](https://zyvor.dev/poc?utm_source=github&utm_medium=h2kvm&utm_campaign=readme_footer)
 [![Pricing](https://img.shields.io/badge/Pricing-1d1d1f?style=for-the-badge)](https://zyvor.dev/pricing?utm_source=github&utm_medium=h2kvm&utm_campaign=readme_footer)
 [![Contact sales](https://img.shields.io/badge/Contact_sales-2ec4b6?style=for-the-badge)](mailto:sales@zyvor.dev?subject=h2kvm)
 [![Star on GitHub](https://img.shields.io/github/stars/zyvorai/zyvor-h2kvm?style=for-the-badge&logo=github&label=Star&color=2997ff)](https://github.com/zyvorai/zyvor-h2kvm)

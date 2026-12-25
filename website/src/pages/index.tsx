@@ -305,7 +305,6 @@ function Enterprise() {
           </table>
         </div>
         <Actions>
-          <Btn to="https://zyvor.dev/contact?intent=demo&utm_source=github&utm_medium=h2kvm&utm_campaign=docs_site">Book a demo</Btn>
           <Btn to="https://zyvor.dev/pricing" variant="ghost">
             See pricing
           </Btn>
@@ -354,11 +353,8 @@ export default function Home(): ReactNode {
         <Product />
         <Enterprise />
         <Licensing />
-        <CtaBand title="Convert your first VM." lede="Install from the GitHub release for a lab. Book a demo when the wave needs a named owner.">
+        <CtaBand title="Convert your first VM." lede="Install from the GitHub release for a lab.">
           <Btn to="/docs/getting-started/quickstart">Quickstart</Btn>
-          <Btn to="https://zyvor.dev/contact?intent=demo&utm_source=github&utm_medium=h2kvm&utm_campaign=docs_site" variant="ghost">
-            Book a demo
-          </Btn>
         </CtaBand>
       </main>
     </Layout>
