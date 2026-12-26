@@ -25,7 +25,7 @@ Usage as a library:
 See docs/08-Library-API.md for detailed usage examples.
 """
 
-__version__ = "1.5.1"
+__version__ = "1.5.2"
 
 
 # Use lazy imports to avoid initialization errors
