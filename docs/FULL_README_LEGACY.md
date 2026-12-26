@@ -272,7 +272,7 @@ rpmbuild -bb h2kvm.spec
 Or install via pip:
 
 ```bash
-pip install "h2kvm[full] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl"
+pip install "h2kvm[full] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.1/h2kvm-1.5.1-py3-none-any.whl"
 ```
 
 ### 🖥️ Interactive TUI (zkvm)
@@ -1051,8 +1051,8 @@ See [docs/development/deb-build.md](docs/development/deb-build.md) for details.
 ### GitHub release
 
 ```bash
-pip install "h2kvm[full] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl"     # full install
-pip install https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl             # minimal
+pip install "h2kvm[full] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.1/h2kvm-1.5.1-py3-none-any.whl"     # full install
+pip install https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.1/h2kvm-1.5.1-py3-none-any.whl             # minimal
 ```
 
 ### From Source (make install)

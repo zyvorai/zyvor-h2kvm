@@ -38,7 +38,7 @@ On a Debian or Ubuntu x86_64 host with Python 3.10 or newer:
 sudo apt-get update
 sudo apt-get install -y python3-venv qemu-utils libvirt-daemon-system libvirt-clients
 python3 -m venv h2kvm-venv
-./h2kvm-venv/bin/pip install "h2kvm[guestkit,vsphere] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl"
+./h2kvm-venv/bin/pip install "h2kvm[guestkit,vsphere] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.1/h2kvm-1.5.1-py3-none-any.whl"
 export PATH="$PWD/h2kvm-venv/bin:$PATH"
 
 # Local VMDK → qcow2 (GuestKit repair is the default backend). Repair mounts the disk, so it runs as root.
