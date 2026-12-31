@@ -23,7 +23,9 @@ spec:
     app.kubernetes.io/component: operator
 
 ---
-# Secret for OAuth session (auto-generated)
+# Secret for OAuth session: generated on first install, then kept across upgrades
+{{- $sessionName := printf "%s-oauth-session" (include "h2kvm-operator.fullname" .) }}
+{{- $existing := lookup "v1" "Secret" .Values.global.namespace $sessionName }}
 apiVersion: v1
 kind: Secret
 metadata:
@@ -35,6 +37,8 @@ type: Opaque
 data:
   {{- if .Values.openshift.oauth.sessionSecret }}
   session_secret: {{ .Values.openshift.oauth.sessionSecret | b64enc }}
+  {{- else if and $existing $existing.data $existing.data.session_secret }}
+  session_secret: {{ $existing.data.session_secret }}
   {{- else }}
   session_secret: {{ randAlphaNum 32 | b64enc }}
   {{- end }}

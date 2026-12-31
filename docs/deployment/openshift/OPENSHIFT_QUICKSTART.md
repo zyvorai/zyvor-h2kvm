@@ -4,6 +4,8 @@
 
 ---
 
+> **Not published, and not runnable from this tree yet.** There is no Helm repository and no public image for this chart, and the chart starts `python3 -m h2kvm.operator.cli` and `h2kvm.operator.webhook_server`, which are not in this repository. Building the image from source does not fix that. For Kubernetes, build the Go operator in [`operator/`](../../../operator/) from source. The `ghcr.io` image names below are not published.
+
 ## Prerequisites
 
 - OpenShift cluster (4.10-4.16)
@@ -72,12 +74,8 @@ EOF
 # Login to OpenShift
 oc login <cluster-url>
 
-# Add Helm repo
-helm repo add h2kvm https://ssahani.github.io/h2kvm
-helm repo update
-
-# Install operator
-helm install h2kvm-operator h2kvm/h2kvm-operator \
+# No Helm repository is published: install the chart from a source checkout
+helm install h2kvm-operator ./helm/h2kvm-operator \
   --namespace h2kvm-system \
   --create-namespace \
   --set openshift.enabled=true \
@@ -249,7 +247,7 @@ oc logs -n h2kvm-workers -l job-name=<job-name>
 ### Enable HA (High Availability)
 
 ```bash
-helm upgrade h2kvm-operator h2kvm/h2kvm-operator \
+helm upgrade h2kvm-operator ./helm/h2kvm-operator \
   --namespace h2kvm-system \
   --set operator.replicaCount=3 \
   --set operator.leaderElection.enabled=true \
@@ -259,7 +257,7 @@ helm upgrade h2kvm-operator h2kvm/h2kvm-operator \
 ### Custom Routes
 
 ```bash
-helm upgrade h2kvm-operator h2kvm/h2kvm-operator \
+helm upgrade h2kvm-operator ./helm/h2kvm-operator \
   --namespace h2kvm-system \
   --set openshift.route.host=h2kvm.apps.example.com \
   --set openshift.route.tls.termination=edge
@@ -287,7 +285,7 @@ spec:
 EOF
 
 # Deploy with custom registry
-helm install h2kvm-operator h2kvm/h2kvm-operator \
+helm install h2kvm-operator ./helm/h2kvm-operator \
   --namespace h2kvm-system \
   --set operator.image.repository=internal-registry.example.com/h2kvm/operator \
   --set worker.image.repository=internal-registry.example.com/h2kvm/worker

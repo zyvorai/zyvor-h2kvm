@@ -1,5 +1,7 @@
 # H2KVM on Kubernetes + CentOS 8 - Quick Start
 
+> **No public image.** `ghcr.io/zyvorai/h2kvm` is not published. Build from source (`docker build --target cli -t <your-registry>/h2kvm:dev .`) and use that name wherever this page shows the `ghcr.io` one.
+
 Deploy H2KVM on Kubernetes with CentOS 8 worker nodes in under 10 minutes.
 
 ---

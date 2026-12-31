@@ -1,5 +1,7 @@
 # HyperConversion Operator Helm Chart
 
+> **No Helm repository is published.** Install from a source checkout: `helm install <name> ./operator/charts/hyperconversion-operator`, with `image.repository` set to an image you built from `operator/`.
+
 Kubernetes operator for automated VM migration to KubeVirt using CDI DataVolumes.
 
 ## Prerequisites

@@ -1,5 +1,7 @@
 # h2kvm Worker Job Protocol - REST API Documentation
 
+> **No public image.** `ghcr.io/zyvorai/h2kvm-worker-api` is not published. Build it from a source checkout with `images/worker-api/Dockerfile`.
+
 **Version:** 1.0
 **Status:** Production-Ready
 **OpenAPI Spec:** Available at `/openapi.json`

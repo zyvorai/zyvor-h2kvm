@@ -1,5 +1,7 @@
 # HyperConversion Operator - Installation Guide
 
+> **Not published.** The OperatorHub entry, bundle image, `ghcr.io/ssahani` images and `ssahani/h2kvm` release downloads named below do not exist. Build from source in this directory (`make docker-build IMG=<your-registry>/h2kvm-operator:dev`).
+
 **Version**: v1.2.0
 **Status**: Production Ready (96%)
 

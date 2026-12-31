@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+- `setup-k3s-demo.sh --cleanup` uninstalls K3s only if the script installed it. Installs made by an earlier version of the script are left in place.
+- `demo-k3s.sh` and `setup-k3s-demo.sh` stop instead of installing over an existing k3s or kubeadm cluster that does not answer.
+- `demo-k3s.sh --dry-run` no longer installs, copies or deletes anything.
+- The OpenShift OAuth session secret is kept across `helm upgrade`.
+- Docs no longer point at a Helm repository, release manifests or images that are not published.
+
 ## [Unreleased]
 
 ### Changed
