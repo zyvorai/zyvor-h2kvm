@@ -12,6 +12,9 @@ info()    { echo "✅ $*"; }
 warn()    { echo "⚠️  $*"; }
 die()     { echo "❌ $*" >&2; exit 1; }
 
+# shellcheck source=lib/k3s-guard.sh
+. "$(dirname "${BASH_SOURCE[0]}")/lib/k3s-guard.sh"
+
 # Cleanup background processes on exit
 cleanup() {
     local pids=()
@@ -20,7 +23,7 @@ cleanup() {
         local pid
         pid=$(cat "$pf" 2>/dev/null) && [[ -n "$pid" ]] && pids+=("$pid")
     done
-    for pid in "${pids[@]}"; do
+    for pid in ${pids[@]+"${pids[@]}"}; do
         kill "$pid" 2>/dev/null || true
     done
     pkill -f "virtctl.*vnc" 2>/dev/null || true
@@ -86,6 +89,14 @@ VM_NAME="${POSITIONAL[1]:-${BASENAME%.*}}"
 VM_NAME="$(echo "$VM_NAME" | tr '[:upper:]' '[:lower:]' | tr -c 'a-z0-9-' '-' | sed 's/^-//;s/-$//' | cut -c1-63)"
 [[ -n "$VM_NAME" ]] || VM_NAME="migrated-vm"
 
+# Stop here on a dry run: everything below installs, copies or deletes.
+if "$DRY_RUN"; then
+    info "[DRY RUN] Would install K3s and KubeVirt if no cluster is present"
+    info "[DRY RUN] Would delete any previous VM and PVC named $VM_NAME"
+    info "[DRY RUN] Would convert $ORIG_SRC to qcow2, upload it and start VM: $VM_NAME"
+    exit 0
+fi
+
 # Check disk space (need ~3x source size for conversion + upload)
 SRC_SIZE_MB=$(( $(stat -c%s "$ORIG_SRC" 2>/dev/null || echo 0) / 1048576 ))
 NEEDED_MB=$(( SRC_SIZE_MB * 3 ))
@@ -95,7 +106,7 @@ if (( AVAIL_MB < NEEDED_MB )); then
 fi
 
 # Copy to safe working directory
-WORKDIR="/var/lib/h2kvm/input"
+WORKDIR="${H2KVM_WORKDIR:-/var/lib/h2kvm/input}"
 mkdir -p "$WORKDIR"
 SRC="$WORKDIR/$BASENAME"
 if [[ "$ORIG_SRC" != "$SRC" ]]; then
@@ -141,6 +152,10 @@ done
 
 # Install K3s if not running
 if ! kubectl get nodes &>/dev/null; then
+    if found=$(existing_k8s_path); then
+        die "Found $found, but 'kubectl get nodes' fails. Not installing over an existing cluster: start it, or set KUBECONFIG, and run again."
+    fi
+    mark_k3s_installed
     info "Installing K3s (with Cilium CNI)..."
     curl -sfL https://get.k3s.io | INSTALL_K3S_EXEC="--flannel-backend=none --disable-network-policy --disable traefik" sh -
     export KUBECONFIG=/etc/rancher/k3s/k3s.yaml
@@ -239,13 +254,6 @@ info "Source:  $SRC"
 info "Format:  $EXT_LOWER (cmd=$CMD)"
 info "VM name: $VM_NAME"
 echo
-
-if "$DRY_RUN"; then
-    info "[DRY RUN] Would convert $SRC to qcow2"
-    info "[DRY RUN] Would upload to KubeVirt PVC: $VM_NAME"
-    info "[DRY RUN] Would start VM: $VM_NAME"
-    exit 0
-fi
 
 h2kvmctl \
     --cmd "$CMD" \

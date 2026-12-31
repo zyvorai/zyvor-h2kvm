@@ -90,13 +90,20 @@ asyncio.run(validate_batch())
 
 ### Install Operator
 
-```bash
-# Install CRDs
-kubectl apply -f https://github.com/zyvorai/zyvor-h2kvm/releases/latest/download/crd.yaml
+Releases do not ship operator manifests, so run the operator from a source checkout (needs Go):
 
-# Install operator
-kubectl apply -f https://github.com/zyvorai/zyvor-h2kvm/releases/latest/download/operator.yaml
+```bash
+git clone https://github.com/zyvorai/zyvor-h2kvm.git
+cd zyvor-h2kvm/operator
+
+# Install CRDs into the current cluster
+kubectl apply -f config/crd/h2kvm.io_validations.yaml -f config/crd/bases/h2kvm.io_hyperconversions.yaml
+
+# Run the controller on this machine against that cluster
+go run ./cmd/main.go
 ```
+
+A `Validation` also needs the validator image named in `operator/pkg/validation/pod.go`, which is not published.
 
 ### Create Validation
 

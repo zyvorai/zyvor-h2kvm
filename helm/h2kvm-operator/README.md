@@ -4,17 +4,10 @@ Kubernetes Operator for automated VM migration job orchestration. Converts VMwar
 
 ## TL;DR
 
+> **Not published, and not runnable from this tree yet.** There is no Helm repository and no public image for this chart, and the chart starts `python3 -m h2kvm.operator.cli` and `h2kvm.operator.webhook_server`, which are not in this repository. Building the image from source does not fix that. For Kubernetes, build the Go operator in [`operator/`](../../operator/) from source.
+
 ```bash
-# Add Helm repository (if published)
-helm repo add h2kvm https://ssahani.github.io/h2kvm
-helm repo update
-
-# Install with default configuration
-helm install h2kvm-operator h2kvm/h2kvm-operator \
-  --namespace h2kvm-system \
-  --create-namespace
-
-# Install from local directory
+# Install from a source checkout (set the image values to images you provide)
 helm install h2kvm-operator ./helm/h2kvm-operator \
   --namespace h2kvm-system \
   --create-namespace
@@ -382,18 +375,6 @@ certJob:
 ## Upgrading
 
 ### Upgrade to Latest Chart Version
-
-```bash
-# Update repository
-helm repo update
-
-# Upgrade release
-helm upgrade h2kvm-operator h2kvm/h2kvm-operator \
-  --namespace h2kvm-system \
-  --values custom-values.yaml
-```
-
-### Upgrade from Local Chart
 
 ```bash
 helm upgrade h2kvm-operator ./helm/h2kvm-operator \

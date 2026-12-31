@@ -19,7 +19,7 @@ set -euo pipefail
 #   sudo ./scripts/setup-k3s-demo.sh           # install k3s + kubevirt
 #   sudo ./scripts/setup-k3s-demo.sh --demo    # install + run demo
 #   sudo ./scripts/setup-k3s-demo.sh --verify  # check status
-#   sudo ./scripts/setup-k3s-demo.sh --cleanup # remove everything
+#   sudo ./scripts/setup-k3s-demo.sh --cleanup # remove the demo VM, and K3s only if this script installed it
 #   DRY_RUN=true sudo ./scripts/setup-k3s-demo.sh  # preview
 # ============================================
 
@@ -31,6 +31,9 @@ CDI_VERSION="${CDI_VERSION:-v1.60.3}"
 DRY_RUN="${DRY_RUN:-false}"
 DEMO_NAME="${DEMO_NAME:-h2kvm-demo}"
 START_TIME=$(date +%s)
+
+# shellcheck source=lib/k3s-guard.sh
+. "$(dirname "${BASH_SOURCE[0]}")/lib/k3s-guard.sh"
 
 # ── Helpers ──
 info()  { echo "✅ $*"; }
@@ -123,6 +126,19 @@ install_k3s() {
         return
     fi
 
+    local found
+    if found=$(existing_k8s_path); then
+        error "Found $found, but 'kubectl get nodes' fails. Not installing over an existing cluster."
+        dim "Start it (systemctl start k3s) or point KUBECONFIG at it, then run again."
+        exit 1
+    fi
+
+    if [ "$DRY_RUN" = "true" ]; then
+        dim "[dry-run] would install K3s"
+        return
+    fi
+
+    mark_k3s_installed
     retry curl -sfL https://get.k3s.io | INSTALL_K3S_EXEC="--disable=traefik" sh -
 
     # Wait for K3s ready
@@ -401,17 +417,24 @@ VMEOF
 
 # ── Cleanup ──
 cleanup() {
-    step "Cleaning up K3s + KubeVirt"
+    step "Cleaning up the demo"
 
-    kubectl delete vm "$DEMO_NAME" --ignore-not-found 2>/dev/null || true
-    kubectl delete pvc "${DEMO_NAME}-disk" --ignore-not-found 2>/dev/null || true
+    run kubectl delete vm "$DEMO_NAME" --ignore-not-found 2>/dev/null || true
+    run kubectl delete pvc "${DEMO_NAME}-disk" --ignore-not-found 2>/dev/null || true
 
-    if [ -f /usr/local/bin/k3s-uninstall.sh ]; then
-        /usr/local/bin/k3s-uninstall.sh
+    local uninstall="${K3S_ROOT}/usr/local/bin/k3s-uninstall.sh"
+    if [ ! -f "$K3S_MARKER" ]; then
+        warn "K3s was not installed by this script; leaving it in place"
+        if [ -f "$uninstall" ]; then
+            dim "To remove it yourself (deletes the whole cluster): sudo $uninstall"
+        fi
+    elif [ -f "$uninstall" ]; then
+        run "$uninstall"
+        run rm -f "$K3S_MARKER"
         info "K3s uninstalled"
     fi
 
-    rm -rf ./output-k3s-demo 2>/dev/null || true
+    run rm -rf ./output-k3s-demo 2>/dev/null || true
     info "Cleanup complete"
 }
 
