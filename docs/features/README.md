@@ -9,7 +9,6 @@ Comprehensive documentation for all H2KVM features and capabilities.
 - ✅ **100% Host Protection** - Device-filtered VG activation prevents corruption
 - ✅ **Production Validated** - RHEL 8.8 and openSUSE Leap 15.4 tested
 - 📖 **[Technical Guide](LVM_AND_ENTERPRISE_IMPROVEMENTS.md)** - Architecture details
-- 📊 **[Test Results](../test-results/LVM_ENTERPRISE_IMPROVEMENTS_TEST_RESULTS.md)** - Validation reports
 
 ## Quick Navigation
 

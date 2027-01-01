@@ -94,8 +94,6 @@ helm install h2kvm-worker h2kvm/h2kvm-worker \
 
 **Chart README**: [h2kvm-worker/README.md](../../helm/h2kvm-worker/README.md)
 
-**Documentation**: [Worker Protocol Summary](WORKER_PROTOCOL_SUMMARY.md)
-
 ---
 
 ## Common Operations
@@ -494,7 +492,6 @@ spec:
   - [Worker Chart](../../helm/h2kvm-worker/README.md)
 
 - **Deployment Guides**:
-  - [Worker Protocol Summary](WORKER_PROTOCOL_SUMMARY.md)
 
 ### Community
 

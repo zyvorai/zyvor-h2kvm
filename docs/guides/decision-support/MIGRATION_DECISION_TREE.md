@@ -275,7 +275,6 @@ Large Scale Migration → Choose Platform
 │  │     - Progress tracking
 │  │     - Failure recovery
 │  │
-│  │     → [Kubernetes Integration](deployment/KUBERNETES_INTEGRATION.md)
 │  │     → [OpenShift Guide](deployment/openshift-deployment-guide.md)
 │  │
 │  └─ NO → Use Daemon Mode

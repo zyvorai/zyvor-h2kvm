@@ -9,7 +9,7 @@ Task-oriented guides for using H2KVM effectively. Learn how to accomplish specif
 - ✅ **100% Host Protection** - Device-filtered VG activation prevents corruption
 - ✅ **Production Validated** - RHEL 8.8 and openSUSE Leap 15.4 tested
 
-See [LVM Enterprise Improvements](../features/LVM_AND_ENTERPRISE_IMPROVEMENTS.md) and [Test Results](../test-results/LVM_ENTERPRISE_IMPROVEMENTS_TEST_RESULTS.md)
+See [LVM Enterprise Improvements](../features/LVM_AND_ENTERPRISE_IMPROVEMENTS.md)
 
 ## Quick Navigation
 

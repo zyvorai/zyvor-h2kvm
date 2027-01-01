@@ -10,7 +10,6 @@ Quick, practical recipes for common VM migration scenarios. Copy, customize, and
 ### 🚀 Performance Features
 - **7x Faster LVM Activation** - Enterprise-grade LVM improvements with 100% host protection
 - **[Technical Details](../features/LVM_AND_ENTERPRISE_IMPROVEMENTS.md)** - LVM performance guide
-- **[Test Results](../test-results/LVM_ENTERPRISE_IMPROVEMENTS_TEST_RESULTS.md)** - Production validation
 
 ### 🔍 Find a Recipe
 
@@ -362,7 +361,7 @@ EOF
 → Read [LVM Enterprise Improvements](../features/LVM_AND_ENTERPRISE_IMPROVEMENTS.md) for 7x faster LVM
 
 ### 📊 I want to see test results
-→ Check [Test Results](../test-results/LVM_ENTERPRISE_IMPROVEMENTS_TEST_RESULTS.md)
+→ Check [Historical Results](../testing/README.md#historical-results)
 
 ---
 

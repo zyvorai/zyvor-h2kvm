@@ -1049,7 +1049,6 @@ fsutil behavior query DisableDeleteNotification
 - [Windows Configuration Schema Reference](../reference/windows-configuration-schema.md)
 - [Application Compatibility Schema](../reference/windows-appcompat-schema.md)
 - [Performance Optimization Schema](../reference/windows-performance-schema.md)
-- [Advanced Windows Support Roadmap](../roadmap/Advanced-Windows-Support.md)
 
 ---
 

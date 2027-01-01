@@ -475,7 +475,6 @@ affinity:
 - **Documentation:** [docs/worker/PROTOCOL_SPEC.md](../docs/worker/PROTOCOL_SPEC.md)
 - **Quick Start:** [docs/worker/QUICKSTART.md](../docs/worker/QUICKSTART.md)
 - **LVM Performance:** [docs/LVM_AND_ENTERPRISE_IMPROVEMENTS.md](../docs/features/LVM_AND_ENTERPRISE_IMPROVEMENTS.md)
-- **Test Results:** [docs/test-results/LVM_ENTERPRISE_IMPROVEMENTS_TEST_RESULTS.md](../docs/test-results/LVM_ENTERPRISE_IMPROVEMENTS_TEST_RESULTS.md)
 - **Issues:** https://github.com/ssahani/h2kvm/issues
 
 ---

@@ -165,18 +165,12 @@ Welcome to the comprehensive documentation for H2KVM, a production-ready VM migr
 
 | Platform | Documentation |
 |----------|---------------|
-| **Kubernetes** | [K8s Integration](deployment/KUBERNETES_INTEGRATION.md) |
 | **KubeVirt** | [KubeVirt Deployment](deployment/KUBEVIRT-DEPLOYMENT.md) |
 | **OpenStack** | [Glance upload after migration](guides/openstack-deployment.md) |
 | **OpenShift** | [OCP Deployment](deployment/openshift-deployment-guide.md) |
 | **Containers** | [Container Guide](deployment/container-deployment-guide.md) |
 | **Production** | [Production Guide](deployment/PRODUCTION_DEPLOYMENT_GUIDE.md) |
 | **Helm** | [Helm Repository](deployment/helm-repository.md) |
-| **Quick Ref** | [Deployment Quick Ref](deployment/DEPLOYMENT_QUICKREF.md) |
-| **k3d Testing** | [k3d Test Report](deployment/k3d-test-report.md) |
-| **Container Testing** | [Container Test Report](deployment/container-test-report.md) |
-| **Worker Protocol** | [Protocol Summary](deployment/WORKER_PROTOCOL_SUMMARY.md) |
-| **REST API** | [REST API Complete](deployment/PHASE6_REST_API_COMPLETE.md) |
 
 ### 📚 API Reference
 **Complete API documentation**
@@ -228,17 +222,9 @@ Welcome to the comprehensive documentation for H2KVM, a production-ready VM migr
 | [Test Migration](testing/TEST_MIGRATION.md) | Migration testing |
 
 ### 📊 Test Results
-**Validation and test reports**
+**Validation history**
 
-| Test | Results |
-|------|---------|
-| [LVM Enterprise Tests](test-results/LVM_ENTERPRISE_IMPROVEMENTS_TEST_RESULTS.md) | LVM validation |
-| [Final Test Results](test-results/FINAL_TEST_RESULTS.md) | Complete suite |
-| [Migration Summary](test-results/MIGRATION_TEST_SUMMARY.md) | Migration tests |
-| [CentOS 8](test-results/centos8-migration-success.md) | CentOS 8.x |
-| [CentOS 9](test-results/centos9-migration-success.md) | CentOS 9.x |
-| [OpenShift Tests](test-results/OPENSHIFT_TEST_SUMMARY.md) | OCP testing |
-| [Local Tests](test-results/LOCAL_TEST_REPORT.md) | Local validation |
+See [Historical Results](testing/README.md#historical-results).
 
 ### 💻 Development
 **Contributing and development guides**
@@ -251,12 +237,7 @@ Welcome to the comprehensive documentation for H2KVM, a production-ready VM migr
 | [Hacking](development/HACKING.md) | Development tips |
 | [Building](development/building.md) | Build instructions |
 | [Testing Guide](development/testing-guide.md) | Test development |
-| [Architecture](development/architecture.md) | Design patterns |
 | [Guardrails](development/architecture-guardrails.md) | Design principles |
-| [Exception Handling](development/EXCEPTION_HANDLING_IMPROVEMENTS.md) | Error handling |
-| [Code Metrics](development/CODE_METRICS.md) | Quality metrics |
-| [Refactoring Summary](development/REFACTORING_SESSION_SUMMARY.md) | Refactoring notes |
-| [Exception Review](development/EXCEPTION_HANDLING_REVIEW.md) | Error review |
 | [Feature Suggestions](development/feature-suggestions.md) | New features |
 
 ### 🔧 Operator & CRDs
@@ -266,7 +247,6 @@ Welcome to the comprehensive documentation for H2KVM, a production-ready VM migr
 |----------|-------------|
 | [Getting Started](operator/getting-started.md) | Operator setup |
 | [HyperConversion CRD](operator/hyperconversion-crd.md) | Custom resource |
-| [Migration Complete](operator/OPERATOR_MIGRATION_COMPLETE.md) | Migration status |
 
 ### 🌍 OS Support
 **Operating system compatibility**
@@ -291,8 +271,6 @@ Welcome to the comprehensive documentation for H2KVM, a production-ready VM migr
 
 | Document | Description |
 |----------|-------------|
-| [Project Status](project/PROJECT_STATUS.md) | Current state |
-| [Implementation Status](project/IMPLEMENTATION_STATUS.md) | Feature status |
 | [Ecosystem](project/ECOSYSTEM.md) | Integration ecosystem |
 | [Priority 1 Features](project/Priority-1-Features.md) | High-priority items |
 | [Roadmap](roadmap/) | Future plans |

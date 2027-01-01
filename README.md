@@ -56,7 +56,7 @@ sudo env "PATH=$PATH" "VC_PASSWORD=$VC_PASSWORD" h2kvmctl --cmd vsphere --vcente
 sudo env "PATH=$PATH" h2kvmctl --cmd local --vmdk web.vmdk --to-output web.qcow2 --emit-domain-xml --virsh-define
 ```
 
-Replace the disk, vCenter and Veyron names with yours; [govc](https://github.com/vmware/govmomi/releases) is a separate download. The host needs `qemu-img`, `qemu-nbd` and `losetup`. More: [install, artifacts and surfaces](docs/install-and-quick-start.md) · [remote lab deploy](docs/remote-lab-deploy.md) · [GuestKit](docs/guestkit-integration.md).
+Replace the disk, vCenter and Veyron names with yours; [govc](https://github.com/vmware/govmomi/releases) is a separate download. The host needs `qemu-img`, `qemu-nbd` and `losetup`. More: [install, artifacts and surfaces](docs/install-and-quick-start.md) · [remote lab deploy](docs/deployment/deploy-remote.md) · [GuestKit](docs/guestkit-integration.md).
 
 <a id="guestkit"></a><a id="remote-lab-deploy"></a><a id="why-h2kvm"></a>
 
@@ -182,7 +182,7 @@ Kept for teams that cannot move yet. New deployments should land on Kairon or Ma
 | Topic | Pages |
 |---|---|
 | Start | [All documents](docs/README.md) · [Install and surfaces](docs/install-and-quick-start.md) · [Shell Completion](completions/README.md) (argcomplete) · [Examples](examples/) |
-| Migrate | [How it works](docs/how-it-works.md) · [Deploy to Kairon](docs/deployment/kairon-deployment.md) · [Remote deploy](docs/remote-lab-deploy.md) · [GuestKit](docs/architecture/GUESTKIT.md) |
+| Migrate | [How it works](docs/how-it-works.md) · [Deploy to Kairon](docs/deployment/kairon-deployment.md) · [Remote deploy](docs/deployment/deploy-remote.md) · [GuestKit](docs/architecture/GUESTKIT.md) |
 | Background | [Comparisons](docs/comparisons.md) · [Console tour and stack](docs/console-and-stack.md) · [Editions](docs/editions.md) · [Client overview (PDF)](docs/h2kvm-Client-Overview.pdf) |
 | Help | [GitHub Issues](https://github.com/zyvorai/zyvor-h2kvm/issues) · [sales@zyvor.dev](mailto:sales@zyvor.dev) · [Product](https://zyvor.dev/h2kvm?utm_source=github&utm_medium=h2kvm&utm_campaign=readme_footer) |
 

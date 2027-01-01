@@ -6,9 +6,6 @@ Test plans, procedures, and results for H2KVM across various platforms and deplo
 
 ## Quick Links
 
-### Test Plans
-- **[Test Results Hub](../test-results/)** - Historical test results and reports
-
 ### Test Scripts
 - **[CentOS 8 K8s Test Script](../../scripts/test-k8s-centos8.sh)** ⭐ - Automated test suite
 
@@ -38,7 +35,7 @@ Test plans, procedures, and results for H2KVM across various platforms and deplo
 
 | Platform | Status | Test Script | Documentation |
 |----------|--------|-------------|---------------|
-| **OpenShift** | ✅ Tested | - | [OpenShift Guide](../deployment/openshift-deployment-guide.md) |
+| **OpenShift** | ⚠️ Not verified end to end | - | [OpenShift Guide](../deployment/openshift-deployment-guide.md) |
 | **Ubuntu + Kubernetes** | 🔄 Planned | - | - |
 | **Standalone** | ✅ Tested | - | [Getting Started](../getting-started/) |
 
@@ -135,7 +132,17 @@ ls -l /dev/kvm
 
 ### Historical Results
 
-See [Test Results](../test-results/) for historical test data.
+Migrations run by hand during early development (January to March 2026, h2kvm 0.3.x). They have not been re-run on the current release.
+
+| Guest | Source | Result |
+|-------|--------|--------|
+| CentOS 8, CentOS Stream 9 | VMware VMDK | Converted and running under libvirt |
+| RHEL 8.8 (LVM on XFS, BusLogic controller) | ESXi 8.0 VMDK | Converted and running under libvirt |
+| openSUSE Leap 15.4 (btrfs subvolumes) | VMware VMDK | Converted and running under libvirt |
+| RHEL 10.2 (UEFI) | vCenter, govc export | Domain reached running state |
+| Ubuntu 22.04.5 (LVM, UEFI) | vCenter, govc export | Domain reached running state |
+
+The govc NFC export was the slow step in the vCenter runs (about two to three hours for disks of a few GB in that lab). The OpenShift (CRC) deployment was never verified end to end: the operator pod could not be scheduled because of node disk pressure.
 
 ---
 

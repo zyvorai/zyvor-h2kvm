@@ -69,7 +69,6 @@ Visual guide to navigating H2KVM documentation.
    └─→ [Security Best Practices](guides/security-best-practices.md)
 
 2. Platform Integration
-   ├─→ [Kubernetes Integration](deployment/KUBERNETES_INTEGRATION.md)
    ├─→ [OpenShift Guide](deployment/openshift-deployment-guide.md)
    └─→ [Container Deployment](deployment/container-deployment-guide.md)
 
@@ -124,8 +123,7 @@ Visual guide to navigating H2KVM documentation.
 1. Deployment Options
    ├─→ [Deployment Hub](deployment/)
    ├─→ [Production Deployment](deployment/PRODUCTION_DEPLOYMENT_GUIDE.md)
-   ├─→ [OpenShift Quickstart](deployment/openshift/OPENSHIFT_QUICKSTART.md)
-   └─→ [Kubernetes Integration](deployment/KUBERNETES_INTEGRATION.md)
+   └─→ [OpenShift Quickstart](deployment/openshift/OPENSHIFT_QUICKSTART.md)
 
 2. Operations
    ├─→ [Daemon User Guide](features/daemon-user-guide.md)
@@ -133,7 +131,6 @@ Visual guide to navigating H2KVM documentation.
    └─→ [h2kvmctl Guide](guides/cli/h2kvmctl-guide.md)
 
 3. Monitoring & Troubleshooting
-   ├─→ [Test Results](test-results/)
    ├─→ [Troubleshooting Guide](guides/troubleshooting.md)
    └─→ [Failure Modes](reference/failure-modes.md)
 
@@ -175,8 +172,7 @@ Batch Migration Path:
 Enterprise Path:
 └─→ [Enterprise Tutorial](tutorials/04-enterprise-deployment.md)
     └─→ [Deployment Hub](deployment/)
-        └─→ [Kubernetes Integration](deployment/KUBERNETES_INTEGRATION.md) or
-            [OpenShift Guide](deployment/openshift-deployment-guide.md)
+        └─→ [OpenShift Guide](deployment/openshift-deployment-guide.md)
 ```
 
 ---
@@ -212,14 +208,12 @@ Architecture Path:
 ```
 Kubernetes Path:
 └─→ [Deployment Hub](deployment/)
-    └─→ [Kubernetes Integration](deployment/KUBERNETES_INTEGRATION.md)
-        └─→ [Worker Protocol](worker/)
-            └─→ [Enterprise Tutorial](tutorials/04-enterprise-deployment.md)
+    └─→ [Worker Protocol](worker/)
+        └─→ [Enterprise Tutorial](tutorials/04-enterprise-deployment.md)
 
 OpenShift Path:
 └─→ [OpenShift Quickstart](deployment/openshift/OPENSHIFT_QUICKSTART.md)
     └─→ [OpenShift Guide](deployment/openshift-deployment-guide.md)
-        └─→ [Test Results](test-results/OPENSHIFT_TEST_SUMMARY.md)
 ```
 
 ---
@@ -335,18 +329,15 @@ deployment/
 │   └─→ [Docker/Podman Usage](deployment/)
 │
 ├── Kubernetes
-│   ├─→ [Kubernetes Integration](deployment/KUBERNETES_INTEGRATION.md)
 │   ├─→ [KubeVirt Integration](deployment/KUBEVIRT_INTEGRATION.md)
 │   └─→ [Operator Guide](deployment/v1.4.0-operator.md)
 │
 ├── OpenShift
 │   ├─→ [OpenShift Quickstart](deployment/openshift/OPENSHIFT_QUICKSTART.md)
-│   ├─→ [OpenShift Guide](deployment/openshift-deployment-guide.md)
-│   └─→ [OpenShift Features](deployment/OPENSHIFT_FEATURES_SUMMARY.md)
+│   └─→ [OpenShift Guide](deployment/openshift-deployment-guide.md)
 │
 └── Production
-    ├─→ [Production Deployment](deployment/PRODUCTION_DEPLOYMENT_GUIDE.md)
-    └─→ [Deployment Quickref](deployment/DEPLOYMENT_QUICKREF.md)
+    └─→ [Production Deployment](deployment/PRODUCTION_DEPLOYMENT_GUIDE.md)
 ```
 
 ---
@@ -421,10 +412,6 @@ docs/
 │   ├── QUICKSTART.md ....................... Quick start
 │   ├── PROTOCOL_SPEC.md .................... Specification
 │   └── REST_API.md ......................... REST API
-│
-├── 🔬 test-results/ ........................ Test results
-│   ├── README.md ........................... Hub
-│   └── [9 test reports]
 │
 ├── 📚 reference/ ........................... Technical ref
 │   ├── README.md ........................... Hub
@@ -538,10 +525,8 @@ Beginner → Intermediate → Advanced → Enterprise
 ```
 1. tutorials/04-enterprise-deployment.md
 2. deployment/PRODUCTION_DEPLOYMENT_GUIDE.md
-3. deployment/KUBERNETES_INTEGRATION.md or openshift-deployment-guide.md
-4. guides/security-best-practices.md
-5. features/ (relevant features)
-6. test-results/ (validation)
+3. guides/security-best-practices.md
+4. features/ (relevant features)
 ```
 
 #### For Development:

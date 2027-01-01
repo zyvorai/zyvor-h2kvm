@@ -371,7 +371,6 @@ spec:
 
 ### Updated Documents
 - `README.md` - Updated with v1.2 features
-- `PROGRESS_v1.2.md` - Development progress tracker
 
 ### Sample Configurations
 - `config/samples/multi-disk-vm.yaml` - Multi-disk example

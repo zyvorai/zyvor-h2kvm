@@ -1,46 +1,10 @@
 # h2kvm Roadmap
 
-This directory contains detailed implementation plans for future h2kvm features and enhancements.
+This directory collects ideas for future h2kvm work.
 
-## Active Roadmaps
+## Implemented
 
-### [Advanced Windows Support](./Advanced-Windows-Support.md)
-**Status**: Draft - Pending Implementation
-**Target**: v0.3.0 or v1.0.0
-**Estimated Effort**: 23-32 engineering days
-
-Comprehensive Windows migration enhancements for enterprise environments:
-
-#### Phase 1: Core Enterprise Features (2-3 weeks)
-- ✅ License key extraction and preservation (OEM, Retail, MAK, KMS)
-- ✅ Automated license reactivation with slmgr.vbs integration
-- ✅ Active Directory domain rejoin automation
-- ✅ Offline domain join support (djoin.exe)
-- ✅ KMS server configuration updates
-
-#### Phase 2: Application Compatibility (2-3 weeks)
-- ✅ Hardware-dependent application detection
-- ✅ License server identification (FlexLM, RLM, Sentinel HASP)
-- ✅ SQL Server instance detection and reconfiguration
-- ✅ Application compatibility report generation
-- ✅ Mitigation guidance for detected issues
-
-#### Phase 3: Performance Optimization (1 week)
-- ✅ VirtIO balloon driver auto-configuration
-- ✅ TRIM/discard enablement for SSDs
-- ✅ MSI interrupt configuration for lower latency
-- ✅ Performance validation scripts
-
-#### Phase 4: Cleanup & Polish (1 week)
-- ✅ Hyper-V enlightenments removal (for Hyper-V → KVM migrations)
-- ✅ AD computer object cleanup scripts
-- ✅ Comprehensive documentation
-- ✅ Migration best practices guide
-
-**Business Value**: Very High - Windows dominates enterprise VM environments
-**Implementation Complexity**: High - Enterprise features require extensive testing
-
----
+Advanced Windows support (license, Active Directory, application compatibility and performance handling) is implemented under `h2kvm/fixers/windows/`. See the [Windows migration guide](../guides/windows-migration-guide.md) and the [configuration schema](../reference/windows-configuration-schema.md).
 
 ## Future Roadmap Ideas
 

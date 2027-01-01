@@ -365,7 +365,6 @@ oc delete crd jobtemplates.h2kvm.io
 
 - **[Full Documentation](../openshift-deployment-guide.md)** - Complete deployment guide
 - **[OLM Bundle Guide](../../../olm/README.md)** - OperatorHub publishing
-- **[Feature Summary](../OPENSHIFT_FEATURES_SUMMARY.md)** - All OpenShift features
 - **[GitHub Repository](https://github.com/zyvorai/zyvor-h2kvm)** - Source code and issues
 
 ---

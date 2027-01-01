@@ -116,8 +116,6 @@ docs/
 ├── worker/                 # Worker protocol
 │   └── README.md           # Worker protocol hub
 │
-├── test-results/           # Test reports
-│   └── README.md           # Test results hub
 │
 ├── reference/              # Technical reference
 │   ├── README.md           # Reference hub
@@ -139,7 +137,7 @@ docs/
 | **OS-Specific** | `os-support/` | "Windows Migration" guide |
 | **Deployment** | `deployment/` | "OpenShift Deployment" |
 | **API Reference** | `reference/api/` | "GuestKit API" reference |
-| **Test Results** | `test-results/` | "CentOS 9 Test Results" |
+| **Test Results** | `testing/` | "CentOS 9 Test Results" |
 | **Worker Protocol** | `worker/` | "REST API Specification" |
 
 ---
