@@ -162,8 +162,6 @@ Windows Systems:      115 migrations (94% success rate)
 └── Legacy (<2012):     5 (80% success)
 ```
 
-**See**: [Test Results](../test-results/README.md)
-
 ---
 
 ## Common Scenarios by OS
@@ -329,10 +327,6 @@ EOF
 - **GitHub Issues**: [Report OS-specific bugs](https://github.com/zyvorai/zyvor-h2kvm/issues)
 - **GitHub Discussions**: [Ask questions](https://github.com/zyvorai/zyvor-h2kvm/discussions)
 
-### Testing
-- **[Test Results](../test-results/)** - Detailed test results by OS
-- **[Test Reports](../test-results/README.md)** - Success rates and statistics
-
 ---
 
 ## Contributing OS Documentation
@@ -380,13 +374,11 @@ Choose your OS to get started:
 
 ### Performance & Features
 - **[LVM Enterprise Improvements](../features/LVM_AND_ENTERPRISE_IMPROVEMENTS.md)** - Technical details on 7x faster LVM activation
-- **[LVM Test Results](../test-results/LVM_ENTERPRISE_IMPROVEMENTS_TEST_RESULTS.md)** - Production-ready test validation
 - **[Migration Recipes](../recipes/README.md)** - Quick migration patterns
 
 ### Test Results
-- **[openSUSE Leap 15.4](../test-results/LVM_ENTERPRISE_IMPROVEMENTS_TEST_RESULTS.md#opensuse-leap-154-test-btrfs-multi-subvolume)** - btrfs multi-subvolume test (100% success)
-- **[RHEL 8.8](../test-results/LVM_ENTERPRISE_IMPROVEMENTS_TEST_RESULTS.md#rhel-88-test-full-pipeline)** - XFS on LVM test (100% success)
-- **[All Test Results](../test-results/README.md)** - Comprehensive test reports
+
+See [Historical Results](../testing/README.md#historical-results).
 
 ---
 

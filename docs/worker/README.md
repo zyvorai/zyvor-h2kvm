@@ -8,11 +8,6 @@ The H2KVM Worker Job Protocol provides a REST API and job management system for 
 - **[Quickstart Guide](QUICKSTART.md)** ⭐ **START HERE** - Get up and running in 5 minutes
 - **[Protocol Specification](PROTOCOL_SPEC.md)** - Complete technical specification
 - **[REST API Documentation](REST_API.md)** - HTTP API reference
-- **[Complete Index](INDEX.md)** - Comprehensive documentation index
-
-### 📊 Status & Overview
-- **[Worker Protocol Status](WORKER_PROTOCOL_STATUS.md)** - Current implementation status
-- **[Worker Protocol Summary](../deployment/WORKER_PROTOCOL_SUMMARY.md)** - Architecture and features
 
 ## What is the Worker Protocol?
 
@@ -200,25 +195,16 @@ fixes:
 ```
 docs/worker/
 ├── README.md (this file)       # Overview and quick links
-├── INDEX.md                    # Comprehensive documentation index
 ├── QUICKSTART.md               # 5-minute getting started
 ├── PROTOCOL_SPEC.md            # Complete technical specification
 ├── REST_API.md                 # HTTP API reference
-└── WORKER_PROTOCOL_STATUS.md   # Implementation status
 ```
 
 ## Related Documentation
 
 ### Deployment
-- [Worker Protocol Summary](../deployment/WORKER_PROTOCOL_SUMMARY.md)
-- [Kubernetes Integration](../deployment/KUBERNETES_INTEGRATION.md)
 - [OpenShift Deployment](../deployment/openshift-deployment-guide.md)
 - [Container Deployment](../deployment/container-deployment-guide.md)
-
-### Features
-- [Phase 4 Deployment](../deployment/phase4-deployment.md) - OfflineFixJob CRD
-- [Phase 6 REST API](../deployment/PHASE6_REST_API_COMPLETE.md) - API details
-- [Production Enhancements](../deployment/production-enhancements.md) - v1.1.0 features
 
 ### Guides
 - [h2kvmctl Guide](../guides/cli/h2kvmctl-guide.md) - CLI tool documentation

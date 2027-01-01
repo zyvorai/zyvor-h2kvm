@@ -808,11 +808,8 @@ kubectl get migrationjobs -w
 
 - **Quick Start:** `OPENSHIFT_QUICKSTART.md`
 - **Complete Deployment Guide:** `docs/deployment/openshift-deployment-guide.md`
-- **OpenShift Features:** `docs/deployment/OPENSHIFT_FEATURES_SUMMARY.md`
 - **OLM Guide:** `olm/README.md`
 - **Scripts Documentation:** `scripts/README.md`
-- **Test Results:** `TEST_RESULTS.md`
-- **Local Testing:** `LOCAL_TEST_REPORT.md`
 
 ### Example Manifests
 

@@ -425,7 +425,6 @@ We follow [Semantic Versioning](https://semver.org/):
 
 - [CODING_STYLE.md](CODING_STYLE.md) - Coding standards
 - [CONTRIBUTING.md](../../CONTRIBUTING.md) - Contribution guidelines
-- [CODE_METRICS.md](CODE_METRICS.md) - Code quality metrics
 - [API Documentation](https://h2kvm.readthedocs.io) - Online docs
 
 ### Community

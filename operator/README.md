@@ -33,6 +33,10 @@ When `spec.conversion.offlineFixes: true` is set, the operator launches a fixer 
 
 The fixer runs as a Kubernetes Job with the converted DataVolume mounted. It uses the `h2kvmctl` CLI from the `FIXER_IMAGE` container (default: `quay.io/h2kvm/fixer:latest`).
 
+### Verification status
+
+End-to-end runs on k3d (February 2026) covered a QCOW2 cloud image over HTTPS and an ESXi VMDK over HTTP. VDI, VHD, VHDX and RAW sources, S3 sources and UEFI firmware were not exercised end to end.
+
 ## Architecture
 
 ```

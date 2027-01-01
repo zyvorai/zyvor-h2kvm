@@ -218,7 +218,7 @@ def main():
     print("  - /tmp/example-result.json")
     print("  - /tmp/worker-capabilities.json")
     print("\nFor more information, see:")
-    print("  docs/worker-protocol-v1.md")
+    print("  docs/worker/PROTOCOL_SPEC.md")
 
 
 if __name__ == "__main__":

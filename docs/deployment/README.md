@@ -9,15 +9,12 @@ This directory contains guides for deploying H2KVM in various environments, from
 - ✅ **100% Host Protection** - Device-filtered activation prevents host VG corruption
 - ✅ **Production Validated** - RHEL 8.8 and openSUSE Leap 15.4 tested
 - 📖 **[Technical Details](../features/LVM_AND_ENTERPRISE_IMPROVEMENTS.md)** - Architecture and implementation
-- 📊 **[Test Results](../test-results/LVM_ENTERPRISE_IMPROVEMENTS_TEST_RESULTS.md)** - Comprehensive validation
 
 ## Quick Links
 
 ### 🚀 Getting Started
 - **[Remote deploy (`deploy-remote.sh`)](deploy-remote.md)** ⭐ - SSH deploy to lab/bare-metal (h2kvm + GuestKit + h2kweb)
 - **[Production Deployment Guide](PRODUCTION_DEPLOYMENT_GUIDE.md)** - Comprehensive production deployment
-- **[Deployment Quickref](DEPLOYMENT_QUICKREF.md)** - Quick reference card
-- **[Deployment Status](DEPLOYMENT_STATUS.md)** - Current deployment capabilities
 
 ### 🌐 Web Dashboard (h2kweb)
 - **Install**: `cd web && sudo make install` → https://localhost:5070
@@ -40,19 +37,10 @@ This directory contains guides for deploying H2KVM in various environments, from
 - **[Kubernetes on CentOS 8 - Full Guide](kubernetes-centos8-guide.md)** ⭐ - Complete CentOS 8 deployment guide
 - **[OpenShift Deployment Guide](openshift-deployment-guide.md)** - Complete OpenShift Container Platform guide
 - **[OpenShift Quickstart](openshift/OPENSHIFT_QUICKSTART.md)** - Get started on OpenShift in 5 minutes
-- **[OpenShift Features Summary](OPENSHIFT_FEATURES_SUMMARY.md)** - OpenShift-specific features
-- **[Kubernetes Integration](KUBERNETES_INTEGRATION.md)** - Native Kubernetes deployment
 - **[KubeVirt Integration](KUBEVIRT_INTEGRATION.md)** - KubeVirt virtual machine support
 
 ### 🐳 Container Deployments
 - **[Container Deployment Guide](container-deployment-guide.md)** - Docker/Podman deployment
-- **[K3d Test Report](k3d-test-report.md)** - K3d lightweight Kubernetes testing
-
-### 🔄 Worker Protocol & API
-- **[Phase 4 Deployment](phase4-deployment.md)** - OfflineFixJob CRD and orchestration
-- **[Phase 6 REST API](PHASE6_REST_API_COMPLETE.md)** - Complete REST API documentation
-- **[Worker Protocol Summary](WORKER_PROTOCOL_SUMMARY.md)** - Worker protocol overview
-- **[Production Enhancements](production-enhancements.md)** - Production-grade features
 
 ### 📦 Version History
 

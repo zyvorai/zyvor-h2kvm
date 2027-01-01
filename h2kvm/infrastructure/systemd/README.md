@@ -507,7 +507,6 @@ Apache-2.0
 
 - [Systemd Boot Integration Examples](../../../examples/systemd_boot_integration_examples.py)
 - [LVM Enterprise Improvements](../../../docs/features/LVM_AND_ENTERPRISE_IMPROVEMENTS.md)
-- [Test Results](../../../docs/test-results/README.md)
 - [API Documentation](../../../docs/api/README.md)
 
 ---

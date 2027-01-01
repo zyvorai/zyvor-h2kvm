@@ -679,7 +679,6 @@ foreach ($Service in $HyperVServices) {
 
 ## See Also
 
-- [Advanced Windows Support Roadmap](../roadmap/Advanced-Windows-Support.md)
 - [Windows Configuration Schema](../reference/windows-configuration-schema.md)
 - [Windows Application Compatibility Schema](../reference/windows-appcompat-schema.md)
 

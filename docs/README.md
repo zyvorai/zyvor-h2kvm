@@ -15,7 +15,6 @@ Enterprise VM migration — any hypervisor to KVM
 | Sources, disk pipeline and targets | [how-it-works.md](how-it-works.md) |
 | Install, artifacts and surfaces | [install-and-quick-start.md](install-and-quick-start.md) |
 | GuestKit in h2kvm | [guestkit-integration.md](guestkit-integration.md) |
-| Remote lab deploy (commands) | [remote-lab-deploy.md](remote-lab-deploy.md) |
 | Demos | [demos.md](demos.md) |
 | Licensing | [LICENSING.md](LICENSING.md) |
 | The Zyvor suite | [zyvor-suite.md](zyvor-suite.md) |

@@ -356,7 +356,6 @@ Choose your starting point:
 
 ### Performance Features
 - **[LVM Enterprise Improvements](../features/LVM_AND_ENTERPRISE_IMPROVEMENTS.md)** - 7x faster LVM activation, 100% host protection
-- **[Test Results](../test-results/LVM_ENTERPRISE_IMPROVEMENTS_TEST_RESULTS.md)** - Production validation with RHEL 8.8 and openSUSE
 
 ---
 

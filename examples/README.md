@@ -660,10 +660,16 @@ The config exports a VM via govc, converts to qcow2, applies guest fixes (fstab,
 and generates a libvirt domain XML. See the `70-complete-workflows/` directory
 for distro-specific examples (Ubuntu, RHEL, Fedora, Windows, etc.).
 
+## Scenario Examples
+
+- [industry-specific/](industry-specific/) - example migration configurations for healthcare (HIPAA), finance (PCI-DSS), e-commerce high availability and government (FedRAMP)
+- [disaster-recovery/](disaster-recovery/) - datacenter failover and ransomware recovery examples
+
+These are starting points, not compliance attestations.
+
 ## See Also
 
 - **[LVM Performance Guide](../docs/features/LVM_AND_ENTERPRISE_IMPROVEMENTS.md)** - Technical details on 7x faster LVM
-- **[Test Results](../docs/test-results/LVM_ENTERPRISE_IMPROVEMENTS_TEST_RESULTS.md)** - Production validation
 - **[Tutorials](../docs/tutorials/README.md)** - Step-by-step learning paths
 - **[Migration Recipes](../docs/recipes/README.md)** - Quick reference patterns
 

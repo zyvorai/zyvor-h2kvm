@@ -49,7 +49,6 @@ h2kvm/docs/
 │   └── ...
 ├── deployment/                 # Kubernetes, OpenShift, container deployment
 ├── testing/                    # Test plans and procedures
-├── test-results/               # Historical test results
 ├── getting-started/            # Beginner tutorials
 ├── tutorials/                  # Step-by-step tutorials
 ├── recipes/                    # Quick recipes

@@ -100,8 +100,6 @@ Unlike traditional migration tools that "boot and hope," H2KVM applies **determi
 - Security (SCCs, RBAC)
 - Audit logging
 
-**See**: [Test Results](../test-results/TEST_RESULTS.md)
-
 ---
 
 ### Supported Platforms
@@ -299,8 +297,6 @@ h2kvmctl --config migration.yaml
 - Network speed (remote fetch)
 - Fixes enabled
 - System performance
-
-**See**: [Performance Metrics](../test-results/README.md#migration-time-benchmarks)
 
 ---
 

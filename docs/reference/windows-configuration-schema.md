@@ -728,7 +728,6 @@ nltest /dsgetdc:corp.example.com
 
 ## See Also
 
-- [Advanced Windows Support Roadmap](../roadmap/Advanced-Windows-Support.md)
 - [Windows Migration Guide](../os-support/windows/guide.md)
 - [Security Best Practices](../guides/security-best-practices.md)
 

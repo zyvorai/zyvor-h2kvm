@@ -41,9 +41,6 @@ oc apply -f migrationjob.yaml
 ## Related Documentation
 
 - **[OpenShift Deployment Guide](../openshift-deployment-guide.md)** - Complete guide
-- **[OpenShift Features](../OPENSHIFT_FEATURES_SUMMARY.md)** - Feature summary
-- **[OpenShift Test Results](../../test-results/OPENSHIFT_TEST_SUMMARY.md)** - Testing results
-- **[Kubernetes Integration](../KUBERNETES_INTEGRATION.md)** - General K8s docs
 
 ---
 
