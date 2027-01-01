@@ -21,18 +21,6 @@ Documentation about documentation - contributing guidelines, change history, and
 
 ---
 
-### 📅 [Documentation Changelog](DOCUMENTATION_CHANGELOG.md)
-**Complete change history** including:
-- Version 0.2.1 documentation overhaul
-- Version 0.2.0 enhancements
-- Version 1.x changes
-- Future plans
-- Maintenance schedule
-
-**Use when**: Tracking changes, understanding documentation evolution, planning updates
-
----
-
 ## Documentation Project Overview
 
 ### Structure

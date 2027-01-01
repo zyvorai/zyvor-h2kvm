@@ -30,7 +30,6 @@ This directory contains guides for deploying H2KVM in various environments, from
 - **Settings** — storage relocate, user management (sudo operators), dark/light theme
 - **Toast notifications** — WebSocket alerts for job events
 - **Remote deploy**: `./scripts/deploy-remote.sh` auto-installs h2kweb
-- **PDF**: [Dashboard UX](../client-presentations/61-web-dashboard-ux.pdf) • [Live Demo](../client-presentations/62-live-migration-demo.pdf) • [Screenshots](../client-presentations/63-web-dashboard-screenshots.pdf)
 
 ### ☁️ Kubernetes & OpenShift
 - **[Kubernetes on CentOS 8 - Quick Start](KUBERNETES_CENTOS8_QUICKSTART.md)** ⭐ - Deploy on CentOS 8 in 10 minutes

@@ -10,7 +10,6 @@ Fast access to essential information and navigation aids.
 - **[Quick Reference Card](QUICK_REFERENCE.md)** - One-page command reference (printable)
 - **[FAQ](FAQ.md)** - Frequently asked questions (25+ Q&A)
 - **[Glossary](GLOSSARY.md)** - Complete terminology reference (150+ terms, 60+ acronyms)
-- **[Navigation Map](NAVIGATION_MAP.md)** 🗺️ - Visual guide to finding documentation
 
 ---
 
@@ -53,39 +52,19 @@ Fast access to essential information and navigation aids.
 
 ---
 
-### Navigation Map
-**Visual guide** to documentation including:
-- Navigation by user type (New, Intermediate, Advanced, Operator, Developer)
-- Navigation by task
-- Navigation by topic
-- Complete directory hierarchy
-- Quick links to common destinations
-
-**Best for**: Finding specific documentation quickly, onboarding new users
-
----
-
 ## Usage Tips
 
 ### For New Users
-1. Start with **Navigation Map** to understand documentation structure
-2. Use **Glossary** for unfamiliar terms
-3. Check **FAQ** for common questions
-4. Keep **Quick Reference Card** handy during first migration
+1. Use **Glossary** for unfamiliar terms
+2. Check **FAQ** for common questions
+3. Keep **Quick Reference Card** handy during first migration
 
 ### For Experienced Users
 1. **Quick Reference Card** for command syntax
 2. **FAQ** for edge cases and advanced topics
-3. **Navigation Map** to find specific documentation
 
 ### For Documentation Contributors
 See [Contributing to Docs](../meta/CONTRIBUTING_DOCS.md) for style guidelines
-
----
-
-## Document Updates
-
-All quick reference materials are maintained and updated with each release. See [Documentation Changelog](../meta/DOCUMENTATION_CHANGELOG.md) for recent changes.
 
 ---
 
