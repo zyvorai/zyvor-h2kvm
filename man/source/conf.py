@@ -1,4 +1,4 @@
-# Copyright (c) 2026 ZyvorAI Labs Private Limited.
+# Copyright (c) 2027 ZyvorAI Labs Private Limited.
 # SPDX-License-Identifier: LicenseRef-Zyvor-Production-2.0
 # https://zyvor.dev · info@zyvor.dev
 
@@ -16,7 +16,7 @@ sys.path.insert(0, os.path.abspath("../.."))
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#project-information
 
 project = "h2kvm"
-copyright = "2026, ZyvorAI Labs Private Limited"
+copyright = "2027, ZyvorAI Labs Private Limited"
 author = "ZyvorAI Labs Private Limited"
 release = "2.0"
 version = "2.0"

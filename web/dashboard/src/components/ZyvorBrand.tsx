@@ -1,16 +1,16 @@
-// Copyright (c) 2026 ZyvorAI Labs Private Limited.
+// Copyright (c) 2027 ZyvorAI Labs Private Limited.
 // SPDX-License-Identifier: LicenseRef-Zyvor-Production-2.0
 
 /**
  * Zyvor suite branding — text only.
- * Footer: zyvor.dev · © 2026 (both orange) · optional host OS
+ * Footer: zyvor.dev · © 2027 (both orange) · optional host OS
  */
 import React from 'react';
 
 export const ZYVOR_URL = 'https://zyvor.dev';
 export const ZYVOR_BRAND = 'Zyvor';
-export const ZYVOR_COPY = '© 2026';
-export const ZYVOR_COPYRIGHT_FULL = '© 2024–2026 Zyvor AI Labs';
+export const ZYVOR_COPY = '© 2027';
+export const ZYVOR_COPYRIGHT_FULL = '© 2024–2027 Zyvor AI Labs';
 export const ZYVOR_LICENSE = 'Proprietary — HyperSDK & h2kvm';
 export const ZYVOR_CONTACT_EMAIL = 'info@zyvor.dev';
 export const ZYVOR_LINE = `zyvor.dev · ${ZYVOR_COPY}`;
@@ -58,7 +58,7 @@ type BrandProps = {
   includeCopyright?: boolean;
 };
 
-/** Compact line: zyvor.dev · © 2026 */
+/** Compact line: zyvor.dev · © 2027 */
 export function ZyvorInline({
   className = '',
   style,
@@ -89,11 +89,11 @@ type FooterProps = {
   className?: string;
   /** Host OS pretty name (e.g. Rocky Linux 9.4) — shown when provided. */
   hostOs?: string;
-  /** @deprecated Ignored — footer is zyvor.dev · © 2026 only. */
+  /** @deprecated Ignored — footer is zyvor.dev · © 2027 only. */
   product?: string;
 };
 
-/** Page footer — zyvor.dev · © 2026 inline (no bar). */
+/** Page footer — zyvor.dev · © 2027 inline (no bar). */
 export function ZyvorFooter({ className = '', hostOs }: FooterProps) {
   return (
     <div
