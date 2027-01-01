@@ -148,7 +148,7 @@ jobs:
           sudo apt-get install -y \
             libvirt-dev \
             libvirt-daemon-system \
-            qemu-kvm \
+            qemu-system-x86 \
             qemu-utils \
             lvm2 \
             nbd-client \
