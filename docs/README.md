@@ -19,17 +19,6 @@ Enterprise VM migration — any hypervisor to KVM
 | Licensing | [LICENSING.md](LICENSING.md) |
 | The Zyvor suite | [zyvor-suite.md](zyvor-suite.md) |
 | Examples | [../examples/](../examples/) |
-| **User journeys & acceptance criteria** | [User Stories](USER_STORIES.md) |
-
-## User Stories
-
-Persona-based journeys with acceptance criteria: **[USER_STORIES.md](USER_STORIES.md)**
-
-| Persona | Focus |
-|---------|-------|
-| Alex (Migration Engineer) | VMware/Hyper-V to KVM pipelines |
-| Morgan (Windows Admin) | Win10/11 migration with driver fixes |
-| Jordan (K8s Platform) | VMs on Kubernetes (Kairon; KubeVirt as legacy) |
 
 ## Ecosystem
 

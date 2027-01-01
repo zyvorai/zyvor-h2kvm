@@ -202,6 +202,4 @@ sudo h2kvmctl --cmd local --vmdk image.raw \
 
 ## See Also
 
-- [Client Presentation: AMI to KVM Migration](../../client-presentations/61-ami-to-kvm-migration.pdf) — 8-page deck
-- [Client Presentation: Cloud to KVM Repatriation](../../client-presentations/42-cloud-to-kvm-repatriation.pdf) — deep-dive
 - [Test Config: Photon OS AMI](../../../test-confs/52-photon-os-ami.yaml) — ready-to-use YAML

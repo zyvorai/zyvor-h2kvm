@@ -143,7 +143,7 @@ There are no subcommands: `--cmd` picks the mode. Details: [how h2kvm works](doc
 
 ## Web console
 
-<img src="docs/client-presentations/screenshots/04-migrate.png" width="100%" alt="h2kvm web console, Migrate page: start from a provider VM or a disk image on the server, or from a built-in preset.">
+<img src="docs/assets/screenshots/04-migrate.png" width="100%" alt="h2kvm web console, Migrate page: start from a provider VM or a disk image on the server, or from a built-in preset.">
 
 <sub>The Migrate page of the web console. The [status table](#maturity) below says which sources and targets are implemented. [Console tour](docs/console-and-stack.md).</sub>
 
@@ -183,7 +183,7 @@ Kept for teams that cannot move yet. New deployments should land on Kairon or Ma
 |---|---|
 | Start | [All documents](docs/README.md) · [Install and surfaces](docs/install-and-quick-start.md) · [Shell Completion](completions/README.md) (argcomplete) · [Examples](examples/) |
 | Migrate | [How it works](docs/how-it-works.md) · [Deploy to Kairon](docs/deployment/kairon-deployment.md) · [Remote deploy](docs/deployment/deploy-remote.md) · [GuestKit](docs/architecture/GUESTKIT.md) |
-| Background | [Comparisons](docs/comparisons.md) · [Console tour and stack](docs/console-and-stack.md) · [Editions](docs/editions.md) · [Client overview (PDF)](docs/h2kvm-Client-Overview.pdf) |
+| Background | [Comparisons](docs/comparisons.md) · [Console tour and stack](docs/console-and-stack.md) · [Editions](docs/editions.md) |
 | Help | [GitHub Issues](https://github.com/zyvorai/zyvor-h2kvm/issues) · [sales@zyvor.dev](mailto:sales@zyvor.dev) · [Product](https://zyvor.dev/h2kvm?utm_source=github&utm_medium=h2kvm&utm_campaign=readme_footer) |
 
 <a id="where-this-fits-the-zyvor-suite"></a><a id="enterprise"></a><a id="why-teams-upgrade"></a>

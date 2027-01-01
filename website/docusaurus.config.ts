@@ -34,7 +34,7 @@ const config: Config = {
   // both use the same files.
   staticDirectories: [
     'static',
-    '../docs/client-presentations/screenshots',
+    '../docs/assets/screenshots',
     '../docs/social',
     '../docs/ux',
     '../docs/assets/stack',

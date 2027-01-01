@@ -208,7 +208,6 @@ Welcome to the comprehensive documentation for H2KVM, a production-ready VM migr
 | Resource | Description |
 |----------|-------------|
 | [Quick Reference Card](quick-reference/QUICK_REFERENCE.md) | One-page printable reference |
-| [Navigation Map](quick-reference/NAVIGATION_MAP.md) | Documentation navigation |
 | [Glossary](quick-reference/GLOSSARY.md) | 150+ terms defined |
 | [FAQ](quick-reference/FAQ.md) | 25+ common questions |
 
@@ -267,32 +266,12 @@ See [Historical Results](testing/README.md#historical-results).
 | [Benchmarks](performance/BENCHMARKS.md) | Performance data |
 
 ### 📈 Project Information
-**Project status and roadmap**
+**Project information**
 
 | Document | Description |
 |----------|-------------|
 | [Ecosystem](project/ECOSYSTEM.md) | Integration ecosystem |
 | [Priority 1 Features](project/Priority-1-Features.md) | High-priority items |
-| [Roadmap](roadmap/) | Future plans |
-
-### 🚀 Presentations
-**Pitch decks and comparisons**
-
-| Document | Description |
-|----------|-------------|
-| [Pipeline Architecture](presentation/pipeline-architecture.md) | Architecture overview |
-| [Daemon vs CLI](presentation/daemon-vs-cli-workflow.md) | Workflow comparison |
-| [Quick Comparison](presentation/quick-comparison.md) | Feature comparison |
-
-### 📢 Marketing
-**Public-facing content**
-
-| Document | Description |
-|----------|-------------|
-| [LinkedIn Article](marketing/h2kvm-linkedin-article.md) | Long-form article |
-| [LinkedIn Short Post](marketing/h2kvm-linkedin-short-post.md) | Social post |
-| [LinkedIn Carousel](marketing/h2kvm-linkedin-carousel-slides.md) | Visual slides |
-| [Content Guide](marketing/linkedin-content-guide.md) | Content strategy |
 
 ### 📝 Documentation Meta
 **Documentation maintenance**
@@ -300,7 +279,6 @@ See [Historical Results](testing/README.md#historical-results).
 | Document | Description |
 |----------|-------------|
 | [Contributing Docs](meta/CONTRIBUTING_DOCS.md) | Doc contribution guide |
-| [Documentation Changelog](meta/DOCUMENTATION_CHANGELOG.md) | Doc changes |
 | [Dependency Map](meta/dependency-map.md) | Documentation dependencies |
 
 ---

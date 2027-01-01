@@ -8,15 +8,15 @@ Screenshots, demo videos and where h2kvm fits among the other Zyvor tools.
 
 <div align="center">
 
-<img src="client-presentations/screenshots/02-dashboard.png" alt="h2kvm migration console dashboard" width="820">
+<img src="assets/screenshots/02-dashboard.png" alt="h2kvm migration console dashboard" width="820">
 
 <sub>Dashboard: getting-started checklist, start a migration, and migration counts.</sub>
 
-<img src="client-presentations/screenshots/04-migrate.png" alt="h2kvm Migrate hub" width="820">
+<img src="assets/screenshots/04-migrate.png" alt="h2kvm Migrate hub" width="820">
 
 <sub>Migrate: start from a provider VM or a disk image, or open a built-in preset.</sub>
 
-<img src="client-presentations/screenshots/03-providers.png" alt="h2kvm Providers page" width="820">
+<img src="assets/screenshots/03-providers.png" alt="h2kvm Providers page" width="820">
 
 <sub>Providers: connect vSphere, Azure or AWS to discover VMs.</sub>
 
