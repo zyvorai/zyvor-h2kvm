@@ -7,7 +7,7 @@ sidebar_position: 1
 h2kvm converts a VM from another hypervisor onto KVM. The `guestkit` extra installs GuestKit, which repairs the guest before the VM is powered on.
 
 ```bash
-pip install "h2kvm[guestkit] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl"
+pip install "h2kvm[guestkit] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.3/h2kvm-1.5.3-py3-none-any.whl"
 h2kvmctl --help
 ```
 

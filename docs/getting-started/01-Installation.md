@@ -23,7 +23,7 @@ Install h2kvm and **all** dependencies on a fresh Fedora, RHEL, Ubuntu, Debian, 
 From the GitHub release:
 
 ```bash
-pip install "h2kvm[guestkit] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl"
+pip install "h2kvm[guestkit] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.3/h2kvm-1.5.3-py3-none-any.whl"
 ```
 
 Or from source:

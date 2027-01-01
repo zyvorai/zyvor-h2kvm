@@ -158,7 +158,7 @@ Windows Systems:      115 migrations (94% success rate)
 
 ```bash
 # Install test dependencies
-pip install "h2kvm[test] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl"
+pip install "h2kvm[test] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.3/h2kvm-1.5.3-py3-none-any.whl"
 
 # Run all tests
 pytest

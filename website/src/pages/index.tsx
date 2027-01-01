@@ -332,7 +332,7 @@ function Licensing() {
           Resources
         </Btn>
       </Actions>
-      <CopyCommand label="Copy install command">{'pip install "h2kvm[guestkit] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl"'}</CopyCommand>
+      <CopyCommand label="Copy install command">{'pip install "h2kvm[guestkit] @ https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.3/h2kvm-1.5.3-py3-none-any.whl"'}</CopyCommand>
     </Band>
   );
 }
