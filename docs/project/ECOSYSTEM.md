@@ -325,7 +325,7 @@ Features:
 sudo dnf install -y qemu-img qemu-system-x86  # Fedora/RHEL
 sudo apt install -y qemu-utils               # Ubuntu/Debian
 
-pip install https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl
+pip install https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.3/h2kvm-1.5.3-py3-none-any.whl
 
 # Or from a clone with extras
 # pip install '.[full]'

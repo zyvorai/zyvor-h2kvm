@@ -59,7 +59,7 @@ h2kvm can be used both as a **command-line tool** and as a **Python library**. T
 ### From the GitHub release (v1.5.0)
 
 ```bash
-pip install https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl
+pip install https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.3/h2kvm-1.5.3-py3-none-any.whl
 ```
 
 **Release:** https://github.com/zyvorai/zyvor-h2kvm/releases

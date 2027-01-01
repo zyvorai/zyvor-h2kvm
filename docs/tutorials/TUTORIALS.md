@@ -8,7 +8,7 @@ Learn to validate a VM image in 5 minutes.
 
 ### Prerequisites
 
-- h2kvm installed: `pip install https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl`
+- h2kvm installed: `pip install https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.3/h2kvm-1.5.3-py3-none-any.whl`
 - systemd-container package
 - A VM image (qcow2, raw, vmdk, etc.)
 
@@ -133,7 +133,7 @@ jobs:
       - name: Install h2kvm
         run: |
           sudo apt install systemd-container
-          pip install https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl
+          pip install https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.3/h2kvm-1.5.3-py3-none-any.whl
       
       - name: Validate image
         run: |
@@ -235,14 +235,13 @@ Deploy validation as Kubernetes CRDs.
 ### Step 1: Install Operator
 
 ```bash
-# Install CRDs
-kubectl apply -f https://github.com/zyvorai/zyvor-h2kvm/releases/latest/download/crd.yaml
+# Releases do not carry operator manifests: work from a source checkout
+git clone https://github.com/zyvorai/zyvor-h2kvm.git && cd zyvor-h2kvm
 
-# Install operator
-kubectl apply -f https://github.com/zyvorai/zyvor-h2kvm/releases/latest/download/operator.yaml
+# Install the Validation CRD
+kubectl apply -f operator/config/crd/h2kvm.io_validations.yaml
 
-# Verify installation
-kubectl get pods -n h2kvm-system
+# Build and deploy the operator itself as described in operator/INSTALL.md
 ```
 
 ### Step 2: Create Validation
@@ -438,7 +437,7 @@ validate-images:
   before_script:
     - apt-get update
     - apt-get install -y systemd-container qemu-utils python3-pip
-    - pip3 install https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl
+    - pip3 install https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.3/h2kvm-1.5.3-py3-none-any.whl
   script:
     - h2kvm validate images/*.qcow2
   artifacts:
@@ -456,7 +455,7 @@ pipeline {
         stage('Validate Images') {
             steps {
                 sh '''
-                    pip install https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl
+                    pip install https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.3/h2kvm-1.5.3-py3-none-any.whl
                     h2kvm validate images/*.qcow2 --report-format junit
                 '''
             }
@@ -489,7 +488,7 @@ jobs:
       - name: Setup h2kvm
         run: |
           sudo apt install systemd-container
-          pip install https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl
+          pip install https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.3/h2kvm-1.5.3-py3-none-any.whl
       
       - name: Validate images
         run: |

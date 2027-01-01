@@ -224,7 +224,7 @@ pip uninstall -y h2kvm
 pip install -e ".[full]"
 
 # Or from the GitHub release
-pip install https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl
+pip install https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.3/h2kvm-1.5.3-py3-none-any.whl
 
 # Verify version
 h2kvmctl --version

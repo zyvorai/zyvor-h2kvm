@@ -39,7 +39,7 @@ The enhanced daemon mode transforms h2kvm into a production-ready, always-on VM 
 
 ```bash
 # Install h2kvm
-pip install https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl
+pip install https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.3/h2kvm-1.5.3-py3-none-any.whl
 
 # Verify installation
 h2kvm --version
@@ -1669,7 +1669,7 @@ echo "Archived errors to: $ARCHIVE_FILE"
 
 ```bash
 # Production installation
-sudo pip3 install https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.0/h2kvm-1.5.0-py3-none-any.whl
+sudo pip3 install https://github.com/zyvorai/zyvor-h2kvm/releases/download/v1.5.3/h2kvm-1.5.3-py3-none-any.whl
 
 # Verify
 h2kvm --version
