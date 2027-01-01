@@ -233,7 +233,7 @@ CLI: ./bin/h2kvm --help
 
 More: README.txt
 
-Packaged by Zyvor — zyvor.dev · HyperSDK · © 2026
+Packaged by Zyvor — zyvor.dev · HyperSDK · © 2027
 QEOF
 
 cp "\${BUILD_DIR}/scripts/zyvor-branding/ZYVOR_INSTALL.txt" "\${STAGE}/ZYVOR_INSTALL.txt" 2>/dev/null || true

@@ -1,4 +1,4 @@
-# Copyright (c) 2026 ZyvorAI Labs Private Limited. All rights reserved.
+# Copyright (c) 2027 ZyvorAI Labs Private Limited. All rights reserved.
 
 """Tests for KubeVirt deploy firmware fallback heuristics."""
 

@@ -294,7 +294,7 @@ ZyvorAI Labs Private Limited <ssahani@zyvor.dev>
 COPYRIGHT
 =========
 
-Copyright (C) 2026 ZyvorAI Labs Private Limited.
+Copyright (C) 2027 ZyvorAI Labs Private Limited.
 
 License: Apache-2.0
 
